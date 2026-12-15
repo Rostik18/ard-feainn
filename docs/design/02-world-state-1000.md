@@ -46,7 +46,7 @@ Expansion by the Empire is the central story of the campaign. In the south, the 
 | **Cintra** | Solid | Exists by 830 as Temeria's rival on the Yaruga `[fan]`. | Coastal power on the Yaruga. Its later alliance with Skellige comes from the 13th century `[books]`. |
 | **Kaedwen** | Plausible | One of the Four Kingdoms; largest by land in the 13th century `[games]`. Elven lands such as Shaerrawedd lie inside it. | Northern, mountain and forest. |
 | **Aedirn** | Plausible | One of the Four Kingdoms; later takes Dol Blathanna from the elves (after the 1060s) `[fan]`. | Frontier with the elves, mountains in the east. |
-| **Lyria, Rivia** | Plausible | Small realms between Aedirn and the Yaruga `[games]`. | Minor. |
+| **Lyria, Rivia** | Plausible | Small realms between Aedirn and the Yaruga `[games]`. King Berric is said to unite them in 1113 `[fan]`, low confidence. | Minor. Two separate realms at 1000, with the union as a possible event `[mod]`. |
 | **Verden, Brugge, Sodden** | Plausible | Small border realms near Cintra and Brokilon `[games]`. | Minor, good buffer states. |
 | **Cidaris, Kerack** | Plausible | Maritime coastal realms in the west `[games]`. Cidaris is said to have attempted conquests of Skellige `[fan]`. | Minor naval powers. |
 | **Hengfors League** | Plausible | Confederation in the far north `[games]`. | Minor; could be a league of cities `[mod]`. |

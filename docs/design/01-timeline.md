@@ -47,6 +47,7 @@ Everything before 1000 is background for the starting situation. Everything afte
 | 1019 | Manticore witchers break from the Vipers and settle beyond the Korath desert. | `[fan]` | Low |
 | ~1060s | **Aelirenn's uprising**: young elves and others fight at Shaerrawedd and are massacred. Hurts elven numbers for good and hardens human-elf hatred. | `[books]` (mentioned), details `[fan]` | Medium |
 | 1095 | Vesemir born. | `[fan]` | Low |
+| 1113 | King Berric is said to unite Lyria and Rivia into a confederation. | `[fan]` | Low |
 | late 11th c. | Seven Years' War: Temeria is said to take Novigrad and the Pontar delta from Redania, which moves its capital to Tretogor. Source is a fanon wiki and an RPG supplement, so use with care. | `[fan]` | Low |
 
 Everything else in 1000-1139 is unknown to canon. The mod must decide:
