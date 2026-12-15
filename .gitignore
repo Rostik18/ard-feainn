@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
+
+# Working files
+*.psd.bak
+*.tmp
+*.log
+/scratch/
+/build/
