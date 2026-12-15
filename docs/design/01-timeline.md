@@ -81,9 +81,22 @@ Everything else in 1000-1139 is unknown to canon. The mod must decide:
 | 1263 | **First Northern War.** Nilfgaard conquers Cintra (Queen Calanthe dies) and is stopped at the Battle of Sodden Hill by a Northern coalition under Vizimir II of Redania. | `[books]` | High |
 | 1267 | Thanedd coup (1 July): Vizimir II is assassinated, the Lodge of Sorceresses forms, Nilfgaard invades the Dol Angra valley. **Second Northern War** begins. | `[books]` | High |
 | 1268 | Battle of Brenna; Peace of Cintra (2 April) ends the Second Northern War. | `[books]` | High |
-| 1271 | Loc Muinne conference ends in disaster; Nilfgaard declares war. **Third Northern War** begins. | `[games]` | High |
+| 1270 | ***The Witcher* (game 1).** Bandits of the Salamandra organisation attack Kaer Morhen. The story moves to Vizima in Temeria, where the Order of the Flaming Rose and the Scoia'tael come to open conflict. Foltest of Temeria and Radovid of Redania ally; the game ends with an assassin attacking Foltest. | `[games]` | High for the year, Medium for details |
+| 1271 | ***The Witcher 2* (game 2).** King Demavend of Aedirn and King Foltest of Temeria are murdered by the "kingslayers". Kaedwen, under Henselt, and Aedirn's rebels fight over Vergen and the Pontar valley. | `[games]` | High |
+| 1271 | The summit at Loc Muinne (kings, sorcerers and a Nilfgaardian ambassador, meeting to restore the Council and Conclave of mages) fails. Letho, working for Emhyr, blames the Lodge of Sorceresses, and witch hunts spread in the North. | `[games]` | High |
+| 1271 | **Third Northern War** begins. Nilfgaard invades; Lyria, Rivia and Aedirn fall quickly, and Temeria's army is overwhelmed and turns to guerrilla war. Sources differ on whether there was a formal declaration of war (August 1271 in one wiki, none in another). | `[games]` | High |
 | 1272 | Nilfgaard overruns the Northern kingdoms south of the Pontar. Redania takes Kaedwen over the winter. Witch hunts begin. *The Witcher 3* takes place. | `[games]` | High |
 | 1275 | Events of *Blood and Wine*. | `[games]` | Medium |
+
+### 2.4 The games as mod material
+
+The books do not treat the games as canon, but the games take the books as their base `[fan]`. Their plots are late-campaign material, 270 years after the start date. Ideas for the mod:
+
+- **Cult of the Eternal Fire and the Order of the Flaming Rose** (game 1): religious fanaticism and hostility to non-humans, which should come from the long Northern wars and a decaying human-elf relationship.
+- **Scoia'tael** (games 1 and 2): elf and dwarf guerrillas, the late form of a long resistance to human expansion that starts with Aelirenn.
+- **Salamandra and the Great White Frost** (game 1): a conspiracy around witchers and mutation, relevant to the schools.
+- **Kingslayers and Loc Muinne** (game 2): assassinations of kings, a summit that fails and spreads witch hunts. A good template for a late "crisis" event.
+- **Pontar valley dispute** (game 2): border war between Kaedwen and Aedirn, with a rebel free-state movement.
 
 ## 3. Known conflicts
 
@@ -94,7 +107,7 @@ Everything else in 1000-1139 is unknown to canon. The mod must decide:
 
 ## 4. Notes for mod design
 
-- **Anchor events** that should probably be triggerable or likely, but not forced: Aelirenn's uprising (~1060s), Kovir's independence (1140s), Falka's rebellion (~1150), the rise of the Empire, the Northern Wars.
+- **Anchor events** that should probably be triggerable or likely, but not forced: the Seven Years' War (late 11th century, decided as an important mod event, see document 02), Aelirenn's uprising (~1060s), Kovir's independence (1140s), Falka's rebellion (~1150), the rise of the Empire, the Northern Wars.
 - **The player can change history.** Canon events become starting situations and events that the AI is nudged towards, not scripts that always happen.
 - **Dates are scaffolding.** The campaign starts in 1000 and the real ending of canon is 1272, which leaves us 270 years to fill.
 
@@ -108,3 +121,7 @@ Everything else in 1000-1139 is unknown to canon. The mod must decide:
 - [History of the Continent (World Anvil)](https://www.worldanvil.com/w/the-continent-28witcher29-cboliver22/t/history-of-the-continent-28witcher29)
 - [The Witcher Chronology, The Wertzone](https://thewertzone.blogspot.com/2018/10/the-witcher-chronology.html)
 - [The Witcher: A History of the Schools, CBR](https://www.cbr.com/witcher-history-schools/)
+- [The Witcher storyline, Witcher games wiki](https://witcher-games.fandom.com/wiki/The_Witcher_storyline)
+- [Northern War III, The Witcher wiki](https://witcher.fandom.com/wiki/Northern_War_III)
+- [The Witcher 2: Assassins of Kings, Wikipedia](https://en.wikipedia.org/wiki/The_Witcher_2:_Assassins_of_Kings)
+- [When all The Witcher games take place, Fiction Horizon](https://fictionhorizon.com/heres-when-all-witcher-games-take-place/)

@@ -22,7 +22,7 @@ Almost everything Witcher canon says about states, rulers and borders describes 
 
 | Polity | Status at 1000 | What we know | Mod note |
 |---|---|---|---|
-| **Nilfgaard** (kingdom on the lower Alba) | Solid | Small realm around the city of Nilfgaard. Its people, descended in part from the "Black Seidhe", are the only ones properly called Nilfgaardians. Originally a kingdom; a Senate later gained heavy influence until Torres broke it (before the 1150s) `[fan]`. | The player nation. Government at 1000: king plus a rising Senate `[mod]`. |
+| **Nilfgaard** (kingdom on the lower Alba) | Solid | Small realm around the city of Nilfgaard. Its people, descended in part from the "Black Seidhe", are the only ones properly called Nilfgaardians. Originally a kingdom; a Senate later gained heavy influence until Torres broke it (before the 1150s) `[fan]`. | The player nation. **Decided:** a monarchy with a strong Senate `[mod]`. Torres's later break with the Senate is the founding of the Empire. |
 | **Metinna** | Plausible | Trade kingdom on the Mag Deira plains, settled by Markee horse nomads; fought Nilfgaard in the late 12th century and fell in the 1250s `[fan]`. | Cavalry and trade; natural rival to the north of Nilfgaard. |
 | **Nazair** | Plausible | North of Metinna; conquered in the 1250s `[fan]`. | Minor. |
 | **Maecht** | Plausible | South of Metinna, borders Geso and Ebbing; conquered in the 1250s `[fan]`. | Minor. |
@@ -33,13 +33,15 @@ Almost everything Witcher canon says about states, rulers and borders describes 
 | **Ymlac, Rowan** | Plausible | Named as former realms of the Empire; nothing else is given `[fan]`. | Placement is ours `[mod]`. |
 | **Toussaint** | Solid | Humans displaced the elven rulers in 782 `[fan]`. Later a vassal duchy of the Empire. | Wine and chivalry; placement near Nilfgaard is ours `[mod]`. |
 
+**Decided:** all of these states are kept at the start date `[mod]`.
+
 Expansion by the Empire is the central story of the campaign. In the south, the mod should let the player take roughly the places Torres, Fergus and the Usurper took, in a different order if they choose.
 
 ### 1.2 The North: human kingdoms
 
 | Polity | Status at 1000 | What we know | Mod note |
 |---|---|---|---|
-| **Redania** | Solid | Founded around 765 `[fan]`. Originally its capital was Novigrad; one source says Temeria took Novigrad and the Pontar delta in a "Seven Years' War" in the late 11th century and the capital moved to Tretogor `[fan]` (low confidence). At this date Kovir is part of Redania as an appanage. | Includes the later Kovir lands until the 1140s. |
+| **Redania** | Solid | Founded around 765 `[fan]`. Originally its capital was Novigrad; one source says Temeria took Novigrad and the Pontar delta in a "Seven Years' War" in the late 11th century and the capital moved to Tretogor `[fan]` (low confidence). At this date Kovir is part of Redania as an appanage. | Includes the later Kovir lands until the 1140s. The Seven Years' War is kept as a mod event (see section 6). |
 | **Temeria** | Solid | Founded around 765 `[fan]`. Fought Cintra in 830-836 `[fan]`. | If we keep the Seven Years' War, Temeria gains Novigrad later. |
 | **Cintra** | Solid | Exists by 830 as Temeria's rival on the Yaruga `[fan]`. | Coastal power on the Yaruga. Its later alliance with Skellige comes from the 13th century `[books]`. |
 | **Kaedwen** | Plausible | One of the Four Kingdoms; largest by land in the 13th century `[games]`. Elven lands such as Shaerrawedd lie inside it. | Northern, mountain and forest. |
@@ -83,7 +85,7 @@ Zerrikania, Hakland, Ofir, Zangvebar and the Korath desert exist in canon but ha
 |---|---|---|
 | **Melitele** | Yes | Mother goddess in three forms; the most widespread faith of the Nordlings and a remnant of an older matriarchy `[games]`. |
 | **Gods of the Sea and Freya** | Yes | Skellige's main faith; heroes Hemdall and Heulyn are founders of clans `[fan]`. |
-| **Great Sun (Ard Feainn)** | Not yet a state religion | Torres makes it the unifying cult of the Empire, before the 1150s `[fan]`. At 1000 it can exist as a regional cult that the future empire adopts `[mod]`. |
+| **Great Sun (Ard Feainn)** | Yes, as a minor cult | Torres makes it the unifying cult of the Empire, before the 1150s `[fan]`. **Decided:** at 1000 it is a small cult that can later become Nilfgaard's state religion, in the way Christianity grew within the Roman Empire `[mod]`. |
 | **Eternal Fire** | No | Described as originating in Novigrad "in recent years" in the 13th century `[games]`. At 1000 it does not exist; a late event may create it `[mod]`. |
 | **Elven and dwarven beliefs** | Yes | Details are thin in canon. We keep them short and `[mod]`. |
 | **Other cults** (Kreve, Lebioda, Lionhead Spider) | Unclear | Named in canon or in fan mods, but their dates are unknown. Left out of v1 until researched. |
@@ -103,12 +105,21 @@ To avoid drawing the whole world at once:
 
 This matches the Nilfgaard-first campaign idea: the first release can be fully playable with a small map.
 
-## 6. Decisions needed
+## 6. Decisions
 
-1. Which of the "plausible" southern states do we keep at 1000, and which do we merge or remove?
-2. Do we use the Seven Years' War (Temeria takes Novigrad) as a mod event? It comes from a low-confidence source.
-3. What is the government of Nilfgaard at 1000: pure monarchy, or monarchy with a strong Senate?
-4. Does the Great Sun exist at 1000, and in what form?
+All four open questions from the first draft are settled `[mod]`:
+
+| # | Question | Decision |
+|---|---|---|
+| 1 | Which southern states are kept at 1000? | All of them. |
+| 2 | Use the Seven Years' War (Temeria takes Novigrad) as a mod event? | Yes, as an important event. The author plans to implement it with EU5's global events mechanic, modelled on the Hundred Years' War. This still has to be checked against the game's files. |
+| 3 | Government of Nilfgaard at 1000? | Monarchy with a strong Senate. |
+| 4 | Does the Great Sun exist at 1000? | Yes, as a small cult that can become the state religion later, like Christianity in Rome. |
+
+**Follow-ups**
+
+- Work out how the Seven Years' War is triggered, who the two sides are, and what the war goal is (Novigrad and the Pontar delta). Its date comes only from a low-confidence source (late 11th century), so the exact timing is ours to choose.
+- Design the path by which the Great Sun spreads inside Nilfgaard and becomes the state religion, and how Torres's break with the Senate fits into it.
 
 ## Sources
 
