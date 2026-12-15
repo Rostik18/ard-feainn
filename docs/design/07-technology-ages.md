@@ -1,6 +1,8 @@
 # 07. Technology, ages and institutions
 
-Status: first draft. Scope: the year 1000 start and the following ~270 years.
+Status: first draft, updated after decisions. Scope: the year 1000 start and the following ~270 years.
+
+**Decided (user):** (1) the mod uses **four ages tied to world events** (option B in section 4); (2) the **start date can be changed**, according to the user's reading, so docs are built on a 1000 start. We have not yet found the mechanism in the files, so it stays a milestone (M2) but is no longer a blocker for design `[mod]`.
 Tags: `[books]`, `[games]`, `[fan]` (wiki, unverified), `[mod]` (our decision).
 Confidence: High / Medium / Low. EU5 mapping: Verified / To verify / Risk.
 
@@ -14,8 +16,8 @@ Related: [03-mechanics.md](03-mechanics.md) (start-date risk), [05-cultures-reli
 Vanilla EU5 runs on six global **ages** of about 100 years, fixed to real history (starting 1337) `[EU5, guides]`.
 Our game covers roughly 270 years in a low-technology fantasy world. So:
 
-1. The vanilla age calendar does not fit our dates, and we do not yet know whether age dates and counts are moddable
-   (**Risk**, same family as the start-date risk in doc 03).
+1. The vanilla age calendar does not fit our dates. The start date is reported to be changeable; whether age
+   dates and counts are moddable too is still **to verify** (milestone M2 in doc 03).
 2. Most vanilla advances and institutions (printing press, oceanic navigation, pike and shot, global trade) have
    no place in the setting.
 3. Canon has almost no technology timeline. It is a **medieval world** whose major "tech" changes are political
@@ -77,9 +79,10 @@ conversion on EU5 should drop Age of Discovery, printing and industry entirely `
 | **B. Four mod ages** | Ages tied to world events (see 4.2) | Matches the story arc; each age has a new focus | Needs the age system to be moddable; four trees to author |
 | **C. Keep vanilla six ages** | Re-skin | Least engine risk | Dates and content mismatch; huge unused content |
 
-**Recommendation:** build **A first** (a prototype with one age), design for **B** as the target, and avoid C.
-If the files show that ages can be defined freely, B is a data task; if not, we keep A and use
-**institutions and situations** to deliver the sense of eras `[mod]`.
+**Decision: B.** The mod is designed around four ages. Because the start date is reported to be changeable, we
+assume the age calendar can be changed with it and design all content per age. Fallback only if the files prove
+otherwise: one long age (A) with the four eras delivered through **institutions and situations**, so the content
+written for B is not wasted `[mod]`. Option C is dropped.
 
 ### 4.2 Proposed four ages (all `[mod]`, names and dates provisional)
 
@@ -190,7 +193,7 @@ and Mahakam trade roads; the Chapter follows mage influence.
 
 | # | Question | Recommendation |
 |---|---|---|
-| 1 | One age first or four? | Prototype with **one** age; target **four** if files allow |
+| 1 | One age or four? | **Decided: four ages (B).** Fallback to one age plus situations only if files forbid it |
 | 2 | Magic as a separate category? | Try it; fall back to Cultural or Administrative |
 | 3 | How many advances in v1? | About 60–80 total |
 | 4 | Reuse vanilla advances? | Yes for neutral ones (farming, metallurgy, laws); remove gunpowder, printing, oceanic, industrial |
@@ -203,8 +206,8 @@ and Mahakam trade roads; the Chapter follows mage influence.
 1. Where are ages, advances and institutions defined (`common/advances`, `common/ages`, `common/institutions`
    or similar)? What are the exact fields and the `age` and `requires` syntax?
 2. Are age **dates** and the age **count** defined in data, and can they be changed or reduced?
-3. Does any engine logic assume the 1337 start or a fixed number of ages (doc 03 risk)? How does a 1000 start work with
-   "adopting before the age starts costs +50%"?
+3. How is the start date changed (reported possible), and does any engine logic still assume 1337 or a fixed
+   number of ages? How does a 1000 start work with "adopting before the age starts costs +50%"?
 4. Can we define new advance **categories** (Magic), or only use the five fixed ones?
 5. How are the per-country trees built (common 70%, culture, religion and government branches)? Can we author a
    unique Nilfgaard tree as a branch?

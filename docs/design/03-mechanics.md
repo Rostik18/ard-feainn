@@ -49,7 +49,7 @@ Common mistakes: an extra `game` folder, a missing top folder, a missing `common
 | Chapter of Mages, Loc Muinne summit | An international organization, or a situation with events. | To verify | The wiki lists an International organizations guide. |
 | Witcher schools and mages as bonuses | Traits, modifiers, institutions or buildings. | To verify | Defer until the core is playable. |
 | Ages and technology | Advances in `common/advances`, each with an `age` and a `requires` prerequisite. | Verified for advances, **Risk** for ages | The page does not say how ages themselves are defined or whether their dates can change. |
-| Start date 1000 | No global start date setting is described on the Setup page; dates appear on individual objects (births, ruler terms, truces). | **Risk** | Where the game picks 1337 and how the 1000 start is registered still has to be found in the game files. |
+| Start date 1000 | No global start date setting is described on the Setup page; dates appear on individual objects (births, ruler terms, truces). | **Working assumption: changeable** (user-reported; mechanism not yet found) | Where the game picks 1337 and how the 1000 start is registered still has to be found in the game files. |
 | The map of the Continent | Official map editor (needs 32 GB RAM or more) or file editing: locations, rivers, heightmap; remove vanilla mountain and volcano decals. | Verified | The biggest single art and data task. |
 | Localization and names | `in_game/localization/`; the wiki also has a Mod translation guide. | Verified | Every event, advance and country needs strings. |
 
@@ -83,7 +83,7 @@ The two details most likely to differ from my sketch are the war's casus belli a
 
 ## 4. Risks
 
-1. **The 1000 start date.** The base game is built around 1337: its ages, advances and many start files assume it. The hardest question is whether a start at 1000 needs the age system reworked or can run inside it with a different set of advances. Nobody has confirmed this yet.
+1. **The 1000 start date.** *Update: the user reports the start date can be changed, and the design docs now assume it. The mechanism is still to be confirmed at M2.* The base game is built around 1337: its ages, advances and many start files assume it. The hardest question is whether a start at 1000 needs the age system reworked or can run inside it with a different set of advances. Nobody has confirmed this yet.
 2. **Content volume.** Even a small first map needs countries, rulers, dynasties, pops, cultures, religions, localization, flags and a map. The Phase 1 scope in document 02 is the right size to start with.
 3. **Old documentation.** Several wiki pages carry "pre-release" or "version 1.0" notes. Use `dump_data_types` and `script_docs` from the installed game as the source of truth.
 4. **Unread guides.** Estates, laws, religion, culture and disasters are listed on the wiki but not yet read. The "To verify" rows are guesses until they are.
