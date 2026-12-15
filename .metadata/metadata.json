@@ -5,8 +5,5 @@
   "supported_game_version": "*",
   "short_description": "A Witcher total conversion for Europa Universalis V, starting in the year 1000.",
   "tags": ["Total Conversion", "Fantasy"],
-  "relationships": [],
-  "game_custom_data": {
-    "multiplayer_synchronized": true
-  }
+  "relationships": []
 }

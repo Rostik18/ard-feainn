@@ -25,7 +25,8 @@ Canon comes first: Sapkowski's books, then the games. Where canon is silent, whi
 in_game/         game content (common scripts, gfx, map)
 main_menu/       main menu assets
 loading_screen/  loading screens
-docs/            design notes and the lore chronicle
+docs/design/     design documents (timeline, world state, mechanics)
+docs/            lore chronicle
 ```
 
 ## Large files
@@ -38,4 +39,4 @@ git lfs install
 
 ## Development
 
-Run the game with the `-debug_mode` launch option while testing, and check the game logs after every change. The map editor needs about 32 GB of RAM.
+Check `error.log` in the game's `logs` folder after every change. The map editor needs about 32 GB of RAM. Design documents are in `docs/design/`, starting with the timeline, the world state at 1000 and the mechanics plan. Do not commit vanilla game files.
