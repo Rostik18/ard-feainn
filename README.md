@@ -39,4 +39,4 @@ git lfs install
 
 ## Development
 
-Check `error.log` in the game's `logs` folder after every change. The map editor needs about 32 GB of RAM. Design documents are in `docs/design/`, starting with the timeline, the world state at 1000 and the mechanics plan. Do not commit vanilla game files.
+Check `error.log` in the game's `logs` folder after every change. The map editor needs about 32 GB of RAM. Design documents are in `docs/design/` (timeline, world state at 1000, mechanics, characters, cultures and religions, government and economy). Do not commit vanilla game files.
