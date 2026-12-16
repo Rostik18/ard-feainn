@@ -33,14 +33,14 @@ You will need to know these locations on your machine:
 ## 3. Make the repository the mod
 
 The game's mod folder must contain `.metadata/metadata.json` at the mod's root (**Verified**, doc 03). In our repository the mod
-lives in the **`mod/`** subfolder, which already has `.metadata/metadata.json`. Everything else (`dev/`, README) is not part of the mod.
-So the **`mod/` folder**, not the repository root, must appear inside the game's mod folder.
+lives in the **`ard-feainn/`** subfolder, which already has `.metadata/metadata.json`. Everything else (`dev/`, README) is not part of the mod.
+So the **`ard-feainn/` folder**, not the repository root, must appear inside the game's mod folder.
 
-**Link `mod/` into the game's mod folder.** Create a directory link named `ard_feainn` inside the game's `mod` folder that points to
-`<repository>/mod`.
+**Link `ard-feainn/` into the game's mod folder.** Create a directory link named `ard_feainn` inside the game's `mod` folder that points to
+`<repository>/ard-feainn`.
 
-- Windows (Command Prompt, run as a normal user): `mklink /J "%USERPROFILE%\Documents\Paradox Interactive\Europa Universalis V\mod\ard_feainn" "C:\path\to\ard-feainn\mod"`
-- Linux or macOS: `ln -s /path/to/ard-feainn/mod "<user data folder>/mod/ard_feainn"`
+- Windows (Command Prompt, run as a normal user): `mklink /J "%USERPROFILE%\Documents\Paradox Interactive\Europa Universalis V\mod\ard_feainn" "C:\path\to\ard-feainn\ard-feainn"`
+- Linux or macOS: `ln -s /path/to/ard-feainn/ard-feainn "<user data folder>/mod/ard_feainn"`
 
 Cloning the repository straight into the game's mod folder no longer works, because the repository root is not the mod root.
 
@@ -48,13 +48,13 @@ Rules:
 
 - The folder inside `mod` may use any name; the mod's identity is `id` in `metadata.json` (`ard_feainn`).
 - Do **not** add an extra `game` folder level (a common mistake in doc 03).
-- Because the link points at `mod/`, the game never sees `dev/` or the README.
+- Because the link points at `ard-feainn/`, the game never sees `dev/` or the README.
 
 ---
 
 ## 4. Check the mod files
 
-Open `mod/.metadata/metadata.json`. It should look like this (fields **Verified**):
+Open `ard-feainn/.metadata/metadata.json`. It should look like this (fields **Verified**):
 
 ```
 {
@@ -68,7 +68,7 @@ Open `mod/.metadata/metadata.json`. It should look like this (fields **Verified*
 }
 ```
 
-Also check that the folder skeleton exists inside `mod/`: `in_game/common`, `in_game/gfx`, `main_menu`, `loading_screen` (kept in Git with `.gitkeep`).
+Also check that the folder skeleton exists inside `ard-feainn/`: `in_game/common`, `in_game/gfx`, `main_menu`, `loading_screen` (kept in Git with `.gitkeep`).
 Misspelled folder names are silently ignored, so keep the exact names.
 
 ---
@@ -121,7 +121,7 @@ launch, the event should appear or an error will name the problem.
 
 | Symptom | Likely cause | What to do |
 |---|---|---|
-| Mod not listed | Link points at the repository root instead of `mod/`; missing `.metadata/metadata.json` | Check the path; no extra `game` folder |
+| Mod not listed | Link points at the repository root instead of `ard-feainn/`; missing `.metadata/metadata.json` | Check the path; no extra `game` folder |
 | Game errors at start | JSON typo | Validate `metadata.json` |
 | Mod listed but nothing happens | Expected for an empty mod; or misspelled folder | Compare names with doc 03 |
 | Link not working | Wrong path | Use an absolute path; recreate the link |

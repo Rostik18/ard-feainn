@@ -151,7 +151,7 @@ and never commit them.
 | Branching | Commit to `main` (decided); small commits, clear messages |
 | Versions | `0.0.x` until the slice works; metadata `version` updated with releases |
 | Issues | Optionally track milestones as GitHub issues; Claude can create them on request |
-| Thumbnail | Own art, 512x512, under 1 MB, `thumbnail.png` in `mod/.metadata/` |
+| Thumbnail | Own art, 512x512, under 1 MB, `thumbnail.png` in `ard-feainn/.metadata/` |
 | Licensing | Original assets only; no CD PROJEKT files; the reference map is not committed |
 | Backups | The repository is the backup; large binaries go through Git LFS |
 | Testing | Every change: launch, check `error.log`, record result in the commit message |

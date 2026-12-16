@@ -83,12 +83,12 @@ Suggested notes files: `01-start-date-ages.md`, `02-religion-culture.md`, `03-go
 
 | # | Question | Doc | Result |
 |---|---|---|---|
-| B3.1 | How are locations, provinces, areas, regions and sub-continents defined? | 08 | |
+| B3.1 | How are locations, provinces, areas, regions and sub-continents defined? | 08 | Partial: see research/04 (hierarchy continent to location). |
 | B3.2 | How does the map editor create a new map, and what does it export? Which tool do we use? | 08 | |
 | B3.3 | Can the map be much smaller than vanilla without breaking markets, institutions or ages? | 08 | |
-| B3.4 | How are rivers, ports, sea zones, impassable terrain and wasteland defined? | 08 | |
+| B3.4 | How are rivers, ports, sea zones, impassable terrain and wasteland defined? | 08 | Partial: see research/04 (lists in default.map). |
 | B3.5 | How are markets, market centres and market attraction defined? Can we place centres by hand? | 06 | |
-| B3.6 | How are goods, resource gathering and buildings defined; how hard is a new good? | 06 | |
+| B3.6 | How are goods, resource gathering and buildings defined; how hard is a new good? | 06 | Partial: see research/04 (raw_material per location). |
 | B3.7 | How are roads and infrastructure defined? Can we remove the rail and modern tiers? | 06 | |
 | B3.8 | How are control, proximity and starting production/wealth seeded? | 06 | |
 | B3.9 | How many locations can the game handle for performance and AI? | 08 | |

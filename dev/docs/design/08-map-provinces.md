@@ -89,6 +89,10 @@ EU5 divides the world into a hierarchy of units. From public descriptions and do
 | **Rivers, roads** | Features crossing locations; rivers affect movement and trade; roads are infrastructure | Verified (roads, doc 06) |
 | **Heightmap, terrain painting, decals** | The visual and terrain map | Verified (doc 03: map editor, needs 32 GB RAM) |
 
+**Verified from the vanilla files** (see `dev/docs/research/04-map-economy.md`): the hierarchy is continent, sub-continent, region, area,
+province, location; each location has a colour on `locations.png`, a template (topography, vegetation, climate, culture, religion, one
+`raw_material`) and optionally a port. Vanilla has about 28,500 entries, so our ~750 locations are a small map by comparison.
+
 Our map must therefore define: location borders, their names, their terrain, their goods and the pops (doc 06),
 plus sea zones, rivers, ports and wasteland.
 

@@ -21,7 +21,7 @@ Canon comes first: Sapkowski's books, then the games. Where canon is silent, whi
 ## Layout
 
 ```
-mod/                      everything the game loads: this folder is the mod
+ard-feainn/               everything the game loads: this folder is the mod
   .metadata/              mod metadata
   in_game/                game content (common scripts, gfx, map)
   main_menu/              main menu assets
@@ -34,7 +34,7 @@ dev/                      everything else (not loaded by the game)
 README.md, .gitignore, .gitattributes   repository files (must stay in the root)
 ```
 
-Only `mod/` goes into the game's mod folder (see the setup guide). Game paths such as `in_game/common` in the docs are relative to `mod/`.
+Only `ard-feainn/` goes into the game's mod folder (see the setup guide). Game paths such as `in_game/common` in the docs are relative to `ard-feainn/`.
 
 ## Large files
 
