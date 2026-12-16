@@ -26,6 +26,7 @@ in_game/         game content (common scripts, gfx, map)
 main_menu/       main menu assets
 loading_screen/  loading screens
 docs/design/     design documents (timeline, world state, mechanics)
+docs/plan/       development plan: roadmap, M0 setup guide, reconnaissance checklist
 docs/            lore chronicle
 ```
 
