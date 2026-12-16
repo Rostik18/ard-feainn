@@ -1,0 +1,11 @@
+common
+content_source
+events
+fonts
+gfx
+gui
+localization
+map_data
+setup
+gui_validation_settings.json
+terrain_decals.json

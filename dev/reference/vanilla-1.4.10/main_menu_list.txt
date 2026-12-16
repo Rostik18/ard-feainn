@@ -1,0 +1,12 @@
+common
+fonts
+gfx
+gui
+gui_animations
+localization
+music
+notifications
+setup
+tools
+checksum_manifest.txt
+create_mod_tags.json
