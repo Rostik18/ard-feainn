@@ -7,7 +7,7 @@ How to use:
 
 1. Work top to bottom. **Priority A** blocks the vertical slice; **B** blocks a whole system; **C** can wait.
 2. For each question, read the installed game's files (or the generated reference from `script_docs` and `dump_data_types`, see
-   the [setup guide](01-setup-guide-m0.md)) and write the answer in your own words in `docs/research/NN-topic.md`.
+   the [setup guide](01-setup-guide-m0.md)) and write the answer in your own words in `dev/docs/research/NN-topic.md`.
 3. Mark the result: **Yes** (works as designed), **Changes** (works with changes), **No** (not possible), and add the game version.
 4. **Never commit vanilla game files or large quotes.** Record file names, field names and short findings.
 5. Where the table says "Doc", that design doc holds the plan that depends on the answer.

@@ -31,7 +31,7 @@ Sizes are relative effort for one developer: **S** a few evenings, **M** a few w
 | Phase | Goal | Output | Size |
 |---|---|---|---|
 | **P0 Setup** | Mod loads, logs readable, tools installed | M0 done ([guide](01-setup-guide-m0.md)) | S |
-| **P1 Reconnaissance** | Answer the critical questions from vanilla files | Notes in `docs/research/` | M |
+| **P1 Reconnaissance** | Answer the critical questions from vanilla files | Notes in `dev/docs/research/` | M |
 | **Gate A** | Decide what changes in the design | Updated docs; go or no-go on each risky idea | S |
 | **P2 Vertical slice** | One playable corner on the vanilla map | M1 to M5 (doc 03), plus the first events | M |
 | **Gate B** | Does the slice work in the game? | List of surprises; update plan | S |
@@ -65,7 +65,7 @@ The full list (about 60 questions) is in the [reconnaissance checklist](02-recon
 Rules:
 
 - **Do not commit vanilla game files** to the repository. Write short notes in our own words, with file names but without large quotes.
-- Record findings in `docs/research/NN-topic.md` (new folder), one file per topic.
+- Record findings in `dev/docs/research/NN-topic.md` (new folder), one file per topic.
 - Mark each answer **Verified** with the game version.
 
 ---
@@ -137,7 +137,7 @@ Two ways to make this faster:
 
 - **Claude Code on your computer** with the game folder available lets Claude read vanilla files itself (the Claude Code CLI can
   read local directories). This saves most copy-pasting. We can decide later.
-- A **notes habit**: after every session, add findings to `docs/research/`.
+- A **notes habit**: after every session, add findings to `dev/docs/research/`.
 
 Safe sharing: send only the small pieces needed (a few lines, a file name, a folder listing). Do not post whole vanilla files in chat
 and never commit them.
@@ -151,7 +151,7 @@ and never commit them.
 | Branching | Commit to `main` (decided); small commits, clear messages |
 | Versions | `0.0.x` until the slice works; metadata `version` updated with releases |
 | Issues | Optionally track milestones as GitHub issues; Claude can create them on request |
-| Thumbnail | Own art, 512x512, under 1 MB, `thumbnail.png` in `.metadata/` |
+| Thumbnail | Own art, 512x512, under 1 MB, `thumbnail.png` in `mod/.metadata/` |
 | Licensing | Original assets only; no CD PROJEKT files; the reference map is not committed |
 | Backups | The repository is the backup; large binaries go through Git LFS |
 | Testing | Every change: launch, check `error.log`, record result in the commit message |

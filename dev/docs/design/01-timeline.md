@@ -101,7 +101,7 @@ The books do not treat the games as canon, but the games take the books as their
 
 ## 3. Known conflicts
 
-1. **Lara Dorren and Cregennan:** dated 1060 in one source and about 1140 in another. Pick one and record it in `docs/lore-chronicle.md`.
+1. **Lara Dorren and Cregennan:** dated 1060 in one source and about 1140 in another. Pick one and record it in `dev/docs/lore-chronicle.md`.
 2. **Origin of the witchers:** "10th century" versus exact years such as 967. Our start year of 1000 falls right after, so the schools are young at game start.
 3. **Ciri's birth:** 1251, 1252 or 1253. Irrelevant before 1250.
 4. **Wiki reliability:** many dates in sections 1 and 2.2 come from fan wikis, not from the books. The first task for lore research is to verify the key ones against the texts.
