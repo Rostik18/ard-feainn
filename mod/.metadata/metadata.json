@@ -1,9 +1,0 @@
-{
-  "name": "Ard Feainn",
-  "id": "ard_feainn",
-  "version": "0.0.1",
-  "supported_game_version": "*",
-  "short_description": "A Witcher total conversion for Europa Universalis V, starting in the year 1000.",
-  "tags": ["Total Conversion", "Fantasy"],
-  "relationships": []
-}
