@@ -94,20 +94,26 @@ Misspelled folder names are silently ignored, so keep the exact names.
 
 ## 7. Generate reference data (the key tool)
 
-The wiki says the console commands `dump_data_types` and `script_docs` generate reference data **from your installed game**: the
-first writes to `logs/data_types`, the second to the `docs` folder (**Verified**, doc 03). These files list exact names of scopes,
-triggers, effects and data types. They are the authoritative reference for everything we write.
+**Verified on the EU5 modding wiki:**
 
-Steps (Check how to open the console in your installation):
+- Add the Steam launch option **`-debug_mode`** (Steam, game Properties, Launch Options). It activates the console and in-game developer tools,
+  and hotloads most mod file changes (a few files, such as `on_action`, are not covered).
+- In the game, open the console with **`~`** while debug mode is active.
+- Run **`script_docs`**: writes effects, triggers and scopes to `Documents\Paradox Interactive\Europa Universalis V\docs`.
+- Run **`dump_data_types`**: writes to `Documents\Paradox Interactive\Europa Universalis V\logs\data_types`. The wiki calls it "the most reliable
+  technical documentation you can get".
+- With debug mode there is a button that opens `error.log` and shows its line count.
+- Optional launch option `--ignore-disable-mods-on-crash`: after a crash during loading the game normally disables all mods next time; this keeps the playset.
 
-1. Start the game with the mod enabled (or without; both work).
-2. Open the console and run `script_docs` and `dump_data_types`.
-3. Find the output folders and note their locations.
-4. **Do not commit these dumps** to the repository (they derive from the game). Keep them locally and use them to answer questions.
+These commands do not exist without debug mode, which is why they could not be found before. Keep the output folders **out of the repository**
+(they derive from the game); use them locally to answer questions.
 
-If you can, send Claude a **short listing** of the generated file names (not the contents). That tells us what exists.
+Steps:
 
----
+1. Set `-debug_mode` and start the game with the mod enabled.
+2. Press `~`, run `script_docs`, then `dump_data_types`.
+3. Open the two output folders and note what is inside.
+4. Send Claude a **listing of file names** from those folders (see the vanilla tree listing in section 11).
 
 ## 8. First tiny change (M1 preview)
 
@@ -139,3 +145,16 @@ After M0 or when stuck, copy into the chat:
 4. A listing of the **top-level folders** inside the game's `game` folder (names only).
 
 Then we continue with the [reconnaissance checklist](02-recon-checklist.md).
+
+---
+
+## 11. Save name-only listings of the vanilla game (for Claude)
+
+File and folder **names** let Claude find the right place without reading vanilla contents. In the game's `game` folder, create text files with names only,
+for example:
+
+- Windows PowerShell: `Get-ChildItem -Recurse -Name .\in_game | Out-File tree_in_game.txt` and the same for `main_menu`.
+- Linux or macOS: `find in_game -type f | sort > tree_in_game.txt`.
+
+Do the same for the output of `script_docs` and `dump_data_types`. Put the listings in `dev/docs/research/` (for example `vanilla-tree-in_game.txt`) and
+commit them. They contain names only, no game content.
