@@ -1,0 +1,1 @@
+# Ard Feainn: intentionally empty. Replaces the vanilla country flavour events (replace_paths).

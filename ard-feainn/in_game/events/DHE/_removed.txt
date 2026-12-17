@@ -1,0 +1,1 @@
+# Ard Feainn: country flavour events (vanilla DHE) removed on purpose; own events go in af_*.txt.

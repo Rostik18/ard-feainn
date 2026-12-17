@@ -1,4 +1,5 @@
-﻿age_1_traditions = {
+﻿# Ard Feainn: four ages (doc 07). Values are copied from vanilla ages 1 to 4 for now and will be tuned.
+age_1_traditions = {
 	year = 1
 	price_stability = 0.1
 	max_price = 3
@@ -50,8 +51,9 @@
 	}
 	
 }
-age_2_renaissance = {
-	year = 1342		#5 years shorter
+
+age_2_crowns_and_chapters = {
+	year = 1100		
 	price_stability = 0.1
 	max_price = 3
 	known_goods_demand_threshold = 80
@@ -110,8 +112,9 @@ age_2_renaissance = {
 		cossacks_estate = 1
 	}
 }
-age_3_discovery = {
-	year = 1437
+
+age_3_empire = {
+	year = 1180
 	price_stability = 0.08
 	max_price = 4
 	hegemons_allowed = yes
@@ -171,8 +174,9 @@ age_3_discovery = {
 		cossacks_estate = 1
 	}
 }
-age_4_reformation = {
-	year = 1537
+
+age_4_northern_wars = {
+	year = 1240
 	price_stability = 0.06
 	max_price = 5
 	hegemons_allowed = yes
@@ -238,155 +242,4 @@ age_4_reformation = {
 
 
 }
-age_5_absolutism = {
-	year = 1637
-	price_stability = 0.04
-	max_price = 5
-	hegemons_allowed = yes
-	known_goods_demand_threshold = 20
-	burgher_max_trade_range = 1000
-	months_for_exploration_spread = 600
-	bureaucracy_maintenance_multiplier = 1.0
-	
-	unique = {
-		revoke_privilege_cost_modifier = -0.33
-		global_integration_speed_modifier = 0.25
-	}
 
-	
-	modifier = {
-		expected_army_size_modifier = 8.0
-		expected_navy_size_modifier = -0.16	# expected navy size at 84%
-		levy_maintenance_modifier = 0.75
-
-		estate_building_destruction_satisfaction_impact = -0.2
-
-		lack_of_control_impact_on_warscore = 0.8
-
-		global_war_score_efficiency = 0.2
-
-		construction_center_max_level = 2
-
-		global_free_building_levels_modifier = 0.5
-
-		subject_pays_colonial_cost_modifier = 1.0
-
-		subject_loyalty = -10
-
-		global_navy_levy_size_modifier = -2.0
-
-		antagonism_religion_influence = 0.1
-		antagonism_culture_influence = 0.2
-		antagonism_government_type_influence = 0.2
-		antagonism_societal_value_influence = 0.1
-	}
-
-	goods_demand = {
-		global_liquor_pop_demand    = 1.0	# gin, rum, cognac all established luxury goods
-		global_tobacco_pop_demand   = 1.0	# major plantation good; colonial economies built on it
-		global_coffee_pop_demand    = 0.5	# coffee houses in London, Paris, Amsterdam
-		global_sugar_pop_demand     = 1.25	# mass consumption in Europe
-		global_tea_pop_demand       = 0.5	# Dutch/English East India Company tea trade
-	}
-
-	war_score_from_battles = -0.15
-	mercenaries = -0.40
-	mercenary_starting_experience = 10
-	efficiency = 0.2
-	victory_card = 4
-
-
-	max_ai_privilege_per_estate = {
-		nobles_estate = 4
-		clergy_estate = 4
-		burghers_estate = 4
-		peasants_estate = 2
-		dhimmi_estate = 2
-		tribes_estate = 1
-		cossacks_estate = 1
-	}
-	
-	min_ai_privilege_per_estate = {
-		nobles_estate = 3
-		clergy_estate = 2
-		burghers_estate = 3
-		peasants_estate = 1
-		dhimmi_estate = 1
-		tribes_estate = 0
-		cossacks_estate = 0
-	}
-
-
-}
-age_6_revolutions = {
-	year = 1737
-	price_stability = 0.02
-	max_price = 5
-	hegemons_allowed = yes
-	known_goods_demand_threshold = 10
-	burgher_max_trade_range = 1100
-	bureaucracy_maintenance_multiplier = 1.1
-
-	months_for_exploration_spread = 300
-	unique = {
-		global_war_score_efficiency = 1.0
-		subject_loyalty = -30
-	}
-
-	modifier = {
-		expected_army_size_modifier = 16.0
-		levy_maintenance_modifier = 1.0
-
-		lack_of_control_impact_on_warscore = 1.0
-
-		estate_building_destruction_satisfaction_impact = -0.4
-
-		construction_center_max_level = 5
-
-		global_free_building_levels_modifier = 1.0
-
-		global_navy_levy_size_modifier = -2.0
-
-		subject_pays_colonial_cost_modifier = 2.0
-
-		antagonism_culture_influence = 0.1
-		antagonism_societal_value_influence = 0.2
-		antagonism_government_type_influence = 0.25
-	}
-
-	goods_demand = {
-		global_liquor_pop_demand    = 1.5	# gin era, rum trade, vodka mainstream in East
-		global_tobacco_pop_demand   = 1.5	# dominant luxury commodity globally
-		global_coffee_pop_demand    = 1.25	# major global luxury good
-		global_sugar_pop_demand     = 1.75	# near-staple food additive
-		global_tea_pop_demand       = 1.5	# enormous demand; British colonial policy built on it
-	}
-
-	mercenaries = -0.9
-	mercenary_starting_experience = 5
-	war_score_from_battles = -0.2
-
-	
-	efficiency = 0.1
-	victory_card = 5
-
-	max_ai_privilege_per_estate = {
-		nobles_estate = 0
-		clergy_estate = 0
-		burghers_estate = 0
-		peasants_estate = 0
-		dhimmi_estate = 0
-		tribes_estate = 0
-		cossacks_estate = 0
-	}
-	
-	min_ai_privilege_per_estate = {
-		nobles_estate = 0
-		clergy_estate = 0
-		burghers_estate = 0
-		peasants_estate = 0
-		dhimmi_estate = 0
-		tribes_estate = 0
-		cossacks_estate = 0
-	}
-}
