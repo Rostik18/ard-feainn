@@ -1,0 +1,29 @@
+﻿# Ard Feainn: Nilfgaardian national advances
+
+nil_alba_spearmen_advance = {
+	age = age_1_traditions
+
+	potential = {
+		has_or_had_tag = NIL
+	}
+
+	unlock_unit = a_nil_alba_spearmen
+
+	requires = unlock_feudal_levy_advance
+
+	allow_children = no
+}
+
+nil_black_lancers_advance = {
+	age = age_1_traditions
+
+	potential = {
+		has_or_had_tag = NIL
+	}
+
+	unlock_unit = a_nil_black_lancers
+
+	requires = unlock_feudal_levy_advance
+
+	allow_children = no
+}

@@ -1,0 +1,60 @@
+﻿# Ard Feainn: Nilfgaardian unique units (doc 09). Test set: one infantry and one cavalry line.
+
+# Disciplined pikes of the lower Alba. Strong on defence, slow.
+a_nil_alba_spearmen = {
+	copy_from = a_age_1_traditions_heavy_infantry
+	is_special = yes
+	family = alba_spearmen
+
+	strength_damage_taken = -0.10
+	morale_damage_taken = -0.10
+	initiative = -0.25
+
+	buildable = yes
+	country_potential = {
+		has_or_had_tag = NIL
+	}
+
+	location_potential = {
+	}
+
+	#root = location. Checks location_potential first so don't need that scripting in
+	mercenaries_per_location = {
+		pop_type = nobles
+		multiply = 0.1
+	}
+
+	maintenance_demand = early_heavy_infantry_maintenance
+
+	gfx_tags = { heavy_tag }
+}
+
+# Armoured horse of the black-and-gold. Strong on the charge on open ground.
+a_nil_black_lancers = {
+	copy_from = a_age_1_traditions_heavy_cavalry
+	is_special = yes
+	family = black_lancers
+
+	buildable = yes
+	country_potential = {
+		has_or_had_tag = NIL
+	}
+
+	location_potential = {
+	}
+
+	mercenaries_per_location = {
+		pop_type = nobles
+		multiply = 0.1
+	}
+
+	combat = {
+		grasslands = 0.10
+		farmland = 0.10
+		mountains = -0.10
+	}
+
+	maintenance_demand = heavy_cavalry_maintenance
+
+	gfx_tags = { heavy_tag }
+}
