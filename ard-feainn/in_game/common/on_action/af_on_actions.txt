@@ -1,10 +1,7 @@
-# Ard Feainn: M1 test hook. Fires the test event for every human player once the lobby is done.
-# (on_game_start runs before players are assigned, so is_human is not yet reliable there.)
-on_game_started_after_lobby = {
-	effect = {
-		every_country = {
-			limit = { is_human = yes }
-			trigger_event_non_silently = af_test.1
-		}
+# Ard Feainn: M1 test hook. The monthly country pulse offers the test event to every country;
+# the event itself only fires for a human player, once per campaign.
+monthly_country_pulse = {
+	events = {
+		af_test.1
 	}
 }

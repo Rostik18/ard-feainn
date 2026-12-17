@@ -5,6 +5,11 @@ af_test.1 = {
 	title = af_test.1.title
 	desc = af_test.1.desc
 	outcome = neutral
+	fire_only_once = yes
+
+	trigger = {
+		is_human = yes
+	}
 
 	option = {
 		name = af_test.1.a
