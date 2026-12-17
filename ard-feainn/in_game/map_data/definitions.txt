@@ -1103,7 +1103,7 @@
 				cordoba_province = { not_eligible_for_dynamic_country_name = yes cordoba baena carpio espiel fuenteovejuna lucena palma_del_rio pedroche santa_eufemia }
 				huelva_province = { huelva almonaster_la_real aracena aroche ayamonte niebla puebla_de_guzman }
 				jaen_province = { not_eligible_for_dynamic_country_name = yes jaen andujar baeza cazorla jodar martos ubeda }
-				sevilla_province = { not_eligible_for_dynamic_country_name = yes sevilla carmona constantina coria_del_rio ecija moron olvera osuna sanlucar_la_mayor }
+				sevilla_province = { not_eligible_for_dynamic_country_name = yes sevilla af_test_loc carmona constantina coria_del_rio ecija moron olvera osuna sanlucar_la_mayor }
 			}
 			granada_area = { not_eligible_for_dynamic_country_name = yes 
 				almeria_province = { almeria almanzora baza gergal huescar mojacar velez_rubio filambres_range }

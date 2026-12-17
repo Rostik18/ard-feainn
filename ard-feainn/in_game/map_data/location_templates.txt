@@ -28571,3 +28571,5 @@ pacific_tasmania_current9 = { topography = deep_ocean climate = oceanic movement
 pacific_tasmania_current10 = { topography = deep_ocean climate = oceanic movement_assistance = { 36.95 86.86 }}
 zealandia_sea = { topography = ocean_wasteland climate = continental}
 eastern_southern_ocean = { topography = ocean_wasteland climate = oceanic}
+
+af_test_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = catholic culture = castilian raw_material = wheat}

@@ -42266,3 +42266,5 @@ munduyskoye_lake = 00b7a6
 #UNUSED = 11d2f6
 
 
+
+af_test_loc = 123456
