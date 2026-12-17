@@ -11,7 +11,7 @@ NIL = {
 	difficulty = 2
 }
 
-TEM = {
+TMX = {
 	color = hsv360 { 210 60 70 }
 	color2 = rgb { 20 20 20 }
 	unit_color0 = hsv360 { 210 60 70 }
@@ -23,7 +23,7 @@ TEM = {
 	difficulty = 2
 }
 
-RED = {
+RDN = {
 	color = hsv360 { 0 70 65 }
 	color2 = rgb { 20 20 20 }
 	unit_color0 = hsv360 { 0 70 65 }
@@ -35,7 +35,7 @@ RED = {
 	difficulty = 2
 }
 
-NOV = {
+NVG = {
 	color = hsv360 { 45 30 85 }
 	color2 = rgb { 20 20 20 }
 	unit_color0 = hsv360 { 45 30 85 }

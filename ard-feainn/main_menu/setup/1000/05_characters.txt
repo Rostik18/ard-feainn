@@ -27,7 +27,7 @@ character_db = {
 		birth_date = 955.2.1
 		birth = brandenburg
 		dynasty = af_tem_dynasty
-		tag = TEM
+		tag = TMX
 	}
 	af_red_ruler = {
 		first_name = { name = name_eric }
@@ -37,7 +37,7 @@ character_db = {
 		birth_date = 958.9.1
 		birth = meissen
 		dynasty = af_red_dynasty
-		tag = RED
+		tag = RDN
 	}
 	af_nov_ruler = {
 		first_name = { name = name_eric }
@@ -47,6 +47,6 @@ character_db = {
 		birth_date = 962.5.1
 		birth = lubeck
 		dynasty = af_nov_dynasty
-		tag = NOV
+		tag = NVG
 	}
 }
