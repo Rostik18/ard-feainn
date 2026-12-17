@@ -46,6 +46,13 @@ seven_years_war = {
 	on_start = {
 		c:TMX = { trigger_event_non_silently = seven_years_war.1 }
 		c:RDN = { trigger_event_non_silently = seven_years_war.1 }
+		c:TMX = { add_casus_belli = { target = c:RDN type = casus_belli:cb_seven_years_war } }
+		c:RDN = { add_casus_belli = { target = c:TMX type = casus_belli:cb_seven_years_war } }
+	}
+
+	on_ended = {
+		c:TMX = { remove_casus_belli = { target = c:RDN type = casus_belli:cb_seven_years_war } }
+		c:RDN = { remove_casus_belli = { target = c:TMX type = casus_belli:cb_seven_years_war } }
 	}
 
 	tooltip = {

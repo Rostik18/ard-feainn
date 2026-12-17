@@ -1,0 +1,16 @@
+﻿# Ard Feainn war goals
+seven_years_war_wargoal = {
+	type = superiority
+	war_name = "SEVEN_YEARS_WAR_NAME"
+	war_name_is_country_order_agnostic = yes
+
+	attacker = {
+		conquer_cost = 0.75
+		subjugate_cost = 0.75
+	}
+	defender = {
+		conquer_cost = 0.75
+		subjugate_cost = 0.75
+	}
+	ticking_war_score = 0.5
+}
