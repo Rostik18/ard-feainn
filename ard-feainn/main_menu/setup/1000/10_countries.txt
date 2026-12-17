@@ -122,5 +122,21 @@ countries = {
 		tolerated_cultures = { tavastian karelian kvens }
 	}
 
+
+	NIL = {
+		own_control_core = {
+			sevilla cordoba cadiz huelva ecija carmona malaga
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = af_nil_ruler
+		}
+		capital = sevilla
+		dynasty = af_nil_dynasty
+	}
+
 	}
 }

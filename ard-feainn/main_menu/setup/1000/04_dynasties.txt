@@ -1,2 +1,17 @@
-# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
-include = "setup/1337/04_dynasties"
+dynasty_manager = {
+	default_dynasty = { name = { name = default_dynasty } home = vattnajokull }	#just for default coat of arms
+	af_swe_dynasty = {
+		name = { name = af_swe_dynasty }
+		dynasty_name_type = location
+		home = linkoping
+		male_names = { name_birger name_eric name_magnus }
+		female_names = { name_catherine name_christine }
+	}
+	af_nil_dynasty = {
+		name = { name = af_nil_dynasty }
+		dynasty_name_type = location
+		home = sevilla
+		male_names = { name_birger name_eric name_magnus }
+		female_names = { name_catherine name_christine }
+	}
+}
