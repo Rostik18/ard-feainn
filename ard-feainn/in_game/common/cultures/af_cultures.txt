@@ -1,0 +1,15 @@
+﻿# Ard Feainn cultures
+nilfgaardian = {
+	language = nilfgaardian_dialect
+
+	color = rgb { 200 170 40 }
+
+	tags = { western_european_gfx european_gfx }
+
+	opinions = {
+	}
+
+	culture_groups = {
+		alba_group
+	}
+}

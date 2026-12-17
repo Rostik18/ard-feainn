@@ -1,0 +1,9 @@
+﻿# Ard Feainn culture groups
+alba_group = {
+	country_modifier = {
+	}
+	character_modifier = {
+	}
+	location_modifier = {
+	}
+}

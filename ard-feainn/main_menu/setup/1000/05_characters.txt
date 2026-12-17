@@ -11,8 +11,8 @@ character_db = {
 	}
 	af_nil_ruler = {
 		first_name = { name = name_magnus }
-		culture = swedish
-		religion = catholic
+		culture = nilfgaardian
+		religion = great_sun_religion
 		adm = 70 dip = 60 mil = 65
 		birth_date = 965.7.1
 		birth = sevilla

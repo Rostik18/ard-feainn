@@ -1,0 +1,5 @@
+﻿# Ard Feainn religion groups
+witcher_faith_group = {
+	color = rgb { 200 170 40 }
+	convert_slaves_at_start = no
+}

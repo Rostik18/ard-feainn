@@ -1,0 +1,26 @@
+﻿# Ard Feainn languages. Elder Speech roots: Nilfgaardian is a descendant dialect (doc 05).
+elder_speech_language = {
+	color = rgb { 190 160 40 }
+
+	family = celtic_language_family
+
+	male_names = {
+		name_birger name_eric name_magnus name_albert name_arnold name_charles
+	}
+	female_names = {
+		name_catherine name_christine
+	}
+	dynasty_names = {
+	}
+
+	dialects = {
+		nilfgaardian_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+		}
+	}
+}

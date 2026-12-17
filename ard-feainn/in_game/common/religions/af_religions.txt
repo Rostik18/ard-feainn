@@ -1,0 +1,49 @@
+﻿# Ard Feainn religions. Great Sun is a minor cult at 1000; Eternal Fire is off until scripted.
+great_sun_religion = {
+	color = rgb { 220 170 30 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		prestige_from_land_battle = 0.1
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+melitele_religion = {
+	color = rgb { 120 170 90 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+eternal_fire_religion = {
+	color = rgb { 220 90 30 }
+	group = witcher_faith_group
+	enable = 9999.1.1 # appears through a late event (doc 05)
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
