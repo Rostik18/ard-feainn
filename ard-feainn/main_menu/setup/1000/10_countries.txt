@@ -124,6 +124,8 @@ countries = {
 
 
 	NIL = {
+		# discovered_regions (removes the fog of war over the country's own and neighbouring regions)
+		include = "expl_scandinavia"
 		own_control_core = {
 			sevilla cordoba cadiz huelva ecija carmona malaga
 		}
