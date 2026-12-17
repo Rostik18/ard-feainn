@@ -135,6 +135,20 @@ countries = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = af_nil_ruler
+
+			# The Senate: modelled as an assembly where the nobles dominate (doc 06).
+			centralization_vs_decentralization = -40
+			aristocracy_vs_plutocracy = -50
+			parliament = {
+				parliament_type = assembly
+			}
+			privilege = {
+				#nobles
+				auxilium_et_consilium
+				nobles_land_rights
+				noble_marriage_rights
+				noble_fortification_licenses
+			}
 		}
 		capital = sevilla
 		dynasty = af_nil_dynasty

@@ -121,3 +121,8 @@ So an institution is defined by age, rules to spawn and spread values; we set wh
 - What `checksum_manifest.txt` does with modified files.
 - How `replace_paths` in `metadata.json` interacts with the setup folders (mods replace `in_game/common/advances` and so on).
 - Events folder syntax for `dynamic_historical_event` (not copied yet).
+
+## 11. Senate finding (M5)
+
+- A new estate type is **not** a cheap data entry: estates are tied to pop types (nobles, clergy, burghers, peasants ...), the estate block is about 270 lines of satisfaction, power and opinion scripting, and privileges, agenda and parliament rules all key on estate names. Decision: **the Senate is the nobles estate under the `assembly` parliament type** in Nilfgaard, with decentralised societal values and noble privileges. Flavour (Senate names, events, the "Torres moment" that dissolves it) is done with events and localisation.
+- To test in game: parliament screen for Nilfgaard shows an assembly; nobles estate holds the power.
