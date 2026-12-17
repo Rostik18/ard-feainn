@@ -1,2 +1,3 @@
-# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
-include = "setup/1337/20_rivals"
+# M2b stub: empty on purpose.
+diplomacy_manager = {
+}

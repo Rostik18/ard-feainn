@@ -1,2 +1,126 @@
-# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
-include = "setup/1337/10_countries"
+# M2b: one test country (SWE) with an own ruler; every other vanilla country is dropped.
+current_age = age_1_traditions
+
+countries = {
+	countries = {
+
+	SWE = {
+		own_control_core = {
+
+			stockholm norrtalje nykoping arboga kastelholm
+			enkoping uppsala kolmarden soderkoping norrkoping
+			linkoping alvastra vadstena strangnas tierp
+			heby vasteras oppunda nora sala orebro riseberga
+			goksholm skinskatteberg sodertalje linde grythyttan
+
+			tjust sevede handbord kalmar kinda jonkoping oland
+			vallsjo vetlanda albo konga vaxjo uppvidinge ljungby trollaborg waestbo
+			hjo tiveden vartofta skara lodose utlandet ekholm falkoping allingsas bogesund lidkoping skene
+
+			visby slite hoborg
+			gefle hedesunda hamrange ockelbo
+
+			varnum tingvalla nas nordmark farnebo fryksdal josse gillberg
+			dalaborg amal vedbo
+
+			hudiksvall alfta soderala hogdal selanger havero
+			avesta falun leksand grange malung mora hedemora orsa soderbarke stora_tuna floda
+
+			harnosand solatunum ramsele sjalevad anundsjo grundsunda
+
+			umea lulea
+
+			abo poytis sauvo nystad
+			helsinge ekenas sjundea porvoo kymi_fi
+
+			vyborg villmanstrand veckelax vederlax beryozovskoye
+			ikalis raumo bjorneborg hvittis sastmola birkala sastamala
+			korsholm koppo
+			hollola lohja tavastehus janakkala forssa liljendal jamsa
+
+			valkeasaari kyyrola
+		}
+
+
+
+		own_control_colony = {
+			 asele
+		}
+
+
+		include = "expl_scandinavia"
+		include = "catholic_monarchy"
+
+		country_rank = rank_kingdom
+
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			ruler = af_swe_ruler
+			heir_selection = cognatic_primogeniture
+
+
+
+
+
+			regnal_numbers = {
+				name_john = 2
+				name_birger = 2
+				name_eric = 11
+				name_charles = 7
+			}
+
+			laws = {
+				marriage_law = monogamous_marriage
+				heir_religion_law = heir_same_religion
+			}
+
+			reforms = {
+				alsno_stadga
+			}
+
+
+			centralization_vs_decentralization = 25
+			traditionalist_vs_innovative = 30
+			spiritualist_vs_humanist = -50
+			aristocracy_vs_plutocracy = -30
+			serfdom_vs_free_subjects = 50
+			mercantilism_vs_free_trade = -10
+			belligerent_vs_conciliatory = 10
+			quality_vs_quantity = -5
+			offensive_vs_defensive = -20
+			land_vs_naval = -10
+			capital_economy_vs_traditional_economy = 90
+			individualism_vs_communalism = -20
+			outward_vs_inward = -30
+
+			privilege = {
+				#nobles
+				auxilium_et_consilium
+				nobles_land_rights
+				noble_marriage_rights
+				noble_fortification_licenses
+
+				#clergy
+				clergy_literacy_rights
+				clergy_enforced_unity
+
+				#burghers
+				market_fairs
+
+				#peasants
+				peasants_free_peasantry
+				peasants_represented_in_parliament
+				land_owning_farmers
+			}
+
+		}
+
+		capital = stockholm
+
+		accepted_cultures = { finnish gutnish }
+		tolerated_cultures = { tavastian karelian kvens }
+	}
+
+	}
+}
