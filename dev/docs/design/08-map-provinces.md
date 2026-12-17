@@ -230,3 +230,8 @@ installed game to be examined first (milestones M1 to M3).
 - EU5 information from doc 03 and from third-party guides: **To verify** against the game files.
 
 The reference map shows the 13th-century world. Everything about the 1000 map is `[mod]` projection.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Still open after Gate A: map size, `nodes.dat` regeneration, map editor (risk item 15). Everything else about the map pipeline is data.

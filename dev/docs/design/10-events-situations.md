@@ -339,3 +339,11 @@ entries. Start with 30 high-quality events, then grow.
 
 Dates and canon events keep the confidence tags of doc 01 (mostly `[fan]`, Low to Medium for the early period).
 All EU5 field names come from the wiki and are **To verify** against the game's own documentation.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Event format: `events/readme.txt` (namespace first; types country/location/unit/exploration/age event; `dynamic_historical_event = { tag from to monthly_chance }`; options with `ai_chance`). On-actions: `common/on_action/on_actions.info`.
+- Localisation: `main_menu/localization/english/<topic>/*_l_english.yml` (UTF-8 BOM, `l_english:`, keys like `ns.1.title`); `in_game/localization` holds only script-system strings.
+- Situations: 23 files; special actions in `common/generic_actions` with `type = situation`; disasters: 40 event files in `events/disaster`.
+- Hard dates exist inside vanilla content; we do not keep those files.

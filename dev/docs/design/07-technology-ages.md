@@ -226,3 +226,10 @@ and Mahakam trade roads; the Chapter follows mage influence.
 
 The age dates and many mechanics come from third-party guides that disagree, so the whole of section 2 is **To verify** against the game files.
 Witcher technology levels in section 3 are `[fan]`/`[games]` impressions and not canon tables.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Ages are blocks in `common/age/00_default.txt` with a `year` field; age 1 starts at year 1. Our four ages are four blocks (1, 1100, 1180, 1240). Generic content is age-gated (e.g. the coup disaster needs not-age-1), so one long age would disable much of it.
+- Advances: 227 vanilla files; national tracks are `country_*.txt` with `potential = { has_or_had_tag }`. Replace the folder with our own set.
+- Institutions: one file per age, birth place set in setup `02_core.txt`.

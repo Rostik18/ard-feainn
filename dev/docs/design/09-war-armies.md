@@ -339,3 +339,9 @@ not fill every army. Mages are **characters first** (doc 04), not mass units `[m
 
 Wiki figures for army sizes and battle losses conflict between pages, so all numbers here are `[fan]` Low and are replaced by balance values later.
 Everything about unit mapping into EU5 is **To verify** against the game files.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Unit types use `copy_from` templates per category and age; exclusivity via `country_potential` / `location_potential`. Artillery is a category (siege engines can reuse it).
+- Mercenaries exist (effects and `events/mercs.txt`); chivalric orders have their own folder; casus belli: 70 files + `wargoals/`.

@@ -337,3 +337,11 @@ only existing ones renamed (doc 03 notes Estate modding as unread).
 - Prior art: the EU4 mod "Witcher Universalis" (religion and culture lists), as a naming reference only.
 
 Everything in this doc tagged `[fan]` comes from wikis and should be re-checked against the books before it is locked.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- `enable = <date>` on a religion keeps it off until that date or until `enable_religion`: use for Eternal Fire (Great Sun) timing.
+- A religion can hold several gods (`common/gods`, each with `country_modifier`): the Nordling pantheon is one religion with gods, not several religions.
+- Cultures carry `opinions` (kindred, etc.), so elf kinship with Nilfgaard is data. No race concept exists; races are cultures.
+- Vanilla Christian/Muslim systems also live in generic actions and events; we drop those files.

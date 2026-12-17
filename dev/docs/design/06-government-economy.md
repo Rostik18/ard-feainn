@@ -296,3 +296,10 @@ roles in 3.2 and from the physical geography (mountains, rivers, coast). The geo
 
 Everything tagged `[fan]` comes from wikis or fan-written pages and is to be checked against the books before it is locked.
 Most EU5 information comes from third-party guides and is **To verify** against the game files.
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Estates are data blocks (crown, nobles, clergy, burghers, peasants, dhimmi, tribes, cossacks); a Senate estate is probably possible, but must also be added to the age `max_ai_privilege_per_estate` lists (test M5).
+- Parliament types `assembly` and `council` are the first candidates for the Senate; the type can be changed by script.
+- Roads are data (`road_types`); rail and modern tiers can be removed. Goods: 3 files, production methods separate.

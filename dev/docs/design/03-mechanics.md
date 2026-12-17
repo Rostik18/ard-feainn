@@ -127,3 +127,9 @@ Do not commit vanilla game files to this repository; keep notes about them inste
 - [Situations, EU5 wiki](https://eu5.paradoxwikis.com/Situations)
 - [Advance modding, EU5 wiki](https://eu5.paradoxwikis.com/Advance_modding)
 - [Map modding, EU5 wiki](https://eu5.paradoxwikis.com/Map_modding)
+
+
+## Verified in game files (1.4.10, Gate A)
+
+- Start date: a new `bookmark_1000` in `main_menu/common/bookmarks` with its own `setup_folder`; one scenario entry per playable country. The setup folder is a set of numbered files (core, markets, characters, pops, countries, wars, situations ...); `include` lets a file reuse another. Whether an override can remove a location from a country is untested (M2).
+- Seven Years' War follows the Hundred Years' War pattern: situation + casus belli + wargoal + generic actions + events. See [Gate A](../plan/03-gate-a.md).
