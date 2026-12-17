@@ -175,6 +175,23 @@ Ages from doc 07: I = 1000 to 1100, II = 1100 to 1180, III = 1180 to 1240, IV = 
 | S11 | **The Elven Decline / Scoia'tael** | D | III to IV | Elves, dwarves, human realms | Human-elf hatred high after Aelirenn | Guerrillas as rebels; human reaction ranges from pogroms to peace | `[games]` / `[mod]` |
 | S12 | **The Usurper's Wars** | S | III to IV (~1230s to 1250s) | Nilfgaard and the southern realms | A strong non-dynastic commander | Coup, conquest of Metinna, Nazair, Maecht (doc 01) | `[fan]` High |
 
+### 5.1a Planned disasters (owner request, Dec 2026)
+
+Vanilla `common/disasters` was deleted from the mod (it referenced vanilla religions and ages), so **all disasters are ours**. File format (verified from the vanilla readme before deletion): `image`, `monthly_spawn_chance`, `can_start`, `can_end`, `modifier`, plus events with the `disaster_event` category. One disaster per country at a time.
+
+| ID | Disaster | Scope | Idea | Tier |
+|---|---|---|---|---|
+| D1 | **Wild Hunt** (Eredin's riders) | A realm in the north, any age, rare | Spectral raiders strike a country: pop loss, army morale penalty, omens. Ends by an event chain or after a set time. Recurs on a low spawn chance. | 1 |
+| D2 | **Conjunction of the Spheres echoes** | A location or region (Continent, any age) | Planar rifts: monsters appear, witcher contracts spike, mage unrest. A local reminder of the original Conjunction (230 B.R.). Fires more often near ancient ruins. | 1 |
+| D3 | **Plague (Catriona)** | Port countries, ages 2 and 3 | Deadly sickness from the sea: pop loss in ports, trade penalty. Can use the disease system. | 1 |
+| D4 | **Witch hunts** | Realms with mage persecution, age 3 and 4 | Crisis between crown and mages: stability penalty, flight of mages, possible Scoia'tael-style rebels. Ties to the Eternal Fire. | 2 |
+| D5 | **Great famine / long winter** | Northern realms | Harvest failure: food and pop penalties. Preview of the White Frost at the campaign end. | 2 |
+| D6 | **Nilfgaardian succession crisis** | Nilfgaard | Senate against the crown after a ruler's death. | 2 |
+| D7 | **Falka's rebellion** | Redania, age 3 or 4 | Civil war from the Redanian canon; see C-chains. | 1 |
+| D8 | **Monster infestation** | Any frontier region | Local monsters (leshen, griffin, drowner packs) until a witcher arrives; fed by the witcher company system. | 3 |
+
+Technical notes for the implementer: age gating uses `current_age`; disasters must name only our own tags, cultures and religions; the **Eternal Fire** and **Great Sun** are checked with `religion:` triggers.
+
 ### 5.2 Tier 2: event chains
 
 | ID | Name | Age | What happens | Link |
