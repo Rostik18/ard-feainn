@@ -235,3 +235,12 @@ The reference map shows the 13th-century world. Everything about the 1000 map is
 ## Verified in game files (1.4.10, Gate A)
 
 - Still open after Gate A: map size, `nodes.dat` regeneration, map editor (risk item 15). Everything else about the map pipeline is data.
+
+
+## Terms: location, province_definition, province (owner's finding, Dec 2026)
+
+- **location**: the smallest map unit; one colour in `locations.png`, one name in `named_locations`.
+- **province_definition**: a static group of locations written in `definitions.txt` (the `*_province` blocks).
+- **province**: the dynamic in-game province, built from the locations of one `province_definition` that belong to **one owner**. If two states own locations of the same definition, it becomes two game provinces.
+- `provinces.bmp` (EU4) is obsolete. `locations.png` must be RGB, 8 bits per channel, no alpha, standard size 16384 x 8192, and every colour must exist in the game data.
+- **Design consequence:** our "provinces" in docs 02 and 08 are province_definitions; borders between states can cut through them.

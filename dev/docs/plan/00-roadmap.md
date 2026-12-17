@@ -175,3 +175,11 @@ and never commit them.
 1. **Do the M0 guide** ([01-setup-guide-m0.md](01-setup-guide-m0.md)): link the repo into the mod folder and see the mod in the launcher.
 2. **Start P1** with R1 and R2 (start date and ages), the two answers that shape the most work.
 3. Send findings; Claude records them and updates the docs.
+
+## Map experiments (P3)
+
+| Test | Change | Question |
+|---|---|---|
+| T1 | One new 12x12 pixel location `af_test_loc` painted inside vanilla `sevilla`, added to `named_locations`, `definitions` (sevilla_province) and `location_templates` | Does the game accept a modified `locations.png` and a new location, with vanilla `nodes.dat`? |
+| T2 | Remove locations (paint sea over them) | Can the world shrink? |
+| T3 | Own tiny map from scratch | Full pipeline |
