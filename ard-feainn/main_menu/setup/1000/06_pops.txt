@@ -658,4 +658,119 @@ malaga = {
 	define_pop = {	type = peasants	size = 22	culture = nilfgaardian	religion = great_sun_religion }
 	define_pop = {	type = peasants	size = 13.2	culture = nilfgaardian	religion = melitele_religion }
 }
+brandenburg = {
+	define_pop = {	type = nobles	size = 0.002	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = clergy	size = 0.004	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 14.920	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.728	culture = temerian	religion = melitele_religion }
+}
+berlin = {
+	define_pop = {	type = nobles	size = 0.007	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = clergy	size = 0.038	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.933	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.225	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 10.609	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.485	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.356	culture = temerian	religion = melitele_religion }
+}
+teltow = {
+	define_pop = {	type = peasants	size = 14.965	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.739	culture = temerian	religion = melitele_religion }
+}
+potsdam = {
+	define_pop = {	type = clergy	size = 0.001	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.000	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 12.005	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 5.001	culture = temerian	religion = melitele_religion }
+}
+freienwalde = {
+	define_pop = {	type = clergy	size = 0.003	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 6.634	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 15.491	culture = temerian	religion = melitele_religion }
+}
+herzfelde = {
+	define_pop = {	type = clergy	size = 0.002	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.947	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 11.553	culture = temerian	religion = melitele_religion }
+}
+templin = {
+	define_pop = {	type = clergy	size = 0.003	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 14.846	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 6.357	culture = temerian	religion = melitele_religion }
+}
+chojna = {
+	define_pop = {	type = clergy	size = 0.001	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 14.232	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 6.095	culture = temerian	religion = melitele_religion }
+}
+soltyn = {
+	define_pop = {	type = clergy	size = 0.001	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.036	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 6.127	culture = temerian	religion = melitele_religion }
+}
+stendal = {
+	define_pop = {	type = peasants	size = 19.606	culture = temerian	religion = melitele_religion }
+}
+osterburg = {
+	define_pop = {	type = clergy	size = 0.001	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 19.881	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.966	culture = temerian	religion = melitele_religion }
+}
+salzwedel = {
+	define_pop = {	type = peasants	size = 6.481	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 2.591	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.886	culture = temerian	religion = melitele_religion }
+}
+gardelegen = {
+	define_pop = {	type = peasants	size = 9.258	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 3.966	culture = temerian	religion = melitele_religion }
+}
+wittenberge = {
+	define_pop = {	type = peasants	size = 9.963	culture = temerian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 2.478	culture = temerian	religion = melitele_religion }
+}
+meissen = {
+	define_pop = {	type = nobles	size = 0.008	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = clergy	size = 0.180	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 27.254	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.908	culture = redanian	religion = melitele_religion }
+}
+sayda = {
+	define_pop = {	type = clergy	size = 0.026	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 34.387	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 8.583	culture = redanian	religion = melitele_religion }
+}
+freiberg = {
+	define_pop = {	type = nobles	size = 0.005	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = clergy	size = 0.029	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.833	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 16.402	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 2.799	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 0.186	culture = redanian	religion = melitele_religion }
+}
+dresden = {
+	define_pop = {	type = clergy	size = 0.006	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 15.037	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 6.156	culture = redanian	religion = melitele_religion }
+}
+pirna = {
+	define_pop = {	type = clergy	size = 0.014	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 22.096	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 14.716	culture = redanian	religion = melitele_religion }
+}
+annaburg = {
+	define_pop = {	type = peasants	size = 17.533	culture = redanian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.366	culture = redanian	religion = melitele_religion }
+}
+lubeck = {
+	define_pop = {	type = nobles	size = 0.025	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = clergy	size = 0.162	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 3.178	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.306	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.109	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = burghers	size = 0.150	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 7.576	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 4.277	culture = novigradian	religion = melitele_religion }
+	define_pop = {	type = peasants	size = 0.366	culture = novigradian	religion = melitele_religion }
+}
 }

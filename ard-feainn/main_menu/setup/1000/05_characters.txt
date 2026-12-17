@@ -19,4 +19,34 @@ character_db = {
 		dynasty = af_nil_dynasty
 		tag = NIL
 	}
+	af_tem_ruler = {
+		first_name = { name = name_eric }
+		culture = temerian
+		religion = melitele_religion
+		adm = 55 dip = 55 mil = 55
+		birth_date = 955.2.1
+		birth = brandenburg
+		dynasty = af_tem_dynasty
+		tag = TEM
+	}
+	af_red_ruler = {
+		first_name = { name = name_eric }
+		culture = redanian
+		religion = melitele_religion
+		adm = 55 dip = 55 mil = 55
+		birth_date = 958.9.1
+		birth = meissen
+		dynasty = af_red_dynasty
+		tag = RED
+	}
+	af_nov_ruler = {
+		first_name = { name = name_eric }
+		culture = novigradian
+		religion = melitele_religion
+		adm = 55 dip = 55 mil = 55
+		birth_date = 962.5.1
+		birth = lubeck
+		dynasty = af_nov_dynasty
+		tag = NOV
+	}
 }

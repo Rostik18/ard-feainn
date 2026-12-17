@@ -13,3 +13,48 @@ nilfgaardian = {
 		alba_group
 	}
 }
+
+temerian = {
+	language = common_speech_dialect
+
+	color = rgb { 60 90 200 }
+
+	tags = { western_european_gfx european_gfx }
+
+	opinions = {
+	}
+
+	culture_groups = {
+		nordling_group
+	}
+}
+
+redanian = {
+	language = common_speech_dialect
+
+	color = rgb { 190 50 50 }
+
+	tags = { western_european_gfx european_gfx }
+
+	opinions = {
+	}
+
+	culture_groups = {
+		nordling_group
+	}
+}
+
+novigradian = {
+	language = common_speech_dialect
+
+	color = rgb { 220 200 120 }
+
+	tags = { western_european_gfx european_gfx }
+
+	opinions = {
+	}
+
+	culture_groups = {
+		nordling_group
+	}
+}

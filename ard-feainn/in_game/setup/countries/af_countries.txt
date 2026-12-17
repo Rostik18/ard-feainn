@@ -10,3 +10,39 @@ NIL = {
 	description_category = administrative
 	difficulty = 2
 }
+
+TEM = {
+	color = hsv360 { 210 60 70 }
+	color2 = rgb { 20 20 20 }
+	unit_color0 = hsv360 { 210 60 70 }
+	unit_color1 = hsv360 { 0 0 10 }
+	unit_color2 = hsv360 { 0 0 60 }
+	male_regnal_names = { name_birger name_eric name_magnus }
+	female_regnal_names = { name_catherine name_christine }
+	description_category = administrative
+	difficulty = 2
+}
+
+RED = {
+	color = hsv360 { 0 70 65 }
+	color2 = rgb { 20 20 20 }
+	unit_color0 = hsv360 { 0 70 65 }
+	unit_color1 = hsv360 { 0 0 10 }
+	unit_color2 = hsv360 { 0 0 60 }
+	male_regnal_names = { name_birger name_eric name_magnus }
+	female_regnal_names = { name_catherine name_christine }
+	description_category = administrative
+	difficulty = 2
+}
+
+NOV = {
+	color = hsv360 { 45 30 85 }
+	color2 = rgb { 20 20 20 }
+	unit_color0 = hsv360 { 45 30 85 }
+	unit_color1 = hsv360 { 0 0 10 }
+	unit_color2 = hsv360 { 0 0 60 }
+	male_regnal_names = { name_birger name_eric name_magnus }
+	female_regnal_names = { name_catherine name_christine }
+	description_category = administrative
+	difficulty = 2
+}

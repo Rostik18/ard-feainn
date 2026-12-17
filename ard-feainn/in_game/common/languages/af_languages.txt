@@ -10,8 +10,10 @@ elder_speech_language = {
 	female_names = {
 		name_catherine name_christine
 	}
-	dynasty_names = {
-	}
+	patronym_suffix_son = "patronym_suffix_swedish_son"
+	patronym_suffix_daughter = "patronym_suffix_swedish_daughter"
+	location_prefix = "location_prefix_swedish"
+	descendant_suffix = "descendant_suffix_swedish_male"
 
 	dialects = {
 		nilfgaardian_dialect = {
@@ -20,6 +22,46 @@ elder_speech_language = {
 			}
 			female_names = {
 				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_nil_dynasty af_swe_dynasty
+			}
+			lowborn = {
+				Alba Cintar Eiden Gaerwen Mirtwen
+			}
+		}
+	}
+}
+
+common_speech_language = {
+	color = rgb { 90 120 190 }
+
+	family = germanic_language_family
+
+	male_names = {
+		name_birger name_eric name_magnus name_albert name_arnold name_charles
+	}
+	female_names = {
+		name_catherine name_christine
+	}
+	patronym_suffix_son = "patronym_suffix_swedish_son"
+	patronym_suffix_daughter = "patronym_suffix_swedish_daughter"
+	location_prefix = "location_prefix_swedish"
+	descendant_suffix = "descendant_suffix_swedish_male"
+
+	dialects = {
+		common_speech_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_swe_dynasty
+			}
+			lowborn = {
+				Boruta Dorn Kestrel Ravik Velen
 			}
 		}
 	}

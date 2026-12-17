@@ -7,3 +7,12 @@ alba_group = {
 	location_modifier = {
 	}
 }
+
+nordling_group = {
+	country_modifier = {
+	}
+	character_modifier = {
+	}
+	location_modifier = {
+	}
+}

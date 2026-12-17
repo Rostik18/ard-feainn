@@ -154,5 +154,54 @@ countries = {
 		dynasty = af_nil_dynasty
 	}
 
+
+	TEM = {
+		include = "expl_scandinavia"
+		own_control_core = {
+			brandenburg berlin teltow potsdam freienwalde herzfelde templin chojna soltyn stendal osterburg salzwedel gardelegen wittenberge
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = af_tem_ruler
+		}
+		capital = brandenburg
+		dynasty = af_tem_dynasty
+	}
+
+	RED = {
+		include = "expl_scandinavia"
+		own_control_core = {
+			meissen sayda freiberg dresden pirna annaburg
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = af_red_ruler
+		}
+		capital = meissen
+		dynasty = af_red_dynasty
+	}
+
+	NOV = {
+		include = "expl_scandinavia"
+		own_control_core = {
+			lubeck
+		}
+		country_rank = rank_kingdom
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = af_nov_ruler
+		}
+		capital = lubeck
+		dynasty = af_nov_dynasty
+	}
+
 	}
 }
