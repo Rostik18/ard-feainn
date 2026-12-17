@@ -180,6 +180,6 @@ and never commit them.
 
 | Test | Change | Question |
 |---|---|---|
-| T1 | One new 12x12 pixel location `af_test_loc` painted inside vanilla `sevilla`, added to `named_locations`, `definitions` (sevilla_province) and `location_templates` | Does the game accept a modified `locations.png` and a new location, with vanilla `nodes.dat`? |
+| T1 **PASSED (Dec 2026)** | One new 12x12 pixel location `af_test_loc` painted inside vanilla `sevilla`, added to `named_locations`, `definitions` (sevilla_province) and `location_templates` | Does the game accept a modified `locations.png` and a new location, with vanilla `nodes.dat`? **Yes:** the game started, the new location appeared, no change to `nodes.dat` was needed for a 12x12 pixel addition. |
 | T2 | Remove locations (paint sea over them) | Can the world shrink? |
 | T3 | Own tiny map from scratch | Full pipeline |

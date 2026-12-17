@@ -40,3 +40,9 @@ Sources: the owner's folder listings and the files committed in `ard-feainn/in_g
 
 `-debug_mode` Steam launch option enables the console (`~`), `script_docs` (to the `docs` folder) and `dump_data_types` (to `logs/data_types`).
 The earlier note in this repository about removing the `-debug_mode` advice was wrong; it is now back in the setup guide, section 7.
+
+
+## Map test T1 result (Dec 2026)
+
+A new location (colour `123456`, 12x12 pixels) painted into vanilla `locations.png`, named in `named_locations`, listed in a `*_province` in `definitions.txt` and given a `location_templates` line: **the game starts and shows the location**. `nodes.dat` was left unchanged and the game did not object. Open questions: whether pathfinding through the new location is correct without regenerating `nodes.dat` (fine for tests, to be checked with a large new landmass), and whether a **much smaller** or **different** map is accepted (T2, T3).
+Tool note: the cloud session cannot upload LFS files, so large image changes are done locally by the owner (script in `dev/tools/`).

@@ -244,3 +244,7 @@ The reference map shows the 13th-century world. Everything about the 1000 map is
 - **province**: the dynamic in-game province, built from the locations of one `province_definition` that belong to **one owner**. If two states own locations of the same definition, it becomes two game provinces.
 - `provinces.bmp` (EU4) is obsolete. `locations.png` must be RGB, 8 bits per channel, no alpha, standard size 16384 x 8192, and every colour must exist in the game data.
 - **Design consequence:** our "provinces" in docs 02 and 08 are province_definitions; borders between states can cut through them.
+
+## Verified by test T1 (Dec 2026)
+
+New locations can be added to the vanilla map by editing four things consistently: a new colour in `locations.png`, a line in `named_locations`, membership in a `*_province` in `definitions.txt` and a `location_templates` entry. The vanilla `nodes.dat` was not touched and did not stop the game. Plan: continue with T2 (removing locations by painting sea over them) before choosing the drawing tool, so the tool must at least output a 16384 x 8192 RGB PNG with unique colours per location. Image changes go through the owner's machine (LFS).

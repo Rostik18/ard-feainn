@@ -85,7 +85,7 @@ Suggested notes files: `01-start-date-ages.md`, `02-religion-culture.md`, `03-go
 |---|---|---|---|
 | B3.1 | How are locations, provinces, areas, regions and sub-continents defined? | 08 | **Yes.** research/04, 05. |
 | B3.2 | How does the map editor create a new map, and what does it export? Which tool do we use? | 08 | **Open.** Map editor unknown. |
-| B3.3 | Can the map be much smaller than vanilla without breaking markets, institutions or ages? | 08 | **Open.** Test. |
+| B3.3 | Can the map be much smaller than vanilla without breaking markets, institutions or ages? | 08 | **Partly.** Adding a location works (T1). Shrinking: test T2. |
 | B3.4 | How are rivers, ports, sea zones, impassable terrain and wasteland defined? | 08 | **Yes.** research/04. |
 | B3.5 | How are markets, market centres and market attraction defined? Can we place centres by hand? | 06 | **Yes.** `03_markets.txt` / `create_market`; centres by hand. |
 | B3.6 | How are goods, resource gathering and buildings defined; how hard is a new good? | 06 | **Yes.** `goods/` (3 files); production methods separate. |
