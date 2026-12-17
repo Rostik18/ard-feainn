@@ -1,2 +1,10 @@
-# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
-include = "setup/1337/25_area_preferences"
+# M2c: only SWE; the vanilla file creates dozens of other countries as a side effect.
+countries = {
+	countries = {
+		SWE = {
+			area_preferences = {
+				sweden_colonize_finland sweden_colonize_norrland
+			}
+		}
+	}
+}
