@@ -1,0 +1,6 @@
+﻿# Ard Feainn start. M2a: tests that a new start date works, still on the vanilla 1337 world.
+bookmark_1000 = {
+	start_date   = 1000.1.1
+	end_date     = 1272.12.31
+	setup_folder = "setup/1000"
+}

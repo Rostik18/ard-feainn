@@ -1,0 +1,7 @@
+﻿AF_FRA_scenario = {
+	country = FRA
+	flag = FRA_scenario
+	player_playstyle = MILITARY
+	player_proficiency = ADVANCED
+	bookmark = bookmark_1000
+}

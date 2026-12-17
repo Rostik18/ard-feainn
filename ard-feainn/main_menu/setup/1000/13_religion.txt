@@ -1,0 +1,2 @@
+# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
+include = "setup/1337/13_religion"
