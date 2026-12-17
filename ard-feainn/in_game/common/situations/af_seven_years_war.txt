@@ -1,0 +1,77 @@
+﻿# Ard Feainn: the Seven Years' War (doc 01, 10). Temeria (TMX) against Redania (RDN) over Novigrad.
+# Stub: starts as soon as both realms have rulers (TEST: real date is the late 11th century,
+# change current_date below). Ends when Temeria holds Novigrad's city, or when Redania has it again
+# and Temeria has lost its own capital region.
+seven_years_war = {
+	monthly_spawn_chance = 1
+
+	can_start = {
+		country_exists = c:TMX
+		country_exists = c:RDN
+		current_date > 1000.2.1
+		c:TMX = { has_ruler = yes }
+		c:RDN = { has_ruler = yes }
+	}
+
+	outcome = {
+		name = "SYW_TEMERIAN_VICTORY"
+		trigger = {
+			location:lubeck = {
+				owner ?= c:TMX
+			}
+		}
+		effect = {
+			c:TMX = { trigger_event_non_silently = seven_years_war.100 }
+			c:RDN = { trigger_event_non_silently = seven_years_war.101 }
+		}
+	}
+
+	outcome = {
+		name = "SYW_REDANIAN_VICTORY"
+		trigger = {
+			location:lubeck = {
+				owner ?= c:RDN
+			}
+		}
+		effect = {
+			c:RDN = { trigger_event_non_silently = seven_years_war.100 }
+			c:TMX = { trigger_event_non_silently = seven_years_war.101 }
+		}
+	}
+
+	visible = {
+		always = yes
+	}
+
+	on_start = {
+		c:TMX = { trigger_event_non_silently = seven_years_war.1 }
+		c:RDN = { trigger_event_non_silently = seven_years_war.1 }
+	}
+
+	tooltip = {
+		custom_tooltip = seven_years_war_tt
+	}
+
+	map_color = {
+		if = {
+			limit = { owner ?= c:TMX }
+			value = map_ENG
+		}
+		else_if = {
+			limit = { owner ?= c:RDN }
+			value = map_FRA
+		}
+		else = {
+			value = define:NMapColors|DEFAULT_COLOR
+		}
+	}
+
+	legend_key = {
+		desc = "TMX"
+		color = map_ENG
+	}
+	legend_key = {
+		desc = "RDN"
+		color = map_FRA
+	}
+}

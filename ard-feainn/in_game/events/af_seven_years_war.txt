@@ -1,0 +1,40 @@
+﻿namespace = seven_years_war
+
+# The war begins: sent to both realms.
+seven_years_war.1 = {
+	type = country_event
+	title = seven_years_war.1.title
+	desc = seven_years_war.1.desc
+	outcome = negative
+	category = situation_event
+
+	option = {
+		name = seven_years_war.1.a
+	}
+}
+
+# Victory.
+seven_years_war.100 = {
+	type = country_event
+	title = seven_years_war.100.title
+	desc = seven_years_war.100.desc
+	outcome = positive
+	category = situation_event
+
+	option = {
+		name = seven_years_war.100.a
+	}
+}
+
+# Defeat.
+seven_years_war.101 = {
+	type = country_event
+	title = seven_years_war.101.title
+	desc = seven_years_war.101.desc
+	outcome = negative
+	category = situation_event
+
+	option = {
+		name = seven_years_war.101.a
+	}
+}
