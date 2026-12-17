@@ -1,0 +1,9 @@
+﻿# Ard Feainn: M1 test hook, fires the test event for every human player at game start.
+on_game_start = {
+	effect = {
+		every_country = {
+			limit = { is_ai = no }
+			trigger_event_non_silently = af_test.1
+		}
+	}
+}

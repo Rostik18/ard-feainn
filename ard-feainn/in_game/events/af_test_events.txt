@@ -1,0 +1,13 @@
+﻿namespace = af_test
+
+af_test.1 = {
+	type = country_event
+	title = af_test.1.title
+	desc = af_test.1.desc
+	outcome = neutral
+	orphan = yes
+
+	option = {
+		name = af_test.1.a
+	}
+}
