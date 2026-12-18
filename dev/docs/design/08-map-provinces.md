@@ -266,3 +266,18 @@ The archipelago follows the **Witcher 3 game map**, not the book geography (wher
 - Islands: Ard Skellig, An Skellig, Spikeroog, Hindarsfjall, Undvik and the small islets of the game, as one island group in the north-west sea.
 - Names, clans (an Craite, Drummond, Tuirseach, Heymaey, Dimun, Brokvar) and Kaer Trolde follow the game, with book lore for history.
 - The overall `[map]` reference (Nolan Kotulan's Continent map) remains the base for the mainland; Skellige is the one place where the game map wins. Document 02 (world state 1000) must note this wherever Skellige is described.
+
+## Sub-continent plan (proposal, Dec 2026)
+
+One continent, `continent: the Continent`. The game needs sub-continents because scripts use them: vanilla triggers, advances, casus belli and estate privileges test `sub_continent = sub_continent:<key>` (for example "same sub-continent", cultural bonuses, war goals), and the map UI groups by them. So a sub-continent should be a **cultural and strategic bloc**, not just a geographic chunk. Keys and names are working names `[mod]`; regions are from the region plan above.
+
+| # | Sub-continent | Regions | Why it is one bloc |
+|---|---|---|---|
+| 1 | **The Northern Kingdoms** (`north`) | Temeria, Redania, Kaedwen, Aedirn (+ Dol Blathanna), Lyria and Rivia, Mahakam, Brokilon and the north-west coast (Verden, Kerack, Cidaris) | Nordling cultures, the Seven Years' War, the Eternal Fire, the Northern Wars. Same-bloc logic for most northern content. |
+| 2 | **The Far North** (`far_north`) | Kovir and Poviss, Hengfors and the northern valleys, Dragon Mountains and the north-east | Separate trade sea, frontier feel, optional later phase |
+| 3 | **The Alba** (`alba`) | Lower Alba (Nilfgaard), Upper Alba and Vicovaro, Etolia and Gemmera, Maecht and Geso, Ebbing and the coast, Metinna | Nilfgaard's heartland and conquests: imperial advances, Senate rules and Great Sun content |
+| 4 | **The Amell Marches** (`amell`) | Nazair and the marsh, Toussaint and Amell, Cintra and coast | The buffer between North and South; Cintra, Toussaint, Nazair as flashpoints and vassals |
+| 5 | **The Western Sea** (`western_sea`) | Skellige (Witcher 3 model, doc 08), Isle of Mists | A naval, clan-based bloc with its own advances and Jarl rules |
+| 6 | **The Eastern Edge** (`east`) | Korath Desert, Zerrikania, Hakland | Pointers only, mostly impassable and unowned at first |
+
+Alternatives to decide: (a) merge **Amell** into **Alba** if Cintra and Toussaint are always treated as southern; (b) merge the **Far North** into **north** for a first playable version; (c) split **north** into "The Pontar basin" (Temeria, Redania, Lyria, Rivia) and "The mountain kingdoms" (Kaedwen, Aedirn, Mahakam, Dol Blathanna). Six is the recommended count: vanilla has 23 sub-continents in total, so even 6 is small, but each one must hold at least one region.
