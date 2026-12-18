@@ -183,3 +183,8 @@ and never commit them.
 | T1 **PASSED (Dec 2026)** | One new 12x12 pixel location `af_test_loc` painted inside vanilla `sevilla`, added to `named_locations`, `definitions` (sevilla_province) and `location_templates` | Does the game accept a modified `locations.png` and a new location, with vanilla `nodes.dat`? **Yes:** the game started, the new location appeared, no change to `nodes.dat` was needed for a 12x12 pixel addition. |
 | T2 | Remove locations (paint sea over them) | Can the world shrink? |
 | T3 | Own tiny map from scratch | Full pipeline |
+
+### Result of map v0.1 (Dec 18, 2026)
+
+The game **loads and runs on the generated map** (1,221 land locations). Observed: all land is grey (no terrain textures or masks, no owners), and the map looks stretched horizontally. Cause candidates: only a stub heightmap exists; terrain masks and baked `heightmap.bin` must come from the official map editor (`-map_editor`); the stretch may come from the bitmap's aspect ratio or from the missing baked terrain. Next: owner learns the map tools and redraws provinces and regions in the wanted shapes; then the terrain bake; then countries are placed on `loc_####` names.
+Rule learned: a deleted vanilla file reappears from the game folder, so removal means a **blank file of the same path** (`dev/tools/blank_deleted_vanilla.py`).
