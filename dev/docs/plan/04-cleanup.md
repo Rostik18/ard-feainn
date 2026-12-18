@@ -2,6 +2,10 @@
 
 Why: the mod folder is a full copy of vanilla definitions. Most of it talks about countries, religions and cultures that do not exist in our world, so it produces ~100,000 log errors and probably the crashes (a crash can hide in any of those scripts). Files in the mod folder replace vanilla by path, so deleting a file here removes it from the game only if no vanilla copy loads instead. In practice the game loads the mod's tree as the whole tree, which is what has worked so far (`events/DHE`).
 
+## Important rule (found Dec 2026): delete = blank, not remove
+
+The game also reads vanilla files from its own install folder. A mod hides a vanilla file only by providing a file **with the same path**. If a file is merely deleted from the mod folder, the vanilla copy loads again (this is why deleting `common/holy_sites` did not stop the `constantinople_holy_city_gnostic` crash, and why earlier event and situation deletions changed nothing). So "removing" a file means replacing it with a **blank file of the same name**. `dev/tools/blank_deleted_vanilla.py [base_commit]` does that for every deleted vanilla `.txt` file. Folder-wide replacement through `replace_paths` is the other way, but its path format is not yet confirmed.
+
 ## Method (small batches, one test each)
 
 1. Delete one batch of files (list below), start a new game, play ~3 in-game years, read `error.log` count and note crashes.

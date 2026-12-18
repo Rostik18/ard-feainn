@@ -345,3 +345,20 @@ Everything in this doc tagged `[fan]` comes from wikis and should be re-checked 
 - A religion can hold several gods (`common/gods`, each with `country_modifier`): the Nordling pantheon is one religion with gods, not several religions.
 - Cultures carry `opinions` (kindred, etc.), so elf kinship with Nilfgaard is data. No race concept exists; races are cultures.
 - Vanilla Christian/Muslim systems also live in generic actions and events; we drop those files.
+
+## Holy sites (planned, Dec 2026)
+
+Vanilla holy sites were blanked (they named Earth locations). Format, from the vanilla readme: `location` (a location key), `type` (see `holy_site_types`, vanilla uses `city`), `importance` 1 to 5, `religions = { ... }`, optional `god` and `avatar`. Importance 5 is the main seat of a faith. Locations will be named after the first map pass (`loc_####` names for now); the table lists the intended sites.
+
+| Site | Faith | Importance | Notes | Source |
+|---|---|---|---|---|
+| **Temple of the Great Sun, Nilfgaard** | Great Sun | 5 | Seat of the cult; later the state religion. | `[mod]` |
+| **Novigrad, Temple Isle and Hierarch Square** | Eternal Fire | 5 | Appears with the faith (late event); the Hierarch's seat. | `[books]` `[games]` |
+| **Ellander** | Melitele | 5 | Great Temple of Melitele in Ellander, the main Nordling shrine. | `[books]` |
+| **Kaer Morhen** | Melitele (minor) | 2 | Witcher stronghold; links to the Melitele cult in the Kaedwen mountains. Decide if a holy site or a plain landmark. | `[books]` |
+| **Brokilon, Duen Canell** | Old elven and dryad faith | 4 | The dryads' sacred grove. | `[books]` |
+| **Skellige, Freya's sanctuary (Ard Skellig)** | Skellige pantheon (Freya) | 4 | Position follows the Witcher 3 map (see doc 08). | `[games]` |
+| **Mahakam, Mount Carbon area** | Dwarven ancestor cult | 3 | Optional; dwarven halls as a cultural, not religious, site. | `[mod]` |
+| **Tir ná Lia / Dol Blathanna** | Elven ancestor faith | 3 | Optional; for Aen Seidhe. | `[books]` `[games]` |
+
+Open points: which of these are separate religions in the data (Great Sun, Melitele and Eternal Fire already are), and whether elves, dwarves and Skellige get their own religion entries. All entries need `religions = { <our religion keys> }` and must be placed on real locations of the generated map.
