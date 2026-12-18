@@ -248,3 +248,21 @@ The reference map shows the 13th-century world. Everything about the 1000 map is
 ## Verified by test T1 (Dec 2026)
 
 New locations can be added to the vanilla map by editing four things consistently: a new colour in `locations.png`, a line in `named_locations`, membership in a `*_province` in `definitions.txt` and a `location_templates` entry. The vanilla `nodes.dat` was not touched and did not stop the game. Plan: continue with T2 (removing locations by painting sea over them) before choosing the drawing tool, so the tool must at least output a 16384 x 8192 RGB PNG with unique colours per location. Image changes go through the owner's machine (LFS).
+
+## Map v0.1 (generated, Dec 2026)
+
+First map made with the owner's Province Map Generator for EU5 (commit "Add map v0.1"):
+
+- **1,221 land locations** (`loc_0001` ...), **331 province_definitions**, **303 sea locations**, 139 ports, 8 market centres (about one per 150 land locations), 8 towns, no cities, no countries placed yet.
+- The generator replaced vanilla's setup files (characters, dynasties, pops, countries, wars, diplomacy, buildings, roads, armies ...), vanilla country definitions, holy sites, formable countries, scripted geography, expeditions, area preferences and tutorial scenarios with empty or generic versions for this map. Generated names are in `gen_locations_l_english.yml`.
+- `locations.png` is a 16384 x 8192-class bitmap that uses `loc_####` names, so our earlier test setup (Sevilla, Stockholm, ...) is invalid; `setup/1000` is reduced to include-only stubs until countries are placed on the new map.
+- Terrain: the generator only writes a stub heightmap. In-game terrain, textures and the baked `heightmap.bin` come from the official map editor (`-map_editor`), see `HEIGHTMAP_README.txt` in `map_data`. Rivers are generated from the 3D terrain.
+- Test of `replace_paths` is running (`in_game/gfx/map/locators_override`, `common/holy_sites`); result to be read from the game log.
+
+### Skellige model (decision)
+
+The archipelago follows the **Witcher 3 game map**, not the book geography (where Skellige is a smaller group north-west of the Continent). Consequences:
+
+- Islands: Ard Skellig, An Skellig, Spikeroog, Hindarsfjall, Undvik and the small islets of the game, as one island group in the north-west sea.
+- Names, clans (an Craite, Drummond, Tuirseach, Heymaey, Dimun, Brokvar) and Kaer Trolde follow the game, with book lore for history.
+- The overall `[map]` reference (Nolan Kotulan's Continent map) remains the base for the mainland; Skellige is the one place where the game map wins. Document 02 (world state 1000) must note this wherever Skellige is described.

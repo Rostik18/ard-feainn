@@ -132,3 +132,8 @@ All four open questions from the first draft are settled `[mod]`:
 - [Cults and Religions of the Nordlings, Witcher games wiki](https://witcher-games.fandom.com/wiki/Cults_and_Religions_of_the_Nordlings)
 - [The Witcher World Atlas, ConsolePulse](https://consolepulse.com/multiplatform/the-witcher/guides/the-witcher-world-atlas-kingdoms-regions-borders)
 - [History of the Continent, World Anvil](https://www.worldanvil.com/w/the-continent-28witcher29-cboliver22/t/history-of-the-continent-28witcher29)
+
+
+## Note on Skellige (Dec 2026)
+
+Skellige on the map follows the **Witcher 3 game map**, not the book geography; see "Skellige model" in `08-map-provinces.md`. Lore (clans, history) stays book-based where the games do not contradict it.
