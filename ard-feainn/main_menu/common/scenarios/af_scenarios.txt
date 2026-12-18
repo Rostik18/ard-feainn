@@ -1,7 +1,1 @@
-﻿AF_FRA_scenario = {
-	country = FRA
-	flag = FRA_scenario
-	player_playstyle = MILITARY
-	player_proficiency = ADVANCED
-	bookmark = bookmark_1000
-}
+﻿# Ard Feainn scenarios: none yet. Countries must be placed on the new map first.

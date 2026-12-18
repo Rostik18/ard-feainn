@@ -1,3 +1,2 @@
-# M2b stub: empty on purpose.
-situation_manager = {
-}
+# Ard Feainn start 1000: empty world on the generated map (v0.1). Reuses the generated 1337 files until countries are placed.
+include = "setup/1337/22_situations"

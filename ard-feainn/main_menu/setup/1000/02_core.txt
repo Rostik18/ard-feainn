@@ -1,2 +1,2 @@
-# bookmark_1000 M2a stub: reuses the vanilla 1337 content until our own setup replaces it.
+# Ard Feainn start 1000: empty world on the generated map (v0.1). Reuses the generated 1337 files until countries are placed.
 include = "setup/1337/02_core"

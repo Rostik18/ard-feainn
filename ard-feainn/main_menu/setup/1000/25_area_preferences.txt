@@ -1,10 +1,2 @@
-# M2c: only SWE; the vanilla file creates dozens of other countries as a side effect.
-countries = {
-	countries = {
-		SWE = {
-			area_preferences = {
-				sweden_colonize_finland sweden_colonize_norrland
-			}
-		}
-	}
-}
+# Ard Feainn start 1000: empty world on the generated map (v0.1). Reuses the generated 1337 files until countries are placed.
+include = "setup/1337/25_area_preferences"
