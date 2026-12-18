@@ -1,0 +1,44 @@
+﻿object={
+	name="jungle_dense_generator_low_0"
+	clamp_to_water_level=no
+	render_under_water=no
+	generated_content=yes
+	disable_transform_packing=no
+	disable_instance_clearing=no
+	layer="vegetation_low"
+	pdxmesh="vegetation_diorama_jungle_tree_mesh"
+	transform_bin_file="gfx/map/map_objects/jungle_dense_generator_low_0.bin"
+}
+object={
+	name="jungle_dense_generator_low_1"
+	clamp_to_water_level=no
+	render_under_water=no
+	generated_content=yes
+	disable_transform_packing=no
+	disable_instance_clearing=no
+	layer="vegetation_low"
+	pdxmesh="vegetation_diorama_jungle_tree_mesh"
+	transform_bin_file="gfx/map/map_objects/jungle_dense_generator_low_1.bin"
+}
+object={
+	name="jungle_dense_generator_low_2"
+	clamp_to_water_level=no
+	render_under_water=no
+	generated_content=yes
+	disable_transform_packing=no
+	disable_instance_clearing=no
+	layer="vegetation_low"
+	pdxmesh="vegetation_diorama_jungle_tree_mesh"
+	transform_bin_file="gfx/map/map_objects/jungle_dense_generator_low_2.bin"
+}
+object={
+	name="jungle_dense_generator_low_3"
+	clamp_to_water_level=no
+	render_under_water=no
+	generated_content=yes
+	disable_transform_packing=no
+	disable_instance_clearing=no
+	layer="vegetation_low"
+	pdxmesh="vegetation_diorama_jungle_tree_mesh"
+	transform_bin_file="gfx/map/map_objects/jungle_dense_generator_low_3.bin"
+}
