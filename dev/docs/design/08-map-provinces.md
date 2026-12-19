@@ -116,7 +116,7 @@ them `[mod]`.
 
 ---
 
-## 5. Region plan
+## 5. Region plan (working list; under the decision of Dec 19, 2026 these 21 entries become **areas**, see "Geographic hierarchy decision")
 
 Proposed EU5 **regions** (the large grouping), with the phase in which they are built. Names are working names `[mod]`.
 
@@ -287,3 +287,30 @@ The Eastern Edge (Korath Desert, Zerrikania, Hakland) is not a sub-continent. If
 - **Remark on the owner's message:** it first said "two sub-continents" (north and south of the Yaruga) and then listed four. The list of four is taken as the decision; the north/south split of the Yaruga is the main structural line between the two northern and two southern blocks.
 - **Game data:** four `sub_continent` entries in `definitions.txt` under the single continent, with localisation for names and adjectives. Scripts we write use `north`, `northern_kingdoms`, `amell`, `alba`.
 - **Gameplay hooks:** Alba gets imperial and Senate content; the Marches host the flashpoints (Cintra, Toussaint, Nazair); the Northern Kingdoms and the North host the Seven Years' War, the Eternal Fire and the Northern Wars; Skellige has its clan content inside the Northern Kingdoms.
+
+
+## Geographic hierarchy decision (owner, Dec 19, 2026)
+
+One continent, **the Continent**, split along the **Yaruga**:
+
+```
+Continent: the Continent
+├── Sub-continent: The North            (north of the Yaruga)
+│   ├── Region: The North               Poviss, Kovir, Hengfors, Redania, Kaedwen, Aedirn, Dol Blathanna, Dragon Mountains ...
+│   │                                   (north of the Pontar)
+│   └── Region: The Northern Kingdoms   Temeria, Lyria, Rivia, Mahakam, Cidaris, Verden, Kerack, Brokilon ... and Skellige
+│                                       (between the Pontar and the Yaruga; Skellige joins it because it is too small for its own bloc)
+└── Sub-continent: The South            (south of the Yaruga)
+    ├── Region: The Amell Marches       Cintra, Nazair, Toussaint, Amell Mountains, Mag Turga ...
+    │                                   (between the Yaruga and the Sylte)
+    └── Region: The Alba                everything south of the Sylte: Nilfgaard, Vicovaro, Etolia, Gemmera, Maecht, Geso, Ebbing, Metinna ...
+```
+
+Notes:
+
+- **Two sub-continents, four regions.** This replaces the six-block plan above. The in-game hierarchy is continent, sub-continent, region, area, province, location; `sub_continent` triggers in vanilla scripts now mean simply "north of the Yaruga" and "south of the Yaruga".
+- **Areas.** The 21 entries of the earlier region plan (section 5) are used as **areas** (the EU5 grouping below a region), each made of several provinces (province_definitions). Example: area "Temeria" inside the region "The Northern Kingdoms"; area "Redania" inside the region "The North". Area keys end in `_area`, regions in `_region`, sub-continents as keys of `sub_continent`.
+- **Rivers.** The three dividing rivers are fixed in the layout: **Pontar** (North | Northern Kingdoms), **Yaruga** (North side | South), **Sylte** (Amell Marches | Alba). Their courses have to follow these borders on the map; location borders along rivers also give clean provinces.
+- **Skellige.** Placed in the Northern Kingdoms region (Witcher 3 model of the islands). It is an island area; its cultural bloc stays separate through cultures and religion, not through the map hierarchy.
+- **Size check.** About 1,221 locations over 4 regions means roughly 300 locations per region; with ~21 to 30 areas and ~331 provinces the tool output is of the right order.
+- **Open:** the exact place of Cidaris, Verden and Kerack (north-west coast: the Northern Kingdoms or the North?), and of Kovir (near the Pontar mouth or far north).
