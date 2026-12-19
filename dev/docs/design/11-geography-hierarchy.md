@@ -1,0 +1,112 @@
+# 11. Geography hierarchy: continent to location
+
+Status: draft v0.1, Dec 19, 2026. Builds on doc 08 (map and provinces). Written from canon (books `[books]`, games `[games]`) and the reference map `[map]`; every name is checked against the drawn map before it enters game files.
+
+**Confidence.** *H* = name and rough position are well known, *M* = known, position approximate, *L* = uncertain or invented placeholder `[mod]`.
+
+## 1. The levels and their keys
+
+| Level | EU5 key suffix | Example | Target count |
+|---|---|---|---|
+| Continent | `continent` | `the_continent` | 1 |
+| Sub-continent | `sub_continent` | `north`, `south` | 2 |
+| Region | `_region` | `the_north_region` | 4 |
+| Area | `_area` | `temeria_area` | about 45 |
+| Province (province_definition) | `_province` | `vizima_province` | **331** (current generated map) |
+| Location | none (plain name) | `vizima` | **1,221 land** + 303 sea (generated map) |
+
+Rules: keys are lower-case with underscores; a location key is the place's name in English book spelling (`vizima`, `novigrad`), and gets the suffix `_2`, `_3` when a name repeats. Provinces average 3.7 locations. The generated names `loc_0001` ... are replaced by real names from this document by a rename table (planned tool). Sea zones are outside the hierarchy.
+
+Province budget by region (sums to 331): **The North 85**, **The Northern Kingdoms 110**, **The Amell Marches 40**, **The Alba 96**.
+
+## 2. The tree
+
+```
+the_continent
+├── north (sub-continent, north of the Yaruga)
+│   ├── the_north_region ................ 85 provinces
+│   └── the_northern_kingdoms_region .... 110 provinces
+└── south (sub-continent, south of the Yaruga)
+    ├── the_amell_marches_region ........ 40 provinces
+    └── the_alba_region ................. 96 provinces
+```
+
+## 3. Region 1: The North (north of the Pontar)
+
+| Area | Provinces (province_definitions) | Key locations | Conf. |
+|---|---|---|---|
+| `kovir_area` | `lan_exeter_province` (capital), `narok_province` (port), `tridam_province`, `kovir_coast_province`, `kovir_fjords_province`, `kovir_pass_province`, `kovir_highlands_province` | Lan Exeter, Narok, Tridam | M |
+| `poviss_area` | `poviss_lowlands_province`, `poviss_mountains_province`, `poviss_river_province`, `poviss_marches_province` | Poviss towns (names from the map) | M |
+| `hengfors_area` | `hengfors_province`, `hengfors_valleys_province`, `hengfors_lake_province` | Hengfors | M |
+| `dragon_mountains_area` | `dragon_peaks_north_province`, `dragon_peaks_west_province`, `dragon_pass_province`, `dragon_foothills_province` | mountain passes (names from the map) | M |
+| `redania_area` | `tretogor_province` (capital), `oxenfurt_province` (university on the Pontar), `rinde_province`, `redanian_pontar_province`, `redanian_coast_province`, `redanian_forests_province`, `redanian_marches_province`, `redanian_plains_province` | Tretogor, Oxenfurt, Rinde | H |
+| `novigrad_area` | `novigrad_province` (city, Temple Isle, Hierarch Square), `novigrad_hinterland_province`, `novigrad_harbour_province` | Novigrad, Temple Isle | H |
+| `kaedwen_area` | `ard_carraigh_province` (capital), `kaer_morhen_province`, `kaedwen_highlands_province`, `kaedwen_plains_province`, `kaedwen_foothills_province`, `kaedwen_border_province`, `kaedwen_northern_province` | Ard Carraigh, Kaer Morhen, Gors Velen *(position L)* | H/M |
+| `blue_mountains_area` | `blue_mountains_north_province`, `blue_mountains_south_province`, `blue_pass_province` | passes (names from the map) | M |
+| `north_pontar_area` | provinces along the north bank of the Pontar between Redania and Kaedwen | river towns | L |
+
+About 40 named provinces above; the rest of the 85 are unnamed filler provinces drawn on the map and named by the pattern `<area>_N_province`.
+
+## 4. Region 2: The Northern Kingdoms (between the Pontar and the Yaruga, plus Skellige)
+
+| Area | Provinces | Key locations | Conf. |
+|---|---|---|---|
+| `temeria_area` | `vizima_province` (capital), `ellander_province` (Great Temple of Melitele), `maribor_province`, `temerian_pontar_province`, `temerian_yaruga_province`, `temerian_forests_province`, `temerian_hills_province`, `sodden_province` | Vizima, Ellander, Maribor, Sodden | H |
+| `lyria_area` | `lyria_province`, `lyrian_hills_province`, `lyrian_river_province` | Lyria | H |
+| `rivia_area` | `rivia_province`, `rivian_hills_province`, `rivian_forest_province` | Rivia | H |
+| `aedirn_area` | `vengerberg_province` (capital), `aedirn_plains_province`, `aedirn_pontar_province`, `aedirn_forest_province`, `ban_ard_province` *(position L: Aedirn or Kaedwen)* | Vengerberg, Ban Ard | H/M |
+| `dol_blathanna_area` | `dol_blathanna_province` (elven vale), `dol_blathanna_woods_province` | Dol Blathanna | H |
+| `mahakam_area` | `mount_carbon_province`, `mahakam_east_province`, `mahakam_west_province`, `gorthur_gvaed_province`, `mahakam_halls_province` | Mount Carbon, Gorthur Gvaed | M |
+| `brokilon_area` | `duen_canell_province` (sacred grove), `brokilon_north_province`, `brokilon_south_province` | Duen Canell | H |
+| `verden_area` | `verden_province`, `verden_coast_province`, `verden_river_province` | Verden | H |
+| `kerack_area` | `kerack_province`, `kerack_coast_province` | Kerack | H |
+| `cidaris_area` | `cidaris_province`, `cidaris_coast_province`, `cidaris_hills_province` | Cidaris | H |
+| `brugge_area` | `brugge_province`, `brugge_coast_province` | Brugge | M |
+| `yaruga_valley_area` | provinces on both banks of the Yaruga | river fords | L |
+| `skellige_area` (Witcher 3 model, doc 08) | `ard_skellig_province` (Kaer Trolde, Urialla Harbour), `an_skellig_province`, `hindarsfjall_province`, `spikeroog_province`, `undvik_province`, `faroe_province` | Kaer Trolde, Urialla | H `[games]` |
+| `isle_of_mists_area` | `isle_of_mists_province` | Isle of Mists | M |
+
+Skellige clans (`[games]`): an Craite, Drummond, Tuirseach, Heymaey, Dimun, Brokvar; clan names bind to island provinces by game map.
+
+## 5. Region 3: The Amell Marches (between the Yaruga and the Sylte)
+
+| Area | Provinces | Key locations | Conf. |
+|---|---|---|---|
+| `cintra_area` | `cintra_province` (capital), `cintra_coast_province`, `cintra_hills_province`, `fox_hollow_province` | Cintra | H |
+| `amell_mountains_area` | `amell_pass_province`, `amell_north_province`, `amell_south_province` | Amell passes | H |
+| `nazair_area` | `nazair_province`, `nazair_coast_province`, `tor_zireael_province` *(position L)* | Nazair | M |
+| `mag_turga_area` | `mag_turga_province`, `mag_turga_marshes_province` | Mag Turga | M |
+| `toussaint_area` | `beauclair_province` (capital), `toussaint_vineyards_province`, `toussaint_coast_province`, `toussaint_hills_province` | Beauclair | H `[games]` |
+| `sylte_north_area` | provinces along the north bank of the Sylte | river towns | L |
+
+## 6. Region 4: The Alba (south of the Sylte)
+
+| Area | Provinces | Key locations | Conf. |
+|---|---|---|---|
+| `nilfgaard_area` | `nilfgaard_province` (capital, Nilfgaard city), `nilfgaard_river_province`, `darn_ruach_province`, `darn_rowan_province`, `loc_grim_province`, `winneburg_province`, `tarnhann_province`, `ymlac_province` | Nilfgaard, Darn Ruach, Darn Rowan, Loc Grim, Winneburg, Tarnhann, Ymlac | M `[map]` |
+| `metinna_area` | `metinna_province`, `metinna_plains_province`, `metinna_coast_province` | Metinna | M |
+| `maecht_area` | `maecht_province`, `maecht_valleys_province`, `maecht_hills_province` | Maecht | M |
+| `geso_area` | `geso_province`, `geso_valleys_province` | Geso | M |
+| `ebbing_area` | `ebbing_province`, `ebbing_coast_province`, `salm_province` | Ebbing, Salm | M |
+| `gemmera_area` | `gemmera_province`, `gemmera_hills_province` | Gemmera | M |
+| `etolia_area` | `etolia_province`, `etolia_river_province`, `eiddon_province` | Etolia, Eiddon | M |
+| `vicovaro_area` | `vicovaro_province`, `upper_alba_province`, `vicovaro_hills_province` | Vicovaro | M |
+| `southern_coast_area` | coastal provinces on the Gulf of Praxeda | ports | L |
+
+## 7. Counts so far
+
+| Level | Counted in this draft |
+|---|---|
+| Continent | 1 |
+| Sub-continents | 2 |
+| Regions | 4 |
+| Areas | 9 (North) + 14 (Northern Kingdoms) + 6 (Marches) + 9 (Alba) = **38** |
+| Named provinces | about 150 of the 331 target; the rest are filler provinces named by pattern |
+| Named locations (cities, castles, ports) | about 55 |
+
+## 8. Next steps
+
+1. Mark areas and provinces on the drawn map (tool: EU5 Map Maker or the generator), so each filler province gets its place.
+2. Write `definitions.txt` from this tree (script reads a CSV `area, province, locations`).
+3. Rename `loc_####` locations to real names with a rename table; the generated names file `gen_locations_l_english.yml` follows.
+4. Check the doubtful positions (Ban Ard, Gors Velen, Tor Zireael) against the reference map, and add Cintra's neighbours, Kovir's islands and the eastern edge (Korath, Zerrikania, Hakland as a later phase, doc 08 phase 3).

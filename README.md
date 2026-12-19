@@ -47,3 +47,4 @@ git lfs install
 ## Development
 
 Check `error.log` in the game's `logs` folder after every change. Use the Steam launch option `-debug_mode` for the console (`~`) and the reference commands `script_docs` and `dump_data_types`. The map editor needs about 32 GB of RAM. Design documents are in `dev/docs/design/` (timeline, world state at 1000, mechanics, characters, cultures and religions, government and economy, technology and ages, map and provinces, war and armies, events and situations). Do not commit vanilla game files.
+| `11-geography-hierarchy.md` | Continent, sub-continents, regions, areas, provinces, locations (draft tree) |
