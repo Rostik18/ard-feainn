@@ -267,17 +267,23 @@ The archipelago follows the **Witcher 3 game map**, not the book geography (wher
 - Names, clans (an Craite, Drummond, Tuirseach, Heymaey, Dimun, Brokvar) and Kaer Trolde follow the game, with book lore for history.
 - The overall `[map]` reference (Nolan Kotulan's Continent map) remains the base for the mainland; Skellige is the one place where the game map wins. Document 02 (world state 1000) must note this wherever Skellige is described.
 
-## Sub-continent plan (proposal, Dec 2026)
+## Sub-continents (owner decision, Dec 2026)
 
-One continent, `continent: the Continent`. The game needs sub-continents because scripts use them: vanilla triggers, advances, casus belli and estate privileges test `sub_continent = sub_continent:<key>` (for example "same sub-continent", cultural bonuses, war goals), and the map UI groups by them. So a sub-continent should be a **cultural and strategic bloc**, not just a geographic chunk. Keys and names are working names `[mod]`; regions are from the region plan above.
+One continent, `the Continent`. **Four sub-continents**, cut by rivers so every border is readable on the map. Sub-continent keys are used by vanilla-style triggers (`sub_continent = sub_continent:<key>` in advances, casus belli, privileges), so each one is also a cultural and strategic bloc. Keys and names are working names `[mod]`; region lists use the region plan above (section 5) and the reference map `[map]`.
 
-| # | Sub-continent | Regions | Why it is one bloc |
+| # | Sub-continent (key) | Boundary | Regions (working list) |
 |---|---|---|---|
-| 1 | **The Northern Kingdoms** (`north`) | Temeria, Redania, Kaedwen, Aedirn (+ Dol Blathanna), Lyria and Rivia, Mahakam, Brokilon and the north-west coast (Verden, Kerack, Cidaris) | Nordling cultures, the Seven Years' War, the Eternal Fire, the Northern Wars. Same-bloc logic for most northern content. |
-| 2 | **The Far North** (`far_north`) | Kovir and Poviss, Hengfors and the northern valleys, Dragon Mountains and the north-east | Separate trade sea, frontier feel, optional later phase |
-| 3 | **The Alba** (`alba`) | Lower Alba (Nilfgaard), Upper Alba and Vicovaro, Etolia and Gemmera, Maecht and Geso, Ebbing and the coast, Metinna | Nilfgaard's heartland and conquests: imperial advances, Senate rules and Great Sun content |
-| 4 | **The Amell Marches** (`amell`) | Nazair and the marsh, Toussaint and Amell, Cintra and coast | The buffer between North and South; Cintra, Toussaint, Nazair as flashpoints and vassals |
-| 5 | **The Western Sea** (`western_sea`) | Skellige (Witcher 3 model, doc 08), Isle of Mists | A naval, clan-based bloc with its own advances and Jarl rules |
-| 6 | **The Eastern Edge** (`east`) | Korath Desert, Zerrikania, Hakland | Pointers only, mostly impassable and unowned at first |
+| 1 | **The North** (`north`) | North of the **Pontar** | Poviss, Kovir, Hengfors and the northern valleys, Redania, Kaedwen, the Dragon Mountains and the north-east, and any other northern region |
+| 2 | **The Northern Kingdoms** (`northern_kingdoms`) | Between the **Pontar** and the **Yaruga** | Temeria, Aedirn (with Dol Blathanna), Lyria and Rivia, Mahakam (if the map puts it here), Brokilon and the north-west coast (Verden, Kerack, Cidaris; to verify), and **Skellige** with the Isle of Mists (the archipelago is too small for its own sub-continent) |
+| 3 | **The Amell Marches** (`amell`) | Between the **Yaruga** and the **Sylte** | Cintra and coast, Nazair and the marsh, Toussaint and Amell, and the Amell mountain passes |
+| 4 | **The Alba** (`alba`) | South of the **Sylte** | Lower Alba (Nilfgaard), Upper Alba and Vicovaro, Etolia and Gemmera, Maecht and Geso, Ebbing and the coast, Metinna and everything else to the south |
 
-Alternatives to decide: (a) merge **Amell** into **Alba** if Cintra and Toussaint are always treated as southern; (b) merge the **Far North** into **north** for a first playable version; (c) split **north** into "The Pontar basin" (Temeria, Redania, Lyria, Rivia) and "The mountain kingdoms" (Kaedwen, Aedirn, Mahakam, Dol Blathanna). Six is the recommended count: vanilla has 23 sub-continents in total, so even 6 is small, but each one must hold at least one region.
+The Eastern Edge (Korath Desert, Zerrikania, Hakland) is not a sub-continent. If it appears on the map, it joins the nearest river-bound block (the Alba by default).
+
+### Notes and open points
+
+- **Rivers decide the cuts.** The Pontar, Yaruga and Sylte must be drawn on the map so that region borders follow them. The Pontar and the Yaruga come from the reference map `[map]`; the Sylte is the southern boundary of the Marches and its exact course is to be traced on the reference map before any region is placed `[map]`.
+- **Region placement is provisional.** Where a historical region straddles a river (Verden, Kerack, Cidaris, Mahakam, Sodden), the owner's drawn map decides, and the region list above is updated after the map is drawn.
+- **Remark on the owner's message:** it first said "two sub-continents" (north and south of the Yaruga) and then listed four. The list of four is taken as the decision; the north/south split of the Yaruga is the main structural line between the two northern and two southern blocks.
+- **Game data:** four `sub_continent` entries in `definitions.txt` under the single continent, with localisation for names and adjectives. Scripts we write use `north`, `northern_kingdoms`, `amell`, `alba`.
+- **Gameplay hooks:** Alba gets imperial and Senate content; the Marches host the flashpoints (Cintra, Toussaint, Nazair); the Northern Kingdoms and the North host the Seven Years' War, the Eternal Fire and the Northern Wars; Skellige has its clan content inside the Northern Kingdoms.
