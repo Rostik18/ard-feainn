@@ -1,4 +1,4 @@
-sea_0001 = 35295d
+﻿sea_0001 = 35295d
 sea_0002 = 646ec0
 wasteland_0001 = 33dc5f
 wasteland_0002 = 59b6ac
@@ -1682,3 +1682,9 @@ loc_1218 = f0d96b
 loc_1219 = d32625
 loc_1220 = 5ec60f
 loc_1221 = bb96ae
+inis_porhoet = cc74ee
+narok_west_cost = 88aac0
+narok_toina_source = 4160b6
+Rakverelin = 3db68d
+narok_horn = c85a66
+narok_flatland = f46482

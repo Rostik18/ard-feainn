@@ -1,4 +1,4 @@
-﻿sea_0001 = { topography = ocean climate = arctic }
+sea_0001 = { topography = ocean climate = arctic }
 sea_0002 = { topography = coastal_ocean climate = arctic }
 wasteland_0001 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 wasteland_0002 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
@@ -1208,7 +1208,7 @@ loc_0871 = { topography = flatland vegetation = woods climate = subtropical reli
 sea_0183 = { topography = ocean climate = subtropical }
 sea_0184 = { topography = ocean climate = oceanic }
 loc_0872 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = legumes }
-wasteland_0155 = { topography = mountain_wasteland vegetation = jungle climate = tropical }
+wasteland_0155 = { topography = flatland vegetation = desert climate = tropical }
 loc_0873 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lumber }
 loc_0874 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = stone }
 sea_0185 = { topography = ocean climate = subtropical }
@@ -1682,3 +1682,9 @@ loc_1218 = { topography = flatland vegetation = farmland climate = tropical reli
 loc_1219 = { topography = flatland vegetation = farmland climate = tropical religion = catholic culture = custom_culture raw_material = rice }
 loc_1220 = { topography = flatland vegetation = farmland climate = tropical religion = catholic culture = custom_culture raw_material = sugar }
 loc_1221 = { topography = flatland vegetation = farmland climate = tropical religion = catholic culture = custom_culture raw_material = clay }
+inis_porhoet = { topography = hills vegetation = woods climate = cold_arid }
+narok_west_cost = { topography = flatland vegetation = grasslands climate = cold_arid }
+narok_toina_source = { topography = flatland vegetation = grasslands climate = continental }
+Rakverelin = { topography = flatland vegetation = grasslands climate = continental }
+narok_horn = { topography = flatland vegetation = grasslands climate = cold_arid }
+narok_flatland = { topography = flatland vegetation = grasslands climate = continental }
