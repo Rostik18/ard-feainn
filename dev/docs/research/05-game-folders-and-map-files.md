@@ -46,3 +46,11 @@ The earlier note in this repository about removing the `-debug_mode` advice was 
 
 A new location (colour `123456`, 12x12 pixels) painted into vanilla `locations.png`, named in `named_locations`, listed in a `*_province` in `definitions.txt` and given a `location_templates` line: **the game starts and shows the location**. `nodes.dat` was left unchanged and the game did not object. Open questions: whether pathfinding through the new location is correct without regenerating `nodes.dat` (fine for tests, to be checked with a large new landmass), and whether a **much smaller** or **different** map is accepted (T2, T3).
 Tool note: the cloud session cannot upload LFS files, so large image changes are done locally by the owner (script in `dev/tools/`).
+
+## Rivers (Dec 2026)
+
+- There is **no text file** that describes rivers. `default.map` only names the bitmap (`rivers = "rivers.png"`). The river system is entirely the picture `rivers.png`, so rivers can only be changed by editing that image (or by a script that writes it).
+- Format (the generator's README plus tiger-lib, the Paradox validator, for CK3/Vic3/Imperator; EU5 assumed the same, to be confirmed on the vanilla file): **indexed (palette) PNG**, rivers **one pixel wide**, index **0 = source (green)**, **1 = tributary (red)**, **2 = split (yellow)**, **3 to 15 = river body, the value is the painted width**, 16 and above ignored. Neighbours count horizontally and vertically only. A source has exactly one river neighbour; a tributary or split needs at least two. Other palette values are ignored by the validator.
+- The vanilla file uses 9 palette values (consistent with 0, 1, 2 plus six widths).
+- Tool: `dev/tools/inspect_rivers.py` prints the palette, pixel counts per index and rule violations.
+- Editing: Photoshop works only if the image stays in **Indexed Color mode with the exact palette**, the **pencil** tool (hard, 1 px, no anti-aliasing) is used, and the colour is picked **from the palette** (the index matters, not the RGB). GIMP, Aseprite and Krita handle indexed PNGs more safely.
