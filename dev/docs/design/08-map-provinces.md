@@ -296,9 +296,9 @@ One continent, **the Continent**, split along the **Yaruga**:
 ```
 Continent: the Continent
 ├── Sub-continent: The North            (north of the Yaruga)
-│   ├── Region: The North               Poviss, Kovir, Hengfors, Redania, Kaedwen, Aedirn, Dol Blathanna, Dragon Mountains ...
+│   ├── Region: The North               Kovir and Poviss (far north, by the Dragon Mountains), Hengfors, Redania, Kaedwen, Dragon Mountains ...
 │   │                                   (north of the Pontar)
-│   └── Region: The Northern Kingdoms   Temeria, Lyria, Rivia, Mahakam, Cidaris, Verden, Kerack, Brokilon ... and Skellige
+│   └── Region: The Northern Kingdoms   Temeria, Aedirn (with Dol Blathanna), Lyria, Rivia, Mahakam, Cidaris, Verden, Kerack, Brokilon ... and Skellige
 │                                       (between the Pontar and the Yaruga; Skellige joins it because it is too small for its own bloc)
 └── Sub-continent: The South            (south of the Yaruga)
     ├── Region: The Amell Marches       Cintra, Nazair, Toussaint, Amell Mountains, Mag Turga ...
@@ -313,4 +313,5 @@ Notes:
 - **Rivers.** The three dividing rivers are fixed in the layout: **Pontar** (North | Northern Kingdoms), **Yaruga** (North side | South), **Sylte** (Amell Marches | Alba). Their courses have to follow these borders on the map; location borders along rivers also give clean provinces.
 - **Skellige.** Placed in the Northern Kingdoms region (Witcher 3 model of the islands). It is an island area; its cultural bloc stays separate through cultures and religion, not through the map hierarchy.
 - **Size check.** About 1,221 locations over 4 regions means roughly 300 locations per region; with ~21 to 30 areas and ~331 provinces the tool output is of the right order.
-- **Open:** the exact place of Cidaris, Verden and Kerack (north-west coast: the Northern Kingdoms or the North?), and of Kovir (near the Pontar mouth or far north).
+- **Decided (Dec 19, 2026, from reference map-3):** Kovir lies far north by the Dragon Mountains, so it belongs to the region **The North**. Aedirn (with the Dol Blathanna enclave) lies south of the Pontar and moves to **The Northern Kingdoms**. Cidaris, Verden and Kerack stay in the Northern Kingdoms.
+- **Open:** Kaedwen's exact placement (north of the Pontar on the reference, to be checked against the river course when the map is drawn).
