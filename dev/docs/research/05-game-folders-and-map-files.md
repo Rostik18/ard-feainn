@@ -55,21 +55,22 @@ Tool note: the cloud session cannot upload LFS files, so large image changes are
 - Tool: `dev/tools/inspect_rivers.py` prints the palette, pixel counts per index and rule violations.
 - Editing: Photoshop works only if the image stays in **Indexed Color mode with the exact palette**, the **pencil** tool (hard, 1 px, no anti-aliasing) is used, and the colour is picked **from the palette** (the index matters, not the RGB). GIMP, Aseprite and Krita handle indexed PNGs more safely.
 
-## Review of the owner's drawn `rivers.png` (Dec 20, 2026, commit d1e6ad1)
+## Review of the owner's drawn `rivers.png` (Dec 20, 2026, commit d1e6ad1, corrected)
 
-Checked with numpy and scipy (the file is real LFS data, `git lfs pull` works again).
+Checked with numpy and scipy (the file is real LFS data, `git lfs pull` works again). **Correction by the owner:** white (255,255,255) is **land**, pink (255,0,128) is **sea** (my first pass had them the wrong way round, so the end counts of the first version were wrong).
 
 | Check | Result |
 |---|---|
 | Mode | **RGBA, 2701 x 3840**. The game expects an **indexed (palette) PNG**. |
-| Size | `locations.png` is now **2700 x 3840** (portrait, not 16384 x 8192). The river image is one pixel wider. Only one river pixel lies in the extra column x = 2700, so it can be cropped. |
-| Backgrounds | White (255,255,255) is sea and pink (255,0,128) is land with no river, as in the Paradox river convention. |
-| River line | 32,207 river pixels, **1 pixel wide**; 86% have exactly 2 neighbours, so lines are clean. |
-| Sources | 27 green (55,242,44) plus 13 light-green (89,226,70), all with exactly 1 neighbour: about **40 sources**. |
+| Size | `locations.png` is **2700 x 3840** (portrait, not 16384 x 8192). The river image is one pixel wider; only one river pixel lies in the extra column x = 2700, so it can be cropped. |
+| River line | 32,207 river pixels, **1 pixel wide**; 86% have exactly 2 neighbours. |
+| Sources | 27 green (55,242,44) plus 13 light green (89,226,70), all with exactly 1 neighbour: about **40 sources**. |
 | Tributaries / splits | 30 red (251,20,17) and 4 yellow (255,252,0), each with 2 neighbours. |
-| Ends | 52 river ends at the sea (good), 2 diagonal-only touches (broken by the H/V rule), **5 dangling inland ends** at (1052,1337), (1212,1661), (1192,1844), (1282,2230), (1270,2467). |
-| Junctions | 36 pixels with 3 neighbours; 34 special pixels (30 red + 4 yellow), so about 2 junctions lack a special pixel. |
-| Widths | Colours cyan (23,200,246) 26,309 px, dark blue (22,20,106), blue (22,155,245), teal (52,184,216), teal (29,168,201): 5 body widths. Their game indexes are unknown until the vanilla palette is read. |
-| Stray | 15 pixels of (72,161,218) near (1497,468): antialiasing leftovers. |
+| Widths | Five blues: cyan (23,200,246) 26,309 px, dark blue (22,20,106), blue (22,155,245), teal (52,184,216), teal (29,168,201). Their game indexes are unknown until the vanilla palette is read. |
+| Stray | 15 pixels of (72,161,218) near (1497,468) (antialiasing leftovers). |
+| **Diagonal-only links** | **15**: two river pixels touch only at a corner, which breaks the river under the horizontal/vertical neighbour rule. Pairs (x,y)-(x,y): (2273,166)-(2274,167); (1989,393)-(1990,394); (2149,743)-(2150,744); (1531,871)-(1532,872); (1533,872)-(1534,873); (1472,1076)-(1473,1077); (2553,1358)-(2554,1359); (1903,1485)-(1904,1486); (1864,765)-(1863,766); (1759,766)-(1758,767); (1305,1632)-(1304,1633); (1976,2237)-(1975,2238); (1940,2256)-(1939,2257); (1512,2509)-(1511,2510); (2311,3527)-(2310,3528). Fix: add one pixel of the same colour at a corner cell of each pair. |
+| **Junction without red or yellow pixel** | 36 pixels have 3 neighbours; 34 have a special pixel next to them. **One junction has none**: the pixels (1769,2708) and (1770,2709). Paint one of the neighbouring pixels red (tributary) or yellow (split). |
+| Ends at the sea | 15 river ends touch the sea. |
+| Dangling end inland | 1 true one: (297,106). The other 30 inland ends are the halves of the diagonal links above. |
 
-Verdict: the drawing is good; the file is not yet in the game's format. Needed: convert to indexed palette (source 0, tributary 1, split 2, bodies 3 and up), crop to the map size, fix the 2 diagonal links and the 5 dangling ends. The map-size question (2700 x 3840 vs the standard 16384 x 8192) is separate.
+Verdict: the drawing is good; the file is not yet in the game's format. Needed: convert to an indexed palette (source 0, tributary 1, split 2, bodies 3 and up), crop to the map size, fix the 15 diagonal links, the one junction and the dangling end at (297,106).
