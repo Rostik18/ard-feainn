@@ -1,464 +1,142 @@
-sea_0001 = { topography = ocean climate = arctic }
+﻿sea_0001 = { topography = ocean climate = arctic }
 sea_0002 = { topography = coastal_ocean climate = arctic }
 wasteland_0001 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-wasteland_0002 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-wasteland_0003 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 wasteland_0004 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-wasteland_0005 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
-wasteland_0006 = { topography = flatland vegetation = grasslands climate = tropical }
 sea_0004 = { topography = coastal_ocean climate = arctic }
 loc_0001 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = gems }
-loc_0002 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0003 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0004 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0005 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 loc_0006 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = stone }
-loc_0007 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0008 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0009 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0010 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0011 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0012 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0013 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0014 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0015 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0016 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0017 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0018 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0019 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
-loc_0020 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver }
-loc_0021 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = stone }
 loc_0022 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0023 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0024 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0025 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0026 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0027 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
 wasteland_0007 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-loc_0028 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0029 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0030 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = copper }
-loc_0031 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0032 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0033 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0034 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0035 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = tin }
-loc_0036 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 sea_0005 = { topography = coastal_ocean climate = arctic }
-loc_0037 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0038 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
-loc_0039 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0040 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0041 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0042 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = copper }
-loc_0043 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0044 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-wasteland_0008 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 loc_0045 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = gems }
-loc_0046 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0047 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0048 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0049 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0050 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0051 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0052 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
 loc_0053 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = lead }
-loc_0054 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0055 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0056 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0057 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = coal }
-loc_0058 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0059 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0060 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0061 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0062 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0063 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0064 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0065 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = marble }
-loc_0066 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = copper }
-loc_0067 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt natural_harbor_suitability = 0.5 }
-loc_0068 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0069 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0070 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = lead }
-loc_0071 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0072 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0073 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0074 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
-loc_0075 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur natural_harbor_suitability = 0.5 }
-loc_0076 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0077 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0078 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 sea_0006 = { topography = coastal_ocean climate = arctic }
-loc_0079 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0080 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = goods_gold }
-loc_0081 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = stone }
-loc_0082 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0083 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0084 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 loc_0085 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0086 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0087 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0088 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0089 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0090 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0091 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = marble }
-loc_0092 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0093 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
 loc_0094 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
-loc_0095 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = lead }
-loc_0096 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0097 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
 sea_0007 = { topography = coastal_ocean climate = arctic }
-loc_0098 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0099 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0100 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 loc_0101 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0102 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0103 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0008 = { topography = ocean climate = arctic }
-loc_0104 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur natural_harbor_suitability = 0.5 }
-loc_0105 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
-loc_0106 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0107 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0108 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0109 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0110 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0111 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 sea_0009 = { topography = coastal_ocean climate = arctic }
-loc_0112 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0113 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0114 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0115 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0116 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver }
-loc_0117 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0118 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0119 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0120 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0121 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0122 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
 loc_0123 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0124 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0125 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0126 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
-loc_0127 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0128 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0129 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0130 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver }
-loc_0131 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
-loc_0132 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0133 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = clay }
-loc_0134 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0135 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0136 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0137 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 sea_0010 = { topography = coastal_ocean climate = arctic }
 sea_0011 = { topography = coastal_ocean climate = arctic }
-loc_0138 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = copper }
 loc_0139 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
-loc_0140 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver natural_harbor_suitability = 0.5 }
-loc_0141 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0142 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0143 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0144 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0145 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = legumes }
-loc_0146 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0147 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0148 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0149 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0150 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-sea_0012 = { topography = coastal_ocean climate = arctic }
-loc_0151 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-loc_0152 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = copper natural_harbor_suitability = 0.5 }
 wasteland_0009 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0153 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0154 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 loc_0155 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
 sea_0013 = { topography = coastal_ocean climate = arctic }
-loc_0156 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
-loc_0157 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0158 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0159 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0160 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0161 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0162 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-sea_0014 = { topography = coastal_ocean climate = arctic }
-loc_0163 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = marble natural_harbor_suitability = 0.5 }
-loc_0164 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
 sea_0015 = { topography = coastal_ocean climate = arctic }
 loc_0165 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0166 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
-loc_0167 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone natural_harbor_suitability = 0.5 }
-loc_0168 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0169 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0170 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-loc_0171 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0172 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 sea_0016 = { topography = ocean climate = continental }
 loc_0173 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
-loc_0174 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver natural_harbor_suitability = 0.5 }
 sea_0017 = { topography = coastal_ocean climate = arctic }
-sea_0018 = { topography = coastal_ocean climate = continental }
-loc_0175 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0176 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0177 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = fruit }
-loc_0178 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
 loc_0179 = { topography = mountains vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0019 = { topography = ocean climate = oceanic }
-loc_0180 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0181 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = salt }
-sea_0020 = { topography = coastal_ocean climate = continental }
 sea_0021 = { topography = ocean climate = continental }
-loc_0182 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
-loc_0183 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes }
-loc_0184 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0185 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0022 = { topography = coastal_ocean climate = continental }
 loc_0186 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0187 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0188 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 sea_0023 = { topography = coastal_ocean climate = continental }
-loc_0189 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-loc_0190 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = coal }
-loc_0191 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0192 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0193 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 sea_0024 = { topography = coastal_ocean climate = continental }
 loc_0194 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0195 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0196 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 loc_0197 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0198 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0199 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = silver }
 sea_0025 = { topography = ocean climate = continental }
-loc_0200 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0201 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
-loc_0202 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0203 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0204 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0205 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0206 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0207 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0208 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
-loc_0209 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0210 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock natural_harbor_suitability = 0.5 }
-loc_0211 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0212 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0213 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wine }
-loc_0214 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0215 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0216 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0217 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0218 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
-loc_0219 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
-sea_0026 = { topography = coastal_ocean climate = continental }
 sea_0027 = { topography = coastal_ocean climate = continental }
-loc_0220 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0221 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0222 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0223 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0224 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0225 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0226 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0227 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0228 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0229 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet natural_harbor_suitability = 0.5 }
 sea_0028 = { topography = coastal_ocean climate = continental }
-loc_0230 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = gems natural_harbor_suitability = 0.5 }
-loc_0231 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-sea_0029 = { topography = coastal_ocean climate = continental }
-loc_0232 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
 loc_0233 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 sea_0030 = { topography = coastal_ocean climate = continental }
-loc_0234 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0235 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize natural_harbor_suitability = 0.5 }
-loc_0236 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-loc_0237 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = silver }
 sea_0031 = { topography = coastal_ocean climate = continental }
-loc_0238 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
-loc_0239 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = coal }
 loc_0240 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 sea_0032 = { topography = coastal_ocean climate = continental }
-loc_0241 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = fruit }
-loc_0242 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0243 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0244 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0245 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wine }
 loc_0246 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
-loc_0247 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0248 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0249 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0033 = { topography = coastal_ocean climate = continental }
-loc_0250 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0251 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0252 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = horses }
-loc_0253 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0254 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 wasteland_0010 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0255 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0256 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
-loc_0257 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = stone }
-loc_0258 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = marble }
 loc_0259 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0034 = { topography = coastal_ocean climate = continental }
-loc_0260 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0261 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = silver }
 loc_0262 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0263 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
-loc_0264 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet natural_harbor_suitability = 0.5 }
-loc_0265 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0266 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = horses }
-loc_0267 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
-loc_0268 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0269 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0270 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
-loc_0271 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0272 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0273 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0274 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 sea_0035 = { topography = ocean climate = continental }
-loc_0275 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0276 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0277 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0278 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0279 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = goods_gold }
-loc_0280 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0281 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wine }
-loc_0282 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0283 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0284 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0285 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0286 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = stone }
-loc_0287 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0288 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0036 = { topography = coastal_ocean climate = continental }
-loc_0289 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 sea_0037 = { topography = coastal_ocean climate = continental }
-loc_0290 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0291 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0038 = { topography = ocean climate = continental }
 sea_0039 = { topography = coastal_ocean climate = continental }
-loc_0292 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0293 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 loc_0294 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0295 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 loc_0296 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
-loc_0297 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = iron }
 loc_0298 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = clay }
-loc_0299 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = maize }
 sea_0040 = { topography = coastal_ocean climate = continental }
-loc_0300 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0301 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0302 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
-loc_0303 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0304 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0305 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0306 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0307 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0041 = { topography = ocean climate = continental }
-loc_0308 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0309 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = fiber_crops }
 sea_0042 = { topography = coastal_ocean climate = continental }
-loc_0310 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0311 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0312 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0313 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0314 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 loc_0315 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 wasteland_0011 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0316 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0043 = { topography = coastal_ocean climate = continental }
 sea_0044 = { topography = coastal_ocean climate = continental }
-loc_0317 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0318 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0319 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0320 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0045 = { topography = coastal_ocean climate = continental }
-loc_0321 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0322 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0323 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0324 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0325 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0326 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0327 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0328 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0329 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0330 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0331 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0332 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0333 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 sea_0046 = { topography = coastal_ocean climate = continental }
-loc_0334 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0335 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0336 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0337 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 sea_0047 = { topography = ocean climate = continental }
-loc_0338 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
 loc_0339 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0340 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0341 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0342 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
-loc_0343 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0048 = { topography = ocean climate = continental }
 sea_0049 = { topography = coastal_ocean climate = continental }
-loc_0344 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0345 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0346 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0347 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0348 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0349 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
-loc_0350 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0351 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0352 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0050 = { topography = ocean climate = continental }
-loc_0353 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0354 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
-loc_0355 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0356 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = clay }
-loc_0357 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0358 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 sea_0051 = { topography = ocean climate = continental }
 loc_0359 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0360 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = copper }
-loc_0361 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0052 = { topography = coastal_ocean climate = continental }
-loc_0362 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0053 = { topography = ocean climate = continental }
-loc_0363 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 sea_0054 = { topography = coastal_ocean climate = continental }
-loc_0364 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 loc_0365 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = iron }
-loc_0366 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0367 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 loc_0368 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 loc_0369 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0370 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0371 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0372 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 sea_0055 = { topography = ocean climate = continental }
 sea_0056 = { topography = ocean climate = continental }
 loc_0373 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0374 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = stone }
-loc_0375 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops natural_harbor_suitability = 0.5 }
 loc_0376 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0377 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
-loc_0378 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
-loc_0379 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0380 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0381 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0382 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 loc_0383 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0384 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0385 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0386 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 loc_0387 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = silver }
-loc_0388 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0389 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0390 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0391 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0392 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0393 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0394 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 loc_0395 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 loc_0396 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0397 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wild_game }
@@ -466,10 +144,8 @@ loc_0398 = { topography = hills vegetation = woods climate = continental religio
 wasteland_0012 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 sea_0057 = { topography = coastal_ocean climate = continental }
 sea_0058 = { topography = ocean climate = continental }
-loc_0399 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 loc_0400 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0059 = { topography = ocean climate = continental }
-loc_0401 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 loc_0402 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 loc_0403 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0404 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = stone }
@@ -478,91 +154,61 @@ sea_0060 = { topography = ocean climate = continental }
 loc_0406 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = salt }
 sea_0061 = { topography = ocean climate = continental }
 sea_0062 = { topography = ocean climate = continental }
-loc_0407 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0408 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0409 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0410 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0063 = { topography = ocean climate = continental }
-loc_0411 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0064 = { topography = ocean climate = continental }
-loc_0412 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = salt }
 loc_0413 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 loc_0414 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = marble }
-loc_0415 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0416 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
 sea_0065 = { topography = coastal_ocean climate = continental }
 loc_0417 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 loc_0418 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0419 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = stone natural_harbor_suitability = 0.5 }
 loc_0420 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0066 = { topography = ocean climate = continental }
-loc_0421 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0422 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0423 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0424 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = silver }
 loc_0425 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 sea_0067 = { topography = ocean climate = oceanic }
-loc_0426 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 sea_0068 = { topography = ocean climate = continental }
 loc_0427 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0428 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wine }
 loc_0429 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0430 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0069 = { topography = coastal_ocean climate = continental }
 loc_0431 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0432 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 sea_0070 = { topography = ocean climate = continental }
 loc_0433 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0434 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0435 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0436 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
-loc_0437 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = iron }
 loc_0438 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0439 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0440 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0071 = { topography = ocean climate = continental }
 loc_0441 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 loc_0442 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
 sea_0072 = { topography = ocean climate = continental }
-loc_0443 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0444 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wine }
-loc_0445 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0446 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 wasteland_0013 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0447 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0448 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
 sea_0073 = { topography = ocean climate = oceanic }
-loc_0449 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0450 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0074 = { topography = ocean climate = continental }
-loc_0451 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = goods_gold natural_harbor_suitability = 0.5 }
 loc_0452 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0453 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = iron }
-loc_0454 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = iron }
 sea_0075 = { topography = coastal_ocean climate = continental }
 loc_0455 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-loc_0456 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0457 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0458 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = iron }
 sea_0076 = { topography = ocean climate = continental }
 sea_0077 = { topography = ocean climate = continental }
 sea_0078 = { topography = ocean climate = continental }
 sea_0079 = { topography = coastal_ocean climate = oceanic }
 loc_0459 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 sea_0080 = { topography = coastal_ocean climate = oceanic }
-loc_0460 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 loc_0461 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
 loc_0462 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0081 = { topography = coastal_ocean climate = oceanic }
 loc_0463 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0464 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 sea_0082 = { topography = ocean climate = continental }
-loc_0465 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = salt }
 sea_0083 = { topography = ocean climate = continental }
-loc_0466 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0467 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = copper }
-loc_0468 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0469 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
 loc_0470 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0471 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0472 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fruit }
@@ -570,21 +216,14 @@ loc_0473 = { topography = hills vegetation = woods climate = oceanic religion = 
 loc_0474 = { topography = mountains vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = silver natural_harbor_suitability = 0.5 }
 loc_0475 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0476 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0477 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = horses natural_harbor_suitability = 0.5 }
 sea_0084 = { topography = ocean climate = continental }
 loc_0478 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 loc_0479 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0480 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fiber_crops natural_harbor_suitability = 0.5 }
 sea_0085 = { topography = coastal_ocean climate = oceanic }
-loc_0481 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0482 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0483 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0484 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wine natural_harbor_suitability = 0.5 }
 loc_0485 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0486 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0487 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0488 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0489 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = maize natural_harbor_suitability = 0.5 }
 sea_0086 = { topography = coastal_ocean climate = oceanic }
 loc_0490 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0491 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
@@ -593,384 +232,131 @@ sea_0088 = { topography = coastal_ocean climate = continental }
 loc_0492 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
 loc_0493 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = coal }
 sea_0089 = { topography = ocean climate = continental }
-loc_0494 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0495 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0496 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = clay }
-sea_0090 = { topography = coastal_ocean climate = continental }
 loc_0497 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0498 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0499 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0500 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = iron }
 loc_0501 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0502 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0503 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = iron }
-sea_0091 = { topography = coastal_ocean climate = continental }
-loc_0504 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 loc_0505 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = coal }
-loc_0506 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0507 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = fruit natural_harbor_suitability = 0.5 }
-sea_0092 = { topography = coastal_ocean climate = continental }
-loc_0508 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 wasteland_0014 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0015 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0509 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0510 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
-sea_0093 = { topography = coastal_ocean climate = continental }
 loc_0511 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0512 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 sea_0094 = { topography = ocean climate = continental }
-sea_0095 = { topography = coastal_ocean climate = oceanic }
 loc_0513 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0514 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0515 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0516 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 wasteland_0016 = { topography = mountain_wasteland vegetation = desert climate = arid }
 loc_0517 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-wasteland_0017 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0518 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0519 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-sea_0096 = { topography = coastal_ocean climate = oceanic }
-loc_0520 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0018 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0521 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wine natural_harbor_suitability = 0.5 }
-sea_0097 = { topography = coastal_ocean climate = oceanic }
 loc_0522 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 sea_0098 = { topography = ocean climate = continental }
 wasteland_0019 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0099 = { topography = coastal_ocean climate = continental }
-loc_0523 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0524 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 wasteland_0020 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0100 = { topography = coastal_ocean climate = oceanic }
-sea_0101 = { topography = coastal_ocean climate = oceanic }
 loc_0525 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0526 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 loc_0527 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
-loc_0528 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0529 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0530 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = stone }
-loc_0531 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0021 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0532 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-wasteland_0022 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0533 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0534 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0535 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-wasteland_0023 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0536 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-wasteland_0024 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0537 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0025 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0026 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0027 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0028 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0538 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 loc_0539 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = tin }
-wasteland_0029 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0030 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0540 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0541 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-sea_0102 = { topography = coastal_ocean climate = oceanic }
 wasteland_0031 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0542 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0543 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-wasteland_0032 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0544 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-sea_0103 = { topography = coastal_ocean climate = oceanic }
-wasteland_0033 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0034 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0035 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 sea_0104 = { topography = ocean climate = continental }
-loc_0545 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = livestock natural_harbor_suitability = 0.5 }
-loc_0546 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0036 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0037 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0547 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-wasteland_0038 = { topography = mountain_wasteland vegetation = desert climate = arid }
-wasteland_0039 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0105 = { topography = coastal_ocean climate = oceanic }
 loc_0548 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-wasteland_0040 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0041 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0042 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0043 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0044 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0045 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0549 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0550 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-wasteland_0046 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0047 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0048 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0551 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0049 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0552 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 loc_0553 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 loc_0554 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
 wasteland_0050 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0051 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 sea_0106 = { topography = ocean climate = continental }
-loc_0555 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0052 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0556 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = tin }
-loc_0557 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
 loc_0558 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 loc_0559 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = horses }
 loc_0560 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-wasteland_0053 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0561 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-wasteland_0054 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0562 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0563 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 wasteland_0055 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0056 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0564 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = tin }
-loc_0565 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0057 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0107 = { topography = coastal_ocean climate = oceanic }
-loc_0566 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fruit }
-loc_0567 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0568 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-wasteland_0058 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0569 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0570 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = clay }
-loc_0571 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = horses }
-wasteland_0059 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0572 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0573 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0574 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
-wasteland_0060 = { topography = mountain_wasteland vegetation = desert climate = arid }
-loc_0575 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-wasteland_0061 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0062 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0576 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0108 = { topography = ocean climate = continental }
-wasteland_0063 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0577 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = coal }
-loc_0578 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0579 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = clay }
-loc_0580 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = copper }
 loc_0581 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-sea_0109 = { topography = coastal_ocean climate = continental }
-sea_0110 = { topography = coastal_ocean climate = continental }
-loc_0582 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0583 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0584 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0585 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = tin }
-loc_0586 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0064 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0587 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0588 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lead }
 loc_0589 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0590 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0591 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-wasteland_0065 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0592 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = beeswax natural_harbor_suitability = 0.5 }
-loc_0593 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 wasteland_0066 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0594 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
-loc_0595 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-wasteland_0067 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0596 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
-loc_0597 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 wasteland_0068 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0598 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-wasteland_0069 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0070 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0599 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = stone }
 loc_0600 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0601 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = lead }
-loc_0602 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0603 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0604 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = marble }
 loc_0605 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-wasteland_0071 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0072 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0606 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-wasteland_0073 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0074 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0075 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0607 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-wasteland_0076 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0608 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-wasteland_0077 = { topography = mountain_wasteland vegetation = desert climate = arid }
-wasteland_0078 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0609 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0610 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0611 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0079 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0612 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = maize natural_harbor_suitability = 0.5 }
-loc_0613 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-wasteland_0080 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0111 = { topography = coastal_ocean climate = oceanic }
-wasteland_0081 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0082 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0614 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0615 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = marble }
-sea_0112 = { topography = coastal_ocean climate = oceanic }
-sea_0113 = { topography = coastal_ocean climate = oceanic }
 wasteland_0083 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0616 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0084 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0617 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0618 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = legumes }
-loc_0619 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 wasteland_0085 = { topography = mountain_wasteland vegetation = desert climate = arid }
-wasteland_0086 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0087 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0088 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0089 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0620 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0621 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0090 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0622 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 loc_0623 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0624 = { topography = mountains vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0625 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-wasteland_0091 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0092 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0093 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0094 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0095 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0096 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0626 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
-wasteland_0097 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0098 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0099 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0100 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0101 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-wasteland_0102 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0114 = { topography = coastal_ocean climate = oceanic }
-wasteland_0103 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0104 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0115 = { topography = coastal_ocean climate = mediterranean }
-loc_0627 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = iron }
 loc_0628 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
-loc_0629 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 wasteland_0105 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0630 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 loc_0631 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0632 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0633 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = iron }
-wasteland_0106 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0107 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0634 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lead }
-wasteland_0108 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0109 = { topography = mountain_wasteland vegetation = desert climate = arid }
-wasteland_0110 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0635 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0636 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
-wasteland_0111 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0637 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
-wasteland_0112 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0113 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0638 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
-wasteland_0114 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0639 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 wasteland_0115 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0640 = { topography = hills vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0641 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = tin }
-wasteland_0116 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0116 = { topography = coastal_ocean climate = oceanic }
 wasteland_0117 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0118 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 sea_0117 = { topography = ocean climate = mediterranean }
 sea_0118 = { topography = ocean climate = mediterranean }
-loc_0642 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 sea_0119 = { topography = ocean climate = mediterranean }
-loc_0643 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
-loc_0644 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
 loc_0645 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
-loc_0646 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-wasteland_0119 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0647 = { topography = mountains vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
-loc_0648 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0649 = { topography = plateau vegetation = woods climate = oceanic religion = catholic culture = custom_culture raw_material = wild_game natural_harbor_suitability = 0.5 }
-wasteland_0120 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0121 = { topography = mountain_wasteland vegetation = desert climate = arid }
 loc_0650 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0120 = { topography = ocean climate = mediterranean }
-sea_0121 = { topography = coastal_ocean climate = mediterranean }
-loc_0651 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-sea_0122 = { topography = coastal_ocean climate = mediterranean }
-loc_0652 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0653 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0122 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0654 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0655 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wool }
 loc_0656 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0657 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
-loc_0658 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0659 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-wasteland_0123 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-loc_0660 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0661 = { topography = hills vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
-loc_0662 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0663 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = marble }
-sea_0123 = { topography = coastal_ocean climate = mediterranean }
-loc_0664 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
-wasteland_0124 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0125 = { topography = mountain_wasteland vegetation = desert climate = arid }
-loc_0665 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
 loc_0666 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0667 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = iron }
-wasteland_0126 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-wasteland_0127 = { topography = mountain_wasteland vegetation = desert climate = arid }
 loc_0668 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
-loc_0669 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = maize }
-wasteland_0128 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0124 = { topography = coastal_ocean climate = mediterranean }
 loc_0670 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
-sea_0125 = { topography = coastal_ocean climate = oceanic }
 wasteland_0129 = { topography = mountain_wasteland vegetation = sparse climate = subtropical }
 loc_0671 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0672 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = tin }
-wasteland_0130 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-wasteland_0131 = { topography = mountain_wasteland vegetation = desert climate = arid }
-loc_0673 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-loc_0674 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
-loc_0675 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
-wasteland_0132 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0126 = { topography = coastal_ocean climate = mediterranean }
-wasteland_0133 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-loc_0676 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = stone }
-wasteland_0134 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0127 = { topography = coastal_ocean climate = mediterranean }
 loc_0677 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 loc_0678 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0679 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 loc_0680 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
-wasteland_0135 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 wasteland_0136 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-wasteland_0137 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 wasteland_0138 = { topography = mountain_wasteland vegetation = desert climate = arid }
 sea_0128 = { topography = ocean climate = mediterranean }
-wasteland_0139 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 wasteland_0140 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 loc_0681 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = tin }
-wasteland_0141 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-loc_0682 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-wasteland_0142 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-loc_0683 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0684 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = beeswax }
 wasteland_0143 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-loc_0685 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0686 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
-wasteland_0144 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-wasteland_0145 = { topography = mountain_wasteland vegetation = desert climate = arid }
-sea_0129 = { topography = coastal_ocean climate = mediterranean }
 loc_0687 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = fruit }
-wasteland_0146 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-wasteland_0147 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-loc_0688 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = tin natural_harbor_suitability = 0.5 }
-loc_0689 = { topography = mountains vegetation = sparse climate = mediterranean religion = catholic culture = custom_culture raw_material = stone natural_harbor_suitability = 0.5 }
-loc_0690 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = millet natural_harbor_suitability = 0.5 }
-wasteland_0148 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 sea_0130 = { topography = ocean climate = mediterranean }
-loc_0691 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
-loc_0692 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = beeswax }
-loc_0693 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
 loc_0694 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0695 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 loc_0696 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
 loc_0697 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
 loc_0698 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = legumes }
@@ -978,162 +364,85 @@ sea_0131 = { topography = ocean climate = oceanic }
 sea_0132 = { topography = ocean climate = mediterranean }
 loc_0699 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0700 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
-loc_0701 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = stone natural_harbor_suitability = 0.5 }
-loc_0702 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0703 = { topography = mountains vegetation = sparse climate = mediterranean religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0704 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
 wasteland_0149 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0133 = { topography = coastal_ocean climate = mediterranean }
-loc_0705 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = legumes }
 loc_0706 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0707 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
-loc_0708 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 sea_0134 = { topography = ocean climate = mediterranean }
-loc_0709 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = stone }
-loc_0710 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = copper natural_harbor_suitability = 0.5 }
 loc_0711 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
 sea_0135 = { topography = ocean climate = mediterranean }
-loc_0712 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = maize }
 sea_0136 = { topography = ocean climate = mediterranean }
 loc_0713 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0714 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = stone }
-loc_0715 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0716 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = fruit }
-loc_0717 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0718 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
-loc_0719 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = iron }
 loc_0720 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0721 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = maize }
 loc_0722 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
-loc_0723 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = cotton }
 loc_0724 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0725 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = millet natural_harbor_suitability = 0.5 }
 sea_0137 = { topography = ocean climate = mediterranean }
 loc_0726 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = legumes }
-loc_0727 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
 loc_0728 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
-loc_0729 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 loc_0730 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 wasteland_0150 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 sea_0138 = { topography = ocean climate = mediterranean }
-loc_0731 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
-loc_0732 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0733 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0734 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 loc_0735 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = olives natural_harbor_suitability = 0.5 }
 wasteland_0151 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0139 = { topography = coastal_ocean climate = mediterranean }
-loc_0736 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0737 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = tin natural_harbor_suitability = 0.5 }
-loc_0738 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = marble }
-loc_0739 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = cotton }
 sea_0140 = { topography = ocean climate = oceanic }
-loc_0740 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = clay }
 sea_0141 = { topography = coastal_ocean climate = mediterranean }
-loc_0741 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0742 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
-loc_0743 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
 loc_0744 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 sea_0142 = { topography = ocean climate = mediterranean }
-loc_0745 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
 loc_0746 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
 sea_0143 = { topography = coastal_ocean climate = mediterranean }
 sea_0144 = { topography = ocean climate = mediterranean }
-loc_0747 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = legumes }
 loc_0748 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0749 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
-loc_0750 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = coal }
 loc_0751 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0752 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
-loc_0753 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0754 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = copper }
-loc_0755 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = copper }
 sea_0145 = { topography = ocean climate = mediterranean }
 sea_0146 = { topography = ocean climate = mediterranean }
-loc_0756 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = salt }
-loc_0757 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0758 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0759 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
-loc_0760 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
-loc_0761 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = tin }
 sea_0147 = { topography = ocean climate = mediterranean }
 sea_0148 = { topography = ocean climate = mediterranean }
-loc_0762 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0763 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wine natural_harbor_suitability = 0.5 }
-loc_0764 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = cotton }
-loc_0765 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wild_game }
-loc_0766 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0767 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = camels }
 loc_0768 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = fruit natural_harbor_suitability = 0.5 }
-loc_0769 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
-loc_0770 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = tin }
 sea_0149 = { topography = ocean climate = mediterranean }
-loc_0771 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
-loc_0772 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = horses }
-loc_0773 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0774 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = clay }
 wasteland_0152 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 loc_0775 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
-loc_0776 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
 sea_0150 = { topography = coastal_ocean climate = mediterranean }
 loc_0777 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = millet }
-loc_0778 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 loc_0779 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = maize }
 sea_0151 = { topography = coastal_ocean climate = mediterranean }
 loc_0780 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = marble }
-loc_0781 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0782 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
-loc_0783 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
-loc_0784 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = beeswax }
 sea_0152 = { topography = coastal_ocean climate = mediterranean }
 wasteland_0153 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 loc_0785 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0786 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
-loc_0787 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 sea_0153 = { topography = ocean climate = mediterranean }
 sea_0154 = { topography = ocean climate = mediterranean }
-loc_0788 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 sea_0155 = { topography = ocean climate = mediterranean }
 loc_0789 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
-loc_0790 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
-loc_0791 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lead }
 sea_0156 = { topography = ocean climate = mediterranean }
 loc_0792 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wine }
 loc_0793 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = camels }
-loc_0794 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = maize natural_harbor_suitability = 0.5 }
 sea_0157 = { topography = ocean climate = mediterranean }
 loc_0795 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0796 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 sea_0158 = { topography = ocean climate = mediterranean }
 loc_0797 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
-loc_0798 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = camels }
-loc_0799 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 loc_0800 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = iron }
 sea_0159 = { topography = ocean climate = mediterranean }
-loc_0801 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 sea_0160 = { topography = coastal_ocean climate = mediterranean }
 loc_0802 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lead natural_harbor_suitability = 0.5 }
 loc_0803 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = cotton }
 loc_0804 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0805 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
 sea_0161 = { topography = ocean climate = subtropical }
-loc_0806 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0807 = { topography = hills vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = iron }
 loc_0808 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = rice }
-loc_0809 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 sea_0162 = { topography = ocean climate = subtropical }
-loc_0810 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = iron }
 loc_0811 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 loc_0812 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = livestock }
 loc_0813 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = fruit }
-loc_0814 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = sugar }
-loc_0815 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = stone }
 loc_0816 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = wool }
 loc_0817 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = legumes }
 loc_0818 = { topography = plateau vegetation = woods climate = mediterranean religion = catholic culture = custom_culture raw_material = lumber }
 loc_0819 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = copper }
-loc_0820 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = lumber }
-loc_0821 = { topography = flatland vegetation = grasslands climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
 loc_0822 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = maize }
 sea_0163 = { topography = ocean climate = subtropical }
 sea_0164 = { topography = ocean climate = subtropical }
@@ -1146,23 +455,16 @@ sea_0166 = { topography = ocean climate = subtropical }
 sea_0167 = { topography = ocean climate = subtropical }
 loc_0826 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = fiber_crops }
 sea_0168 = { topography = coastal_ocean climate = subtropical }
-loc_0827 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wheat }
-loc_0828 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wheat }
 loc_0829 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = copper }
 sea_0169 = { topography = ocean climate = subtropical }
 loc_0830 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = fiber_crops }
-loc_0831 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = stone }
-loc_0832 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = wool }
 loc_0833 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = rice }
 loc_0834 = { topography = mountains vegetation = sparse climate = subtropical religion = catholic culture = custom_culture raw_material = copper }
 sea_0170 = { topography = ocean climate = subtropical }
 loc_0835 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = iron }
-loc_0836 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = maize }
 sea_0171 = { topography = ocean climate = subtropical }
 loc_0837 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = millet }
-loc_0838 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wild_game }
 loc_0839 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = beeswax }
-loc_0840 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = sugar }
 sea_0172 = { topography = ocean climate = subtropical }
 loc_0841 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0842 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = maize }
@@ -1171,15 +473,11 @@ sea_0174 = { topography = ocean climate = subtropical }
 loc_0843 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = iron }
 loc_0844 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wool }
 sea_0175 = { topography = coastal_ocean climate = subtropical }
-loc_0845 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = rice }
 sea_0176 = { topography = ocean climate = subtropical }
 sea_0177 = { topography = ocean climate = subtropical }
 loc_0846 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0178 = { topography = ocean climate = subtropical }
-loc_0847 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = clay }
-loc_0848 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lumber natural_harbor_suitability = 0.5 }
 loc_0849 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = wool }
-loc_0850 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wheat }
 sea_0179 = { topography = ocean climate = subtropical }
 loc_0851 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = beeswax }
 loc_0852 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = wild_game }
@@ -1194,14 +492,10 @@ loc_0858 = { topography = hills vegetation = forest climate = subtropical religi
 loc_0859 = { topography = mountains vegetation = sparse climate = subtropical religion = catholic culture = custom_culture raw_material = iron }
 loc_0860 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = goods_gold }
 loc_0861 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = iron }
-loc_0862 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = horses }
-loc_0863 = { topography = mountains vegetation = sparse climate = subtropical religion = catholic culture = custom_culture raw_material = dyes }
 loc_0864 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wheat }
-loc_0865 = { topography = flatland vegetation = farmland climate = subtropical religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0866 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = legumes }
 loc_0867 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lumber }
 loc_0868 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = lumber }
-loc_0869 = { topography = plateau vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = lumber }
 sea_0182 = { topography = coastal_ocean climate = subtropical }
 loc_0870 = { topography = hills vegetation = forest climate = subtropical religion = catholic culture = custom_culture raw_material = iron }
 loc_0871 = { topography = flatland vegetation = woods climate = subtropical religion = catholic culture = custom_culture raw_material = wheat }
@@ -1719,5 +1013,4 @@ proviss_dm = { topography = mountain_wasteland vegetation = sparse climate = arc
 North_Kovir_dragon_mountains = { topography = flatland vegetation = grasslands climate = tropical }
 Kovir_Mountain_Range = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
 Malleore_mountain = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
-hengfors_dragon_mountains = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
 Greate_kestrel = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
