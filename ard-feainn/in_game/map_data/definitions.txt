@@ -2823,10 +2823,68 @@ continent = {
 					narok_horn
 					narok_flatland
 				}
+				Poviss_province = {
+					Tridam
+					Proviss_flatland
+					Proviss_midterr
+					Aedd_gynvael
+				}
+				proviss_dragon_mountains = {
+					wasteland_0006
+					Western_Mountain_Range
+					proviss_dm
+				}
 			}
-			kovir_area
-			hengfors_area
-			dragon_mountains_area
+			kovir_area = {
+				Velhad = {
+					Lan_Exeter
+					Targo_cost
+					Velhad_west
+					Velhad_north
+					Velhad_Mountain_Branch
+					Exeter_field
+				}
+				Talgar = {
+					Pont_Vanis
+					Talgar_point
+					Talgar_flat
+				}
+				kovir_dragon_mountains = {
+					North_Kovir_dragon_mountains
+					Kovir_Mountain_Range
+				}
+			}
+			hengfors_area = {
+				Creyden = {
+					Tancarville
+					Creyden_town
+					creyden_flat
+					Creyden_forest
+					Creyden_Brea_Bank
+				}
+				Melleore = {
+					Creigiau
+					Malleore_town
+					Malleore_forest
+					Malleore_Corridor
+				}
+				Barefield = {
+					Barefield_Town
+					Chiava_flat
+					Braa_flat
+					Barefield_corridor
+				}
+				hengfors_dragon_mountains = {
+					Malleore_mountain
+					hengfors_dragon_mountains
+					Greate_kestrel
+				}
+			}
+			dragon_mountains_area = {
+				Western_dragon_mountains = {
+					Western_Mountain_Range
+				}
+			}
 			redania_area
 			novigrad_area
 			kaedwen_area

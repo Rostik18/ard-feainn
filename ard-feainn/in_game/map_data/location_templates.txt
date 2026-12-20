@@ -6,7 +6,7 @@ wasteland_0003 = { topography = mountain_wasteland vegetation = sparse climate =
 wasteland_0004 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 wasteland_0005 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
-wasteland_0006 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
+wasteland_0006 = { topography = flatland vegetation = grasslands climate = tropical }
 sea_0004 = { topography = coastal_ocean climate = arctic }
 loc_0001 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = gems }
 loc_0002 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = iron }
@@ -1688,3 +1688,36 @@ narok_toina_source = { topography = flatland vegetation = grasslands climate = c
 Rakverelin = { topography = flatland vegetation = grasslands climate = continental }
 narok_horn = { topography = flatland vegetation = grasslands climate = cold_arid }
 narok_flatland = { topography = flatland vegetation = grasslands climate = continental }
+Tridam = { topography = flatland vegetation = grasslands climate = continental }
+Proviss_flatland = { topography = flatland vegetation = grasslands climate = continental }
+Proviss_midterr = { topography = flatland vegetation = grasslands climate = continental }
+Aedd_gynvael = { topography = flatland vegetation = grasslands climate = continental }
+Lan_Exeter = { topography = flatland vegetation = grasslands climate = continental }
+Targo_cost = { topography = flatland vegetation = grasslands climate = continental }
+Velhad_west = { topography = flatland vegetation = grasslands climate = tropical }
+Velhad_north = { topography = flatland vegetation = grasslands climate = tropical }
+Velhad_Mountain_Branch = { topography = flatland vegetation = grasslands climate = tropical }
+Exeter_field = { topography = flatland vegetation = grasslands climate = tropical }
+Pont_Vanis = { topography = flatland vegetation = grasslands climate = tropical }
+Talgar_point = { topography = flatland vegetation = grasslands climate = tropical }
+Talgar_flat = { topography = flatland vegetation = grasslands climate = tropical }
+Tancarville = { topography = flatland vegetation = grasslands climate = tropical }
+Creyden_town = { topography = flatland vegetation = grasslands climate = tropical }
+creyden_flat = { topography = flatland vegetation = grasslands climate = tropical }
+Creyden_forest = { topography = flatland vegetation = grasslands climate = tropical }
+Creigiau = { topography = flatland vegetation = grasslands climate = tropical }
+Malleore_town = { topography = flatland vegetation = grasslands climate = tropical }
+Malleore_forest = { topography = flatland vegetation = grasslands climate = tropical }
+Creyden_Brea_Bank = { topography = flatland vegetation = grasslands climate = tropical }
+Malleore_Corridor = { topography = flatland vegetation = grasslands climate = tropical }
+Barefield_Town = { topography = flatland vegetation = grasslands climate = tropical }
+Chiava_flat = { topography = flatland vegetation = grasslands climate = tropical }
+Braa_flat = { topography = flatland vegetation = grasslands climate = tropical }
+Barefield_corridor = { topography = flatland vegetation = grasslands climate = tropical }
+Western_Mountain_Range = { topography = mountain_wasteland vegetation = sparse climate = arctic }
+proviss_dm = { topography = mountain_wasteland vegetation = sparse climate = arctic }
+North_Kovir_dragon_mountains = { topography = flatland vegetation = grasslands climate = tropical }
+Kovir_Mountain_Range = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
+Malleore_mountain = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
+hengfors_dragon_mountains = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
+Greate_kestrel = { topography = mountain_wasteland vegetation = grasslands climate = tropical }

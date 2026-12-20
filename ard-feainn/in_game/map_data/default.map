@@ -474,6 +474,12 @@ impassable_mountains = {
 	wasteland_0158
 	wasteland_0159
 	wasteland_0160
+	Western_Mountain_Range
+	Kovir_Mountain_Range
+	North_Kovir_dragon_mountains
+	proviss_dm
+	Malleore_mountain
+	hengfors_dragon_mountains
 }
 
 lakes = { }
