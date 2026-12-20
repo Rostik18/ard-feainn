@@ -54,3 +54,22 @@ Tool note: the cloud session cannot upload LFS files, so large image changes are
 - The vanilla file uses 9 palette values (consistent with 0, 1, 2 plus six widths).
 - Tool: `dev/tools/inspect_rivers.py` prints the palette, pixel counts per index and rule violations.
 - Editing: Photoshop works only if the image stays in **Indexed Color mode with the exact palette**, the **pencil** tool (hard, 1 px, no anti-aliasing) is used, and the colour is picked **from the palette** (the index matters, not the RGB). GIMP, Aseprite and Krita handle indexed PNGs more safely.
+
+## Review of the owner's drawn `rivers.png` (Dec 20, 2026, commit d1e6ad1)
+
+Checked with numpy and scipy (the file is real LFS data, `git lfs pull` works again).
+
+| Check | Result |
+|---|---|
+| Mode | **RGBA, 2701 x 3840**. The game expects an **indexed (palette) PNG**. |
+| Size | `locations.png` is now **2700 x 3840** (portrait, not 16384 x 8192). The river image is one pixel wider. Only one river pixel lies in the extra column x = 2700, so it can be cropped. |
+| Backgrounds | White (255,255,255) is sea and pink (255,0,128) is land with no river, as in the Paradox river convention. |
+| River line | 32,207 river pixels, **1 pixel wide**; 86% have exactly 2 neighbours, so lines are clean. |
+| Sources | 27 green (55,242,44) plus 13 light-green (89,226,70), all with exactly 1 neighbour: about **40 sources**. |
+| Tributaries / splits | 30 red (251,20,17) and 4 yellow (255,252,0), each with 2 neighbours. |
+| Ends | 52 river ends at the sea (good), 2 diagonal-only touches (broken by the H/V rule), **5 dangling inland ends** at (1052,1337), (1212,1661), (1192,1844), (1282,2230), (1270,2467). |
+| Junctions | 36 pixels with 3 neighbours; 34 special pixels (30 red + 4 yellow), so about 2 junctions lack a special pixel. |
+| Widths | Colours cyan (23,200,246) 26,309 px, dark blue (22,20,106), blue (22,155,245), teal (52,184,216), teal (29,168,201): 5 body widths. Their game indexes are unknown until the vanilla palette is read. |
+| Stray | 15 pixels of (72,161,218) near (1497,468): antialiasing leftovers. |
+
+Verdict: the drawing is good; the file is not yet in the game's format. Needed: convert to indexed palette (source 0, tributary 1, split 2, bodies 3 and up), crop to the map size, fix the 2 diagonal links and the 5 dangling ends. The map-size question (2700 x 3840 vs the standard 16384 x 8192) is separate.
