@@ -5,7 +5,7 @@ usage: convert_rivers.py in.png out.png [width_w3,w4,...]   (default: blues orde
 Colour classes (nearest colour wins, so stray antialias colours are snapped):
   sources green (55,242,44) / light green (89,226,70) -> index 0
   tributary red -> 1, split yellow -> 2, five blues -> 3.. (width)
-  land white and sea pink -> 255 (background; 16 and 17 were read as river by EU5, so use 255 like CK3)
+  sea pink -> 254, land white -> 255 (as in the vanilla file; 16 and 17 were read as river by EU5)
 Crops to 2700 px wide (size of locations.png) if the image is 2701 wide.
 """
 import sys
@@ -25,8 +25,8 @@ else:
     cnt = [int((flat == np.array(b)).all(1).sum()) for b in BLUES]
     order = sorted(range(5), key=lambda i: -cnt[i])
     widths = [0] * 5
-    for rank, i in enumerate(order):
-        widths[i] = 3 + rank
+    for rank, i in enumerate(order):   # vanilla uses only 4, 5, 11, 15
+        widths[i] = (4, 5, 8, 11, 15)[rank]
 pal = {**SPEC, **{b: w for b, w in zip(BLUES, widths)}}
 keys = list(pal)
 kc = np.array(keys, dtype=int)
@@ -34,7 +34,7 @@ flat = im.reshape(-1, 3).astype(int)
 out = np.full(H * W, 255, dtype=np.uint8)
 sea = (flat == SEA).all(1)
 land = (flat == LAND).all(1)
-out[sea] = 255
+out[sea] = 254
 rest = ~(sea | land)
 d = ((flat[rest][:, None, :] - kc[None]) ** 2).sum(2)
 out[rest] = np.array([pal[k] for k in keys], dtype=np.uint8)[d.argmin(1)]
@@ -52,7 +52,7 @@ p = [0] * 768
 def setc(i, c): p[3*i:3*i+3] = c
 setc(0, (55, 242, 44)); setc(1, (251, 20, 17)); setc(2, (255, 252, 0))
 for b, w in zip(BLUES, widths): setc(w, b)
-setc(255, LAND)
+setc(254, SEA); setc(255, LAND)
 img.putpalette(p)
 img.save(OUT)
 print("saved", OUT, (W, H), "river px", int((out < 16).sum()), "diag fixed", fixed)
