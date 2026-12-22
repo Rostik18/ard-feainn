@@ -15,13 +15,13 @@ Status: draft v0.2, Dec 22, 2026 (v0.1 Dec 19). Builds on doc 08 (map and provin
 | Province (province_definition) | `_province` | `vizima_province` | **130** (tree in section 2) |
 | Location | none (plain name) | `vizima` | **1,221 land** + 303 sea (generated map) |
 
-Rules: keys are lower-case with underscores; a location key is the place's name in English book spelling (`vizima`, `novigrad`), and gets the suffix `_2`, `_3` when a name repeats. Provinces average 3.7 locations. The generated names `loc_0001` ... are replaced by real names from this document by a rename table (planned tool). Sea zones are outside the hierarchy.
+Sea locations are in the tree too (section 2.2). Rules: keys are lower-case with underscores; a location key is the place's name in English book spelling (`vizima`, `novigrad`), and gets the suffix `_2`, `_3` when a name repeats. Provinces average 3.7 locations. The generated names `loc_0001` ... are replaced by real names from this document by a rename table (planned tool). Sea zones are outside the hierarchy.
 
 Province count follows the tree in section 2 (130 provinces). The earlier budget of 331 (The North 85, The Northern Kingdoms 110, The Amell Marches 40, The Alba 96) came from the generated test map and no longer applies.
 
 ## 2. The tree
 
-Machine-readable copy: `dev/data/geography_tree.json`. `dev/tools/gen_definitions.py` turns it into `definitions.txt` (provinces empty, known locations as comments). Edit the JSON, not the generated file.
+Land only in this section; seas are in 2.2. Machine-readable copy: `dev/data/geography_tree.json`. `dev/tools/gen_definitions.py` turns it into `definitions.txt` (provinces empty, known locations as comments). Edit the JSON, not the generated file.
 
 One tree for the whole Continent, built from the reference map `map-3.webp` (Nolan Kotulan, "The Continent"), the **source of truth** for geopolitics `[map]`. Already drawn provinces in `locations.png` are ignored; they are redrawn to match this tree.
 
@@ -403,6 +403,35 @@ Every settlement or feature printed on the reference map is listed under the pro
 | `viroleda` | viroleda, rowan |
 | `darn_rowan` | darn_rowan, ruach, darn_ruach |
 
+
+### 2.2 Seas
+
+All **260** painted sea locations (`sea_####`) now belong to the tree, as in vanilla (vanilla keeps its oceans in the same `definitions.txt`, in separate "ocean continents").
+
+- **Coastal waters** are provinces inside the land area they touch, named `<area>_coast_N_province` (24 provinces, 97 locations). They are tagged `sea` in the JSON. Areas without sea (Kaedwen, Aedirn, Maecht, Gorgon, Hengfors League in the drawn part) have none.
+- **Deep sea** is a separate continent, `great_sea_continent`: sub-continents `northern_waters` and `great_sea`, regions `northern_waters_region` and `great_sea_region`, five areas, 33 provinces (163 locations), named `<sea>_waters_N_province`.
+
+| Coastal area | Sea provinces | Sea locations |
+|---|---|---|
+| `kovir_area` | 8 | 34 |
+| `redania_area` | 2 | 9 |
+| `temeria_area` | 1 | 3 |
+| `coast_kingdoms_area` | 3 | 13 |
+| `cintra_area` | 1 | 4 |
+| `yelena_area` | 2 | 7 |
+| `velda_valley_area` | 3 | 11 |
+| `etolian_plain_area` | 3 | 11 |
+| `nilfgaard_area` | 1 | 5 |
+
+| Deep-sea area (region) | Sea provinces | Sea locations |
+|---|---|---|
+| `gulf_of_praxeda_area` (northern_waters_region) | 1 | 4 |
+| `north_sea_area` (northern_waters_region) | 6 | 30 |
+| `great_sea_north_area` (great_sea_region) | 8 | 39 |
+| `great_sea_middle_area` (great_sea_region) | 10 | 48 |
+| `great_sea_south_area` (great_sea_region) | 8 | 42 |
+
+The assignment is **provisional**. It is made by script from the position of each sea location: the drawn map is mapped onto the reference map (scale 1.9, x offset 530 px), a sea location within about 110 reference pixels of an anchor point on the coast of an area becomes coastal water of that area, every other one is deep sea, and the groups of about 4 (coast) and 5 (deep) are cut by k-means clustering. Expect to move some locations by hand when the sea is final. `default.map` `sea_zones` is rewritten from the same list (260 names; names without pixels are no longer listed).
 
 ## 7. Counts so far
 

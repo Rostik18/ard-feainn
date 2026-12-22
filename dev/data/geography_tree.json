@@ -1,1096 +1,1777 @@
 {
- "north": {
-  "the_north_region": {
-   "kovir_area": {
-    "narok": {
-     "tags": [],
-     "locations": [
-      "narok",
-      "toina_source",
-      "aedd_gynvael",
-      "rakverelin"
-     ]
+ "the_continent": {
+  "north_sub_continent": {
+   "the_north_region": {
+    "kovir_area": {
+     "narok": {
+      "tags": [],
+      "locations": [
+       "narok",
+       "toina_source",
+       "aedd_gynvael",
+       "rakverelin"
+      ]
+     },
+     "poviss": {
+      "tags": [],
+      "locations": [
+       "poviss",
+       "velhad",
+       "velhad_west"
+      ]
+     },
+     "tridam": {
+      "tags": [],
+      "locations": [
+       "tridam",
+       "targo"
+      ]
+     },
+     "lan_exeter": {
+      "tags": [],
+      "locations": [
+       "lan_exeter",
+       "talgar",
+       "tancarville",
+       "yspaden"
+      ]
+     },
+     "pont_vanis": {
+      "tags": [],
+      "locations": [
+       "pont_vanis"
+      ]
+     },
+     "creyden": {
+      "tags": [],
+      "locations": [
+       "creyden",
+       "kovir_marches"
+      ]
+     },
+     "inis_porhoet": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "inis_porhoet"
+      ]
+     },
+     "kovir_western_mountains": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "western_mountain_range"
+      ]
+     },
+     "dragon_mountains_west": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "dragon_mountains_west"
+      ]
+     },
+     "dragon_mountains_kovir": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "dragon_mountains_kovir"
+      ]
+     },
+     "kovir_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0002",
+       "sea_0004",
+       "sea_0005",
+       "sea_0006"
+      ]
+     },
+     "kovir_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0009",
+       "sea_0011",
+       "sea_0010",
+       "sea_0023"
+      ]
+     },
+     "kovir_coast_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0007",
+       "sea_0008",
+       "sea_0013",
+       "sea_0024",
+       "sea_0021",
+       "sea_0030",
+       "sea_0028"
+      ]
+     },
+     "kovir_coast_4": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0017",
+       "sea_0022",
+       "sea_0027",
+       "sea_0031",
+       "sea_0037"
+      ]
+     },
+     "kovir_coast_5": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0015",
+       "sea_0019",
+       "sea_0016",
+       "sea_0032",
+       "sea_0038"
+      ]
+     },
+     "kovir_coast_6": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0033",
+       "sea_0025"
+      ]
+     },
+     "kovir_coast_7": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0039",
+       "sea_0042",
+       "sea_0043",
+       "sea_0048"
+      ]
+     },
+     "kovir_coast_8": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0041",
+       "sea_0046",
+       "sea_0051"
+      ]
+     }
     },
-    "poviss": {
-     "tags": [],
-     "locations": [
-      "poviss",
-      "velhad",
-      "velhad_west"
-     ]
+    "hengfors_league_area": {
+     "hengfors": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "hengfors",
+       "caingorn",
+       "crinfrid"
+      ]
+     },
+     "malleore": {
+      "tags": [],
+      "locations": [
+       "malleore",
+       "creigiau",
+       "great_kestrel"
+      ]
+     },
+     "barefield": {
+      "tags": [],
+      "locations": [
+       "barefield",
+       "braa",
+       "chiava"
+      ]
+     },
+     "kestrel_mountains": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "kestrel_mountains"
+      ]
+     },
+     "arcsea": {
+      "tags": [],
+      "locations": [
+       "arcsea",
+       "luton"
+      ]
+     },
+     "yamurlak": {
+      "tags": [],
+      "locations": [
+       "yamurlak",
+       "jamurlak",
+       "blaviken"
+      ]
+     },
+     "dragon_mountains_central": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "dragon_mountains_central"
+      ]
+     }
     },
-    "tridam": {
-     "tags": [],
-     "locations": [
-      "tridam",
-      "targo"
-     ]
+    "kaedwen_area": {
+     "ard_carraigh": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "ard_carraigh",
+       "vattweir",
+       "daevon",
+       "leyda"
+      ]
+     },
+     "shaerrawedd": {
+      "tags": [
+       "forest"
+      ],
+      "locations": [
+       "shaerrawedd",
+       "beeches"
+      ]
+     },
+     "kaer_morhen": {
+      "tags": [],
+      "locations": [
+       "kaer_morhen",
+       "ravine_of_the_hydra"
+      ]
+     },
+     "ban_glean": {
+      "tags": [],
+      "locations": [
+       "ban_glean"
+      ]
+     },
+     "ban_ard": {
+      "tags": [],
+      "locations": [
+       "ban_ard",
+       "loc_muinne",
+       "est_haemlet"
+      ]
+     },
+     "kalkar": {
+      "tags": [],
+      "locations": [
+       "kalkar",
+       "tiel"
+      ]
+     },
+     "kaedwen_dragon_foothills": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "kaedwen_dragon_foothills"
+      ]
+     },
+     "blue_mountains_north": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "blue_mountains_north"
+      ]
+     },
+     "blue_mountains_kaedwen": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "blue_mountains_kaedwen"
+      ]
+     },
+     "dragon_mountains_kaedwen": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "dragon_mountains_kaedwen"
+      ]
+     }
     },
-    "lan_exeter": {
-     "tags": [],
-     "locations": [
-      "lan_exeter",
-      "talgar",
-      "tancarville",
-      "yspaden"
-     ]
-    },
-    "pont_vanis": {
-     "tags": [],
-     "locations": [
-      "pont_vanis"
-     ]
-    },
-    "creyden": {
-     "tags": [],
-     "locations": [
-      "creyden",
-      "kovir_marches"
-     ]
-    },
-    "inis_porhoet": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "inis_porhoet"
-     ]
-    },
-    "kovir_western_mountains": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "western_mountain_range"
-     ]
-    },
-    "dragon_mountains_west": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "dragon_mountains_west"
-     ]
-    },
-    "dragon_mountains_kovir": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "dragon_mountains_kovir"
-     ]
+    "redania_area": {
+     "tretogor": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "tretogor",
+       "coppertown",
+       "duppa"
+      ]
+     },
+     "novigrad": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "novigrad",
+       "temple_isle",
+       "novigrad_hinterland"
+      ]
+     },
+     "oxenfurt": {
+      "tags": [],
+      "locations": [
+       "oxenfurt",
+       "foam",
+       "rinde",
+       "devils_ford"
+      ]
+     },
+     "roggeveen": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "roggeveen",
+       "guamez",
+       "denesle",
+       "zgraggen"
+      ]
+     },
+     "baldhorn": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "baldhorn",
+       "pindal",
+       "knotgrass_meadow"
+      ]
+     },
+     "drakenborg": {
+      "tags": [],
+      "locations": [
+       "drakenborg",
+       "murivel",
+       "egremont"
+      ]
+     },
+     "gelibol": {
+      "tags": [],
+      "locations": [
+       "gelibol",
+       "esteken_manor",
+       "mirt",
+       "montecalvo"
+      ]
+     },
+     "redanian_forests": {
+      "tags": [
+       "forest"
+      ],
+      "locations": [
+       "redanian_forests"
+      ]
+     },
+     "redania_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0034",
+       "sea_0040",
+       "sea_0044",
+       "sea_0052",
+       "sea_0054"
+      ]
+     },
+     "redania_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0057",
+       "sea_0061",
+       "sea_0065",
+       "sea_0069"
+      ]
+     }
     }
    },
-   "hengfors_league_area": {
-    "hengfors": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "hengfors",
-      "caingorn",
-      "crinfrid"
-     ]
+   "the_northern_kingdoms_region": {
+    "temeria_area": {
+     "vizima": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "vizima",
+       "white_orchard",
+       "burdorff",
+       "carreras"
+      ]
+     },
+     "zavada": {
+      "tags": [],
+      "locations": [
+       "zavada",
+       "old_bottoms",
+       "cleves"
+      ]
+     },
+     "mortara": {
+      "tags": [],
+      "locations": [
+       "mortara",
+       "brenna",
+       "magena"
+      ]
+     },
+     "armeria": {
+      "tags": [],
+      "locations": [
+       "armeria",
+       "kazwan",
+       "ina"
+      ]
+     },
+     "macibor": {
+      "tags": [],
+      "locations": [
+       "macibor",
+       "sodden_hill",
+       "keil_fort"
+      ]
+     },
+     "murky_waters": {
+      "tags": [],
+      "locations": [
+       "murky_waters",
+       "napeus",
+       "vorune"
+      ]
+     },
+     "jay_forest": {
+      "tags": [
+       "forest"
+      ],
+      "locations": [
+       "jay_forest"
+      ]
+     },
+     "ellander": {
+      "tags": [],
+      "locations": [
+       "ellander",
+       "moen",
+       "dorndal"
+      ]
+     },
+     "houtborg": {
+      "tags": [],
+      "locations": [
+       "houtborg",
+       "white_bridge",
+       "temple_of_melitele"
+      ]
+     },
+     "flotsam": {
+      "tags": [],
+      "locations": [
+       "flotsam"
+      ]
+     },
+     "la_valette": {
+      "tags": [],
+      "locations": [
+       "la_valette",
+       "pontaria",
+       "windleg"
+      ]
+     },
+     "findetann": {
+      "tags": [],
+      "locations": [
+       "findetann",
+       "chippira",
+       "tegmond"
+      ]
+     },
+     "velen": {
+      "tags": [],
+      "locations": [
+       "velen",
+       "gors_velen",
+       "crows_perch"
+      ]
+     },
+     "acorn_bay": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "acorn_bay",
+       "dorian",
+       "anchor"
+      ]
+     },
+     "thanedd_island": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "thanedd_island"
+      ]
+     },
+     "kissberg": {
+      "tags": [],
+      "locations": [
+       "kissberg",
+       "petelsteun",
+       "tukai_hills"
+      ]
+     },
+     "brugge": {
+      "tags": [],
+      "locations": [
+       "brugge",
+       "vidort",
+       "carcano"
+      ]
+     },
+     "burnt_stump": {
+      "tags": [],
+      "locations": [
+       "burnt_stump",
+       "owl_hills",
+       "kernow",
+       "dillingen"
+      ]
+     },
+     "turlough_hills": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "turlough_hills"
+      ]
+     },
+     "mahakam": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "mahakam",
+       "mount_carbon"
+      ]
+     },
+     "pass_of_klamat": {
+      "tags": [],
+      "locations": [
+       "pass_of_klamat",
+       "angren",
+       "ysgith"
+      ]
+     },
+     "caed_dhu": {
+      "tags": [],
+      "locations": [
+       "caed_dhu",
+       "groenwald_forest"
+      ]
+     },
+     "temeria_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0075",
+       "sea_0079",
+       "sea_0081"
+      ]
+     }
     },
-    "malleore": {
-     "tags": [],
-     "locations": [
-      "malleore",
-      "creigiau",
-      "great_kestrel"
-     ]
+    "aedirn_area": {
+     "vengerberg": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "vengerberg",
+       "aldersberg",
+       "gulet"
+      ]
+     },
+     "hoshberg": {
+      "tags": [],
+      "locations": [
+       "hoshberg",
+       "gwendeith"
+      ]
+     },
+     "eysenlaan": {
+      "tags": [],
+      "locations": [
+       "eysenlaan",
+       "asheberg"
+      ]
+     },
+     "vergen": {
+      "tags": [],
+      "locations": [
+       "vergen",
+       "hagge"
+      ]
+     },
+     "upper_aedirn": {
+      "tags": [],
+      "locations": [
+       "upper_aedirn",
+       "dol_angra"
+      ]
+     },
+     "dol_blathanna": {
+      "tags": [],
+      "locations": [
+       "dol_blathanna",
+       "upper_posada",
+       "lower_posada"
+      ]
+     },
+     "ban_blathanna": {
+      "tags": [],
+      "locations": [
+       "ban_blathanna",
+       "derg",
+       "aen_dal"
+      ]
+     },
+     "lyria": {
+      "tags": [],
+      "locations": [
+       "lyria",
+       "ratsburg",
+       "spalla"
+      ]
+     },
+     "rivia": {
+      "tags": [],
+      "locations": [
+       "rivia",
+       "dillmoor",
+       "scala"
+      ]
+     },
+     "blue_mountains_aedirn": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "blue_mountains_aedirn"
+      ]
+     },
+     "blue_mountains_dol_blathanna": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "blue_mountains_dol_blathanna"
+      ]
+     }
     },
-    "barefield": {
-     "tags": [],
-     "locations": [
-      "barefield",
-      "braa",
-      "chiava"
-     ]
-    },
-    "kestrel_mountains": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "kestrel_mountains"
-     ]
-    },
-    "arcsea": {
-     "tags": [],
-     "locations": [
-      "arcsea",
-      "luton"
-     ]
-    },
-    "yamurlak": {
-     "tags": [],
-     "locations": [
-      "yamurlak",
-      "jamurlak",
-      "blaviken"
-     ]
-    },
-    "dragon_mountains_central": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "dragon_mountains_central"
-     ]
-    }
-   },
-   "kaedwen_area": {
-    "ard_carraigh": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "ard_carraigh",
-      "vattweir",
-      "daevon",
-      "leyda"
-     ]
-    },
-    "shaerrawedd": {
-     "tags": [
-      "forest"
-     ],
-     "locations": [
-      "shaerrawedd",
-      "beeches"
-     ]
-    },
-    "kaer_morhen": {
-     "tags": [],
-     "locations": [
-      "kaer_morhen",
-      "ravine_of_the_hydra"
-     ]
-    },
-    "ban_glean": {
-     "tags": [],
-     "locations": [
-      "ban_glean"
-     ]
-    },
-    "ban_ard": {
-     "tags": [],
-     "locations": [
-      "ban_ard",
-      "loc_muinne",
-      "est_haemlet"
-     ]
-    },
-    "kalkar": {
-     "tags": [],
-     "locations": [
-      "kalkar",
-      "tiel"
-     ]
-    },
-    "kaedwen_dragon_foothills": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "kaedwen_dragon_foothills"
-     ]
-    },
-    "blue_mountains_north": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "blue_mountains_north"
-     ]
-    },
-    "blue_mountains_kaedwen": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "blue_mountains_kaedwen"
-     ]
-    },
-    "dragon_mountains_kaedwen": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "dragon_mountains_kaedwen"
-     ]
-    }
-   },
-   "redania_area": {
-    "tretogor": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "tretogor",
-      "coppertown",
-      "duppa"
-     ]
-    },
-    "novigrad": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "novigrad",
-      "temple_isle",
-      "novigrad_hinterland"
-     ]
-    },
-    "oxenfurt": {
-     "tags": [],
-     "locations": [
-      "oxenfurt",
-      "foam",
-      "rinde",
-      "devils_ford"
-     ]
-    },
-    "roggeveen": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "roggeveen",
-      "guamez",
-      "denesle",
-      "zgraggen"
-     ]
-    },
-    "baldhorn": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "baldhorn",
-      "pindal",
-      "knotgrass_meadow"
-     ]
-    },
-    "drakenborg": {
-     "tags": [],
-     "locations": [
-      "drakenborg",
-      "murivel",
-      "egremont"
-     ]
-    },
-    "gelibol": {
-     "tags": [],
-     "locations": [
-      "gelibol",
-      "esteken_manor",
-      "mirt",
-      "montecalvo"
-     ]
-    },
-    "redanian_forests": {
-     "tags": [
-      "forest"
-     ],
-     "locations": [
-      "redanian_forests"
-     ]
+    "coast_kingdoms_area": {
+     "cidaris": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "cidaris",
+       "bremervoord",
+       "roggeveen_cidaris"
+      ]
+     },
+     "vole": {
+      "tags": [],
+      "locations": [
+       "vole",
+       "ravelin",
+       "vartburg"
+      ]
+     },
+     "little_marsh": {
+      "tags": [],
+      "locations": [
+       "little_marsh",
+       "caelf",
+       "hirundum",
+       "adalatte"
+      ]
+     },
+     "kerack": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "kerack",
+       "tiberghien",
+       "ansegis"
+      ]
+     },
+     "verden": {
+      "tags": [],
+      "locations": [
+       "verden",
+       "hamm",
+       "nastrog"
+      ]
+     },
+     "rozrog": {
+      "tags": [],
+      "locations": [
+       "rozrog",
+       "bodrog"
+      ]
+     },
+     "brokilon": {
+      "tags": [
+       "forest"
+      ],
+      "locations": [
+       "brokilon",
+       "duen_canell"
+      ]
+     },
+     "craag_an": {
+      "tags": [],
+      "locations": [
+       "craag_an",
+       "col_serrat"
+      ]
+     },
+     "ard_skellig": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "ard_skellig"
+      ]
+     },
+     "an_skellig": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "an_skellig"
+      ]
+     },
+     "spikeroog": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "spikeroog"
+      ]
+     },
+     "hindarsfjall": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "hindarsfjall"
+      ]
+     },
+     "undvik": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "undvik"
+      ]
+     },
+     "faroe": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "faroe"
+      ]
+     },
+     "isle_of_mists": {
+      "tags": [
+       "isle"
+      ],
+      "locations": [
+       "isle_of_mists"
+      ]
+     },
+     "coast_kingdoms_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0071",
+       "sea_0074",
+       "sea_0080",
+       "sea_0085",
+       "sea_0086",
+       "sea_0088"
+      ]
+     },
+     "coast_kingdoms_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0104",
+       "sea_0119",
+       "sea_0131",
+       "sea_0132"
+      ]
+     },
+     "coast_kingdoms_coast_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0137",
+       "sea_0144",
+       "sea_0149"
+      ]
+     }
     }
    }
   },
-  "the_northern_kingdoms_region": {
-   "temeria_area": {
-    "vizima": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "vizima",
-      "white_orchard",
-      "burdorff",
-      "carreras"
-     ]
+  "south_sub_continent": {
+   "the_amell_marches_region": {
+    "cintra_area": {
+     "cintra": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "cintra",
+       "coldwater",
+       "smallton"
+      ]
+     },
+     "hochebuz": {
+      "tags": [],
+      "locations": [
+       "hochebuz",
+       "ortagor",
+       "tigg"
+      ]
+     },
+     "strept": {
+      "tags": [],
+      "locations": [
+       "strept",
+       "marnadal"
+      ]
+     },
+     "attre": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "attre"
+      ]
+     },
+     "marnadal_stairs": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "marnadal_stairs"
+      ]
+     },
+     "armush_mountains": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "armush_mountains"
+      ]
+     },
+     "cintra_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0143",
+       "sea_0150",
+       "sea_0151",
+       "sea_0152"
+      ]
+     }
     },
-    "zavada": {
-     "tags": [],
-     "locations": [
-      "zavada",
-      "old_bottoms",
-      "cleves"
-     ]
+    "yelena_area": {
+     "nazair": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "nazair",
+       "yelena"
+      ]
+     },
+     "rhys_rhun": {
+      "tags": [],
+      "locations": [
+       "rhys_rhun",
+       "lake_muredach"
+      ]
+     },
+     "assengard": {
+      "tags": [],
+      "locations": [
+       "assengard",
+       "neunreuth"
+      ]
+     },
+     "mag_turga": {
+      "tags": [],
+      "locations": [
+       "mag_turga",
+       "caravista",
+       "sudduth"
+      ]
+     },
+     "tor_zireael": {
+      "tags": [
+       "lake"
+      ],
+      "locations": [
+       "tor_zireael",
+       "tarn_mira",
+       "mil_trachta"
+      ]
+     },
+     "mag_deira": {
+      "tags": [],
+      "locations": [
+       "mag_deira"
+      ]
+     },
+     "yelena_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0160",
+       "sea_0158",
+       "sea_0168",
+       "sea_0166",
+       "sea_0173",
+       "sea_0175"
+      ]
+     },
+     "yelena_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0177"
+      ]
+     }
     },
-    "mortara": {
-     "tags": [],
-     "locations": [
-      "mortara",
-      "brenna",
-      "magena"
-     ]
-    },
-    "armeria": {
-     "tags": [],
-     "locations": [
-      "armeria",
-      "kazwan",
-      "ina"
-     ]
-    },
-    "macibor": {
-     "tags": [],
-     "locations": [
-      "macibor",
-      "sodden_hill",
-      "keil_fort"
-     ]
-    },
-    "murky_waters": {
-     "tags": [],
-     "locations": [
-      "murky_waters",
-      "napeus",
-      "vorune"
-     ]
-    },
-    "jay_forest": {
-     "tags": [
-      "forest"
-     ],
-     "locations": [
-      "jay_forest"
-     ]
-    },
-    "ellander": {
-     "tags": [],
-     "locations": [
-      "ellander",
-      "moen",
-      "dorndal"
-     ]
-    },
-    "houtborg": {
-     "tags": [],
-     "locations": [
-      "houtborg",
-      "white_bridge",
-      "temple_of_melitele"
-     ]
-    },
-    "flotsam": {
-     "tags": [],
-     "locations": [
-      "flotsam"
-     ]
-    },
-    "la_valette": {
-     "tags": [],
-     "locations": [
-      "la_valette",
-      "pontaria",
-      "windleg"
-     ]
-    },
-    "findetann": {
-     "tags": [],
-     "locations": [
-      "findetann",
-      "chippira",
-      "tegmond"
-     ]
-    },
-    "velen": {
-     "tags": [],
-     "locations": [
-      "velen",
-      "gors_velen",
-      "crows_perch"
-     ]
-    },
-    "acorn_bay": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "acorn_bay",
-      "dorian",
-      "anchor"
-     ]
-    },
-    "thanedd_island": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "thanedd_island"
-     ]
-    },
-    "kissberg": {
-     "tags": [],
-     "locations": [
-      "kissberg",
-      "petelsteun",
-      "tukai_hills"
-     ]
-    },
-    "brugge": {
-     "tags": [],
-     "locations": [
-      "brugge",
-      "vidort",
-      "carcano"
-     ]
-    },
-    "burnt_stump": {
-     "tags": [],
-     "locations": [
-      "burnt_stump",
-      "owl_hills",
-      "kernow",
-      "dillingen"
-     ]
-    },
-    "turlough_hills": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "turlough_hills"
-     ]
-    },
-    "mahakam": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "mahakam",
-      "mount_carbon"
-     ]
-    },
-    "pass_of_klamat": {
-     "tags": [],
-     "locations": [
-      "pass_of_klamat",
-      "angren",
-      "ysgith"
-     ]
-    },
-    "caed_dhu": {
-     "tags": [],
-     "locations": [
-      "caed_dhu",
-      "groenwald_forest"
-     ]
+    "gorgon_area": {
+     "riverdell": {
+      "tags": [],
+      "locations": [
+       "riverdell",
+       "kagen",
+       "lac_mondulim"
+      ]
+     },
+     "riedbrune": {
+      "tags": [],
+      "locations": [
+       "riedbrune",
+       "dol_angra_marches",
+       "slopes"
+      ]
+     },
+     "amell_range": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "amell_range"
+      ]
+     },
+     "mount_gorgon": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "mount_gorgon",
+       "belhaven"
+      ]
+     },
+     "vedette": {
+      "tags": [],
+      "locations": [
+       "vedette",
+       "fomerol"
+      ]
+     },
+     "tir_tochair_north": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "tir_tochair_north",
+       "solveiga_gate"
+      ]
+     },
+     "beauclair": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "beauclair",
+       "corvo",
+       "castel_ravello"
+      ]
+     },
+     "fox_hollow": {
+      "tags": [],
+      "locations": [
+       "fox_hollow",
+       "malheur_pass",
+       "sansretour_pass"
+      ]
+     },
+     "tir_tochair_toussaint": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "tir_tochair_toussaint"
+      ]
+     }
     }
    },
-   "aedirn_area": {
-    "vengerberg": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "vengerberg",
-      "aldersberg",
-      "gulet"
-     ]
+   "the_alba_region": {
+    "velda_valley_area": {
+     "metinna": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "metinna",
+       "forgeron",
+       "tegamo"
+      ]
+     },
+     "lete": {
+      "tags": [],
+      "locations": [
+       "lete",
+       "unicorn"
+      ]
+     },
+     "claremont": {
+      "tags": [],
+      "locations": [
+       "claremont",
+       "fano"
+      ]
+     },
+     "ebbing": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "ebbing",
+       "dun_dare"
+      ]
+     },
+     "tonnerre": {
+      "tags": [],
+      "locations": [
+       "tonnerre",
+       "arete"
+      ]
+     },
+     "salm": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "salm",
+       "stygga_castle"
+      ]
+     },
+     "velda_valley_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0182",
+       "sea_0186",
+       "sea_0185",
+       "sea_0192",
+       "sea_0195"
+      ]
+     },
+     "velda_valley_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0212",
+       "sea_0213",
+       "sea_0220",
+       "sea_0219"
+      ]
+     },
+     "velda_valley_coast_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0227",
+       "sea_0232"
+      ]
+     }
     },
-    "hoshberg": {
-     "tags": [],
-     "locations": [
-      "hoshberg",
-      "gwendeith"
-     ]
+    "maecht_area": {
+     "maecht": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "maecht",
+       "dudno",
+       "im_lebar"
+      ]
+     },
+     "malhoun": {
+      "tags": [],
+      "locations": [
+       "malhoun",
+       "jealousy",
+       "rocayne"
+      ]
+     },
+     "thurn": {
+      "tags": [],
+      "locations": [
+       "thurn",
+       "loredo"
+      ]
+     },
+     "geso": {
+      "tags": [],
+      "locations": [
+       "geso",
+       "amarillo",
+       "druigh"
+      ]
+     },
+     "tyffi": {
+      "tags": [],
+      "locations": [
+       "tyffi",
+       "fen_aspra",
+       "glyswen"
+      ]
+     },
+     "sarda": {
+      "tags": [],
+      "locations": [
+       "sarda",
+       "new_forge"
+      ]
+     },
+     "mount_hnat": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "mount_hnat"
+      ]
+     },
+     "tir_tochair_geso": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "tir_tochair_geso"
+      ]
+     }
     },
-    "eysenlaan": {
-     "tags": [],
-     "locations": [
-      "eysenlaan",
-      "asheberg"
-     ]
+    "etolian_plain_area": {
+     "gemmera": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "gemmera",
+       "daerlan"
+      ]
+     },
+     "dyffra": {
+      "tags": [],
+      "locations": [
+       "dyffra",
+       "darn_dyffra"
+      ]
+     },
+     "etolia": {
+      "tags": [],
+      "locations": [
+       "etolia",
+       "eiddon"
+      ]
+     },
+     "karkhiv": {
+      "tags": [],
+      "locations": [
+       "karkhiv",
+       "tower_of_the_winds"
+      ]
+     },
+     "baccala": {
+      "tags": [
+       "port"
+      ],
+      "locations": [
+       "baccala"
+      ]
+     },
+     "vicovaro": {
+      "tags": [],
+      "locations": [
+       "vicovaro",
+       "ymlac"
+      ]
+     },
+     "loc_grim": {
+      "tags": [],
+      "locations": [
+       "loc_grim",
+       "darn_ymlac"
+      ]
+     },
+     "tir_tochair_south": {
+      "tags": [
+       "mtn"
+      ],
+      "locations": [
+       "tir_tochair_south"
+      ]
+     },
+     "etolian_plain_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0230",
+       "sea_0239",
+       "sea_0244",
+       "sea_0245",
+       "sea_0251"
+      ]
+     },
+     "etolian_plain_coast_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0258",
+       "sea_0259",
+       "sea_0263",
+       "sea_0267"
+      ]
+     },
+     "etolian_plain_coast_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0266",
+       "sea_0271"
+      ]
+     }
     },
-    "vergen": {
-     "tags": [],
-     "locations": [
-      "vergen",
-      "hagge"
-     ]
-    },
-    "upper_aedirn": {
-     "tags": [],
-     "locations": [
-      "upper_aedirn",
-      "dol_angra"
-     ]
-    },
-    "dol_blathanna": {
-     "tags": [],
-     "locations": [
-      "dol_blathanna",
-      "upper_posada",
-      "lower_posada"
-     ]
-    },
-    "ban_blathanna": {
-     "tags": [],
-     "locations": [
-      "ban_blathanna",
-      "derg",
-      "aen_dal"
-     ]
-    },
-    "lyria": {
-     "tags": [],
-     "locations": [
-      "lyria",
-      "ratsburg",
-      "spalla"
-     ]
-    },
-    "rivia": {
-     "tags": [],
-     "locations": [
-      "rivia",
-      "dillmoor",
-      "scala"
-     ]
-    },
-    "blue_mountains_aedirn": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "blue_mountains_aedirn"
-     ]
-    },
-    "blue_mountains_dol_blathanna": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "blue_mountains_dol_blathanna"
-     ]
-    }
-   },
-   "coast_kingdoms_area": {
-    "cidaris": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "cidaris",
-      "bremervoord",
-      "roggeveen_cidaris"
-     ]
-    },
-    "vole": {
-     "tags": [],
-     "locations": [
-      "vole",
-      "ravelin",
-      "vartburg"
-     ]
-    },
-    "little_marsh": {
-     "tags": [],
-     "locations": [
-      "little_marsh",
-      "caelf",
-      "hirundum",
-      "adalatte"
-     ]
-    },
-    "kerack": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "kerack",
-      "tiberghien",
-      "ansegis"
-     ]
-    },
-    "verden": {
-     "tags": [],
-     "locations": [
-      "verden",
-      "hamm",
-      "nastrog"
-     ]
-    },
-    "rozrog": {
-     "tags": [],
-     "locations": [
-      "rozrog",
-      "bodrog"
-     ]
-    },
-    "brokilon": {
-     "tags": [
-      "forest"
-     ],
-     "locations": [
-      "brokilon",
-      "duen_canell"
-     ]
-    },
-    "craag_an": {
-     "tags": [],
-     "locations": [
-      "craag_an",
-      "col_serrat"
-     ]
-    },
-    "ard_skellig": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "ard_skellig"
-     ]
-    },
-    "an_skellig": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "an_skellig"
-     ]
-    },
-    "spikeroog": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "spikeroog"
-     ]
-    },
-    "hindarsfjall": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "hindarsfjall"
-     ]
-    },
-    "undvik": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "undvik"
-     ]
-    },
-    "faroe": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "faroe"
-     ]
-    },
-    "isle_of_mists": {
-     "tags": [
-      "isle"
-     ],
-     "locations": [
-      "isle_of_mists"
-     ]
+    "nilfgaard_area": {
+     "nilfgaard": {
+      "tags": [
+       "capital"
+      ],
+      "locations": [
+       "nilfgaard",
+       "castel_graupian",
+       "lower_alba"
+      ]
+     },
+     "tarnhann": {
+      "tags": [],
+      "locations": [
+       "tarnhann",
+       "winneburg"
+      ]
+     },
+     "viroleda": {
+      "tags": [],
+      "locations": [
+       "viroleda",
+       "rowan"
+      ]
+     },
+     "darn_rowan": {
+      "tags": [],
+      "locations": [
+       "darn_rowan",
+       "ruach",
+       "darn_ruach"
+      ]
+     },
+     "nilfgaard_coast_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0273",
+       "sea_0282",
+       "sea_0293",
+       "sea_0294",
+       "sea_0302"
+      ]
+     }
     }
    }
   }
  },
- "south": {
-  "the_amell_marches_region": {
-   "cintra_area": {
-    "cintra": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "cintra",
-      "coldwater",
-      "smallton"
-     ]
+ "great_sea_continent": {
+  "northern_waters_sub_continent": {
+   "northern_waters_region": {
+    "gulf_of_praxeda_area": {
+     "gulf_of_praxeda_waters_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0050",
+       "sea_0053",
+       "sea_0055",
+       "sea_0062"
+      ]
+     }
     },
-    "hochebuz": {
-     "tags": [],
-     "locations": [
-      "hochebuz",
-      "ortagor",
-      "tigg"
-     ]
-    },
-    "strept": {
-     "tags": [],
-     "locations": [
-      "strept",
-      "marnadal"
-     ]
-    },
-    "attre": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "attre"
-     ]
-    },
-    "marnadal_stairs": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "marnadal_stairs"
-     ]
-    },
-    "armush_mountains": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "armush_mountains"
-     ]
-    }
-   },
-   "yelena_area": {
-    "nazair": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "nazair",
-      "yelena"
-     ]
-    },
-    "rhys_rhun": {
-     "tags": [],
-     "locations": [
-      "rhys_rhun",
-      "lake_muredach"
-     ]
-    },
-    "assengard": {
-     "tags": [],
-     "locations": [
-      "assengard",
-      "neunreuth"
-     ]
-    },
-    "mag_turga": {
-     "tags": [],
-     "locations": [
-      "mag_turga",
-      "caravista",
-      "sudduth"
-     ]
-    },
-    "tor_zireael": {
-     "tags": [
-      "lake"
-     ],
-     "locations": [
-      "tor_zireael",
-      "tarn_mira",
-      "mil_trachta"
-     ]
-    },
-    "mag_deira": {
-     "tags": [],
-     "locations": [
-      "mag_deira"
-     ]
-    }
-   },
-   "gorgon_area": {
-    "riverdell": {
-     "tags": [],
-     "locations": [
-      "riverdell",
-      "kagen",
-      "lac_mondulim"
-     ]
-    },
-    "riedbrune": {
-     "tags": [],
-     "locations": [
-      "riedbrune",
-      "dol_angra_marches",
-      "slopes"
-     ]
-    },
-    "amell_range": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "amell_range"
-     ]
-    },
-    "mount_gorgon": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "mount_gorgon",
-      "belhaven"
-     ]
-    },
-    "vedette": {
-     "tags": [],
-     "locations": [
-      "vedette",
-      "fomerol"
-     ]
-    },
-    "tir_tochair_north": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "tir_tochair_north",
-      "solveiga_gate"
-     ]
-    },
-    "beauclair": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "beauclair",
-      "corvo",
-      "castel_ravello"
-     ]
-    },
-    "fox_hollow": {
-     "tags": [],
-     "locations": [
-      "fox_hollow",
-      "malheur_pass",
-      "sansretour_pass"
-     ]
-    },
-    "tir_tochair_toussaint": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "tir_tochair_toussaint"
-     ]
+    "north_sea_area": {
+     "north_sea_waters_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0001",
+       "sea_0003"
+      ]
+     },
+     "north_sea_waters_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0036",
+       "sea_0035",
+       "sea_0045",
+       "sea_0049",
+       "sea_0047",
+       "sea_0056",
+       "sea_0060",
+       "sea_0063",
+       "sea_0064"
+      ]
+     },
+     "north_sea_waters_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0058",
+       "sea_0059",
+       "sea_0068",
+       "sea_0070",
+       "sea_0073",
+       "sea_0067",
+       "sea_0078",
+       "sea_0082"
+      ]
+     },
+     "north_sea_waters_4": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0066",
+       "sea_0072",
+       "sea_0077",
+       "sea_0084",
+       "sea_0089"
+      ]
+     },
+     "north_sea_waters_5": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0076",
+       "sea_0083",
+       "sea_0087",
+       "sea_0094"
+      ]
+     },
+     "north_sea_waters_6": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0108",
+       "sea_0106"
+      ]
+     }
     }
    }
   },
-  "the_alba_region": {
-   "velda_valley_area": {
-    "metinna": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "metinna",
-      "forgeron",
-      "tegamo"
-     ]
+  "great_sea_sub_continent": {
+   "great_sea_region": {
+    "great_sea_north_area": {
+     "great_sea_north_waters_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0118"
+      ]
+     },
+     "great_sea_north_waters_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0117",
+       "sea_0128",
+       "sea_0134",
+       "sea_0136",
+       "sea_0156",
+       "sea_0140",
+       "sea_0146",
+       "sea_0148"
+      ]
+     },
+     "great_sea_north_waters_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0130",
+       "sea_0138",
+       "sea_0145",
+       "sea_0153",
+       "sea_0154",
+       "sea_0159"
+      ]
+     },
+     "great_sea_north_waters_4": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0135",
+       "sea_0142",
+       "sea_0147",
+       "sea_0157",
+       "sea_0161"
+      ]
+     },
+     "great_sea_north_waters_5": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0155",
+       "sea_0162",
+       "sea_0165",
+       "sea_0171"
+      ]
+     },
+     "great_sea_north_waters_6": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0164",
+       "sea_0167",
+       "sea_0170",
+       "sea_0178",
+       "sea_0176",
+       "sea_0184"
+      ]
+     },
+     "great_sea_north_waters_7": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0163",
+       "sea_0174",
+       "sea_0172",
+       "sea_0181",
+       "sea_0183"
+      ]
+     },
+     "great_sea_north_waters_8": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0169",
+       "sea_0180",
+       "sea_0179",
+       "sea_0189"
+      ]
+     }
     },
-    "lete": {
-     "tags": [],
-     "locations": [
-      "lete",
-      "unicorn"
-     ]
+    "great_sea_middle_area": {
+     "great_sea_middle_waters_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0188",
+       "sea_0187",
+       "sea_0196",
+       "sea_0197",
+       "sea_0201",
+       "sea_0199"
+      ]
+     },
+     "great_sea_middle_waters_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0190",
+       "sea_0193",
+       "sea_0198",
+       "sea_0200",
+       "sea_0204",
+       "sea_0209",
+       "sea_0215"
+      ]
+     },
+     "great_sea_middle_waters_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0191",
+       "sea_0194",
+       "sea_0202",
+       "sea_0203",
+       "sea_0206",
+       "sea_0210",
+       "sea_0214"
+      ]
+     },
+     "great_sea_middle_waters_4": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0208",
+       "sea_0207",
+       "sea_0211",
+       "sea_0216",
+       "sea_0221"
+      ]
+     },
+     "great_sea_middle_waters_5": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0205",
+       "sea_0218",
+       "sea_0225"
+      ]
+     },
+     "great_sea_middle_waters_6": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0223",
+       "sea_0231"
+      ]
+     },
+     "great_sea_middle_waters_7": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0217",
+       "sea_0222",
+       "sea_0224",
+       "sea_0229",
+       "sea_0234",
+       "sea_0238",
+       "sea_0240",
+       "sea_0243"
+      ]
+     },
+     "great_sea_middle_waters_8": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0228",
+       "sea_0233",
+       "sea_0236",
+       "sea_0242"
+      ]
+     },
+     "great_sea_middle_waters_9": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0226",
+       "sea_0235",
+       "sea_0237",
+       "sea_0246"
+      ]
+     },
+     "great_sea_middle_waters_10": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0241",
+       "sea_0247"
+      ]
+     }
     },
-    "claremont": {
-     "tags": [],
-     "locations": [
-      "claremont",
-      "fano"
-     ]
-    },
-    "ebbing": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "ebbing",
-      "dun_dare"
-     ]
-    },
-    "tonnerre": {
-     "tags": [],
-     "locations": [
-      "tonnerre",
-      "arete"
-     ]
-    },
-    "salm": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "salm",
-      "stygga_castle"
-     ]
-    }
-   },
-   "maecht_area": {
-    "maecht": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "maecht",
-      "dudno",
-      "im_lebar"
-     ]
-    },
-    "malhoun": {
-     "tags": [],
-     "locations": [
-      "malhoun",
-      "jealousy",
-      "rocayne"
-     ]
-    },
-    "thurn": {
-     "tags": [],
-     "locations": [
-      "thurn",
-      "loredo"
-     ]
-    },
-    "geso": {
-     "tags": [],
-     "locations": [
-      "geso",
-      "amarillo",
-      "druigh"
-     ]
-    },
-    "tyffi": {
-     "tags": [],
-     "locations": [
-      "tyffi",
-      "fen_aspra",
-      "glyswen"
-     ]
-    },
-    "sarda": {
-     "tags": [],
-     "locations": [
-      "sarda",
-      "new_forge"
-     ]
-    },
-    "mount_hnat": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "mount_hnat"
-     ]
-    },
-    "tir_tochair_geso": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "tir_tochair_geso"
-     ]
-    }
-   },
-   "etolian_plain_area": {
-    "gemmera": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "gemmera",
-      "daerlan"
-     ]
-    },
-    "dyffra": {
-     "tags": [],
-     "locations": [
-      "dyffra",
-      "darn_dyffra"
-     ]
-    },
-    "etolia": {
-     "tags": [],
-     "locations": [
-      "etolia",
-      "eiddon"
-     ]
-    },
-    "karkhiv": {
-     "tags": [],
-     "locations": [
-      "karkhiv",
-      "tower_of_the_winds"
-     ]
-    },
-    "baccala": {
-     "tags": [
-      "port"
-     ],
-     "locations": [
-      "baccala"
-     ]
-    },
-    "vicovaro": {
-     "tags": [],
-     "locations": [
-      "vicovaro",
-      "ymlac"
-     ]
-    },
-    "loc_grim": {
-     "tags": [],
-     "locations": [
-      "loc_grim",
-      "darn_ymlac"
-     ]
-    },
-    "tir_tochair_south": {
-     "tags": [
-      "mtn"
-     ],
-     "locations": [
-      "tir_tochair_south"
-     ]
-    }
-   },
-   "nilfgaard_area": {
-    "nilfgaard": {
-     "tags": [
-      "capital"
-     ],
-     "locations": [
-      "nilfgaard",
-      "castel_graupian",
-      "lower_alba"
-     ]
-    },
-    "tarnhann": {
-     "tags": [],
-     "locations": [
-      "tarnhann",
-      "winneburg"
-     ]
-    },
-    "viroleda": {
-     "tags": [],
-     "locations": [
-      "viroleda",
-      "rowan"
-     ]
-    },
-    "darn_rowan": {
-     "tags": [],
-     "locations": [
-      "darn_rowan",
-      "ruach",
-      "darn_ruach"
-     ]
+    "great_sea_south_area": {
+     "great_sea_south_waters_1": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0248",
+       "sea_0253",
+       "sea_0257",
+       "sea_0260",
+       "sea_0265"
+      ]
+     },
+     "great_sea_south_waters_2": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0249",
+       "sea_0250",
+       "sea_0254",
+       "sea_0261",
+       "sea_0262",
+       "sea_0270"
+      ]
+     },
+     "great_sea_south_waters_3": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0252",
+       "sea_0255",
+       "sea_0256",
+       "sea_0264",
+       "sea_0268",
+       "sea_0274",
+       "sea_0275",
+       "sea_0280"
+      ]
+     },
+     "great_sea_south_waters_4": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0272",
+       "sea_0278",
+       "sea_0279"
+      ]
+     },
+     "great_sea_south_waters_5": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0276",
+       "sea_0277",
+       "sea_0286",
+       "sea_0291",
+       "sea_0292"
+      ]
+     },
+     "great_sea_south_waters_6": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0269",
+       "sea_0283",
+       "sea_0284",
+       "sea_0298",
+       "sea_0297",
+       "sea_0301"
+      ]
+     },
+     "great_sea_south_waters_7": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0288",
+       "sea_0290",
+       "sea_0299",
+       "sea_0296"
+      ]
+     },
+     "great_sea_south_waters_8": {
+      "tags": [
+       "sea"
+      ],
+      "locations": [
+       "sea_0287",
+       "sea_0289",
+       "sea_0295",
+       "sea_0300",
+       "sea_0303"
+      ]
+     }
     }
    }
   }
