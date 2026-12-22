@@ -11,374 +11,396 @@ Status: draft v0.2, Dec 22, 2026 (v0.1 Dec 19). Builds on doc 08 (map and provin
 | Continent | `continent` | `the_continent` | 1 |
 | Sub-continent | `sub_continent` | `north`, `south` | 2 |
 | Region | `_region` | `the_north_region` | 4 |
-| Area | `_area` | `temeria_area` | **38** |
-| Province (province_definition) | `_province` | `vizima_province` | **291** (tree in section 2) |
+| Area | `_area` | `temeria_area` | **14** |
+| Province (province_definition) | `_province` | `vizima_province` | **130** (tree in section 2) |
 | Location | none (plain name) | `vizima` | **1,221 land** + 303 sea (generated map) |
 
 Rules: keys are lower-case with underscores; a location key is the place's name in English book spelling (`vizima`, `novigrad`), and gets the suffix `_2`, `_3` when a name repeats. Provinces average 3.7 locations. The generated names `loc_0001` ... are replaced by real names from this document by a rename table (planned tool). Sea zones are outside the hierarchy.
 
-Province count follows the tree in section 2 (291 provinces). The earlier budget of 331 (The North 85, The Northern Kingdoms 110, The Amell Marches 40, The Alba 96) came from the generated test map and no longer applies.
+Province count follows the tree in section 2 (130 provinces). The earlier budget of 331 (The North 85, The Northern Kingdoms 110, The Amell Marches 40, The Alba 96) came from the generated test map and no longer applies.
 
 ## 2. The tree
 
-One tree for the whole Continent, from the reference map `map-3.webp` (Nolan Kotulan, "The Continent"), which is the **source of truth** for geopolitics `[map]`. Already drawn provinces in `locations.png` are ignored here; they are redrawn to match this tree.
+One tree for the whole Continent, built from the reference map `map-3.webp` (Nolan Kotulan, "The Continent"), the **source of truth** for geopolitics `[map]`. Already drawn provinces in `locations.png` are ignored; they are redrawn to match this tree.
 
-How to read it:
-- Every line below an area is a **province_definition**. The key in the game is the name plus `_province` (`narok` is `narok_province`). Areas end in `_area`, regions in `_region`.
-- A province is named after the main settlement or feature printed on the reference map. Tags: `[capital]` the seat of the realm or area, `[port]` a coastal harbour, `[mtn]` mountains (candidate for wasteland locations, section 8), `[forest]`, `[lake]`, `[isle]`.
-- Numbers in brackets are province counts.
-- Names that repeat get a suffix (`roggeveen`, `roggeveen_cidaris`; `dol_angra`, `dol_angra_marches`).
-- Locations (the level below a province) are not listed; they are drawn and named later.
+How the levels work (owner's definition, Dec 22):
+- A **location** is one colour in `locations.png`: a town, a castle, or just an empty field (`rakverelin`, `narok`).
+- Several locations form a **province** (`narok`, `poviss`, `yamurlak`).
+- Provinces form an **area**. An area can have the same name as one of its provinces (`kovir_area` and `lan_exeter`...).
+- The areas (owner's list): **The North**: Kovir, Hengfors League, Kaedwen, Redania. **The Northern Kingdoms**: Temeria, Aedirn, Coast Kingdoms (Skellige, Cidaris...). **The Amell Marches**: Cintra, Yelena, Gorgon. **The Alba**: Velda Valley, Maecht, Etolian Plain, Nilfgaard.
 
-Totals: **291 provinces**, 38 areas, 4 regions, 2 sub-continents. By region: The North 82, The Northern Kingdoms 110, The Amell Marches 44, The Alba 55.
+In the tree below the last level is the **province**. A province key in the game is the name plus `_province` (`narok` is `narok_province`). Tags: `[capital]` the seat of a realm or area, `[port]`, `[mountains]` (candidate for wasteland locations, section 8), `[forest]`, `[lake]`, `[island]`.
+
+Totals: **130 provinces**, 14 areas, 4 regions, 2 sub-continents. By region: The North 35, The Northern Kingdoms 48, The Amell Marches 21, The Alba 26.
 
 ```
 the_continent
 ├── north (sub-continent, north of the Yaruga)
-│   ├── the_north_region (82)
-│   │   ├── poviss_area (9)
-│   │   │   ├── narok  [port]
-│   │   │   ├── toina_source
-│   │   │   ├── aedd_gynvael
-│   │   │   ├── rakverelin
-│   │   │   ├── poviss  [capital]
-│   │   │   ├── tridam  [port]
-│   │   │   ├── velhad
-│   │   │   ├── velhad_west
-│   │   │   └── western_mountain_range  [mountains]
-│   │   ├── kovir_area (9)
-│   │   │   ├── lan_exeter  [capital]
-│   │   │   ├── talgar
-│   │   │   ├── tancarville
-│   │   │   ├── yspaden
-│   │   │   ├── pont_vanis  [port]
-│   │   │   ├── targo
+│   ├── the_north_region (35)
+│   │   ├── kovir_area (10)
+│   │   │   ├── narok
+│   │   │   ├── poviss
+│   │   │   ├── tridam
+│   │   │   ├── lan_exeter
+│   │   │   ├── pont_vanis
 │   │   │   ├── creyden
-│   │   │   ├── kovir_marches
-│   │   │   └── inis_porhoet  [island]
-│   │   ├── dragon_mountains_area (5)
+│   │   │   ├── inis_porhoet  [island]
+│   │   │   ├── kovir_western_mountains  [mountains]
 │   │   │   ├── dragon_mountains_west  [mountains]
-│   │   │   ├── dragon_mountains_kovir  [mountains]
-│   │   │   ├── dragon_mountains_central  [mountains]
-│   │   │   ├── dragon_mountains_hengfors  [mountains]
-│   │   │   └── dragon_mountains_kaedwen  [mountains]
-│   │   ├── hengfors_area (15)
+│   │   │   └── dragon_mountains_kovir  [mountains]
+│   │   ├── hengfors_league_area (7)
 │   │   │   ├── hengfors  [capital]
-│   │   │   ├── caingorn
-│   │   │   ├── crinfrid
 │   │   │   ├── malleore
-│   │   │   ├── creigiau
-│   │   │   ├── chiava
 │   │   │   ├── barefield
-│   │   │   ├── braa
 │   │   │   ├── kestrel_mountains  [mountains]
-│   │   │   ├── great_kestrel  [mountains]
 │   │   │   ├── arcsea
-│   │   │   ├── luton
 │   │   │   ├── yamurlak
-│   │   │   ├── jamurlak
-│   │   │   └── blaviken  [port]
-│   │   ├── redania_area (22)
-│   │   │   ├── tretogor  [capital]
-│   │   │   ├── oxenfurt
-│   │   │   ├── rinde
-│   │   │   ├── devils_ford
-│   │   │   ├── foam
-│   │   │   ├── zgraggen
-│   │   │   ├── denesle
-│   │   │   ├── guamez
-│   │   │   ├── roggeveen
-│   │   │   ├── coppertown
-│   │   │   ├── duppa
-│   │   │   ├── baldhorn  [port]
-│   │   │   ├── pindal
-│   │   │   ├── knotgrass_meadow
-│   │   │   ├── drakenborg
-│   │   │   ├── gelibol
-│   │   │   ├── esteken_manor
-│   │   │   ├── mirt
-│   │   │   ├── montecalvo
-│   │   │   ├── murivel
-│   │   │   ├── egremont
-│   │   │   └── redanian_forests  [forest]
-│   │   ├── novigrad_area (3)
-│   │   │   ├── novigrad  [capital, port]
-│   │   │   ├── novigrad_hinterland
-│   │   │   └── temple_isle
-│   │   ├── kaedwen_area (15)
+│   │   │   └── dragon_mountains_central  [mountains]
+│   │   ├── kaedwen_area (10)
 │   │   │   ├── ard_carraigh  [capital]
-│   │   │   ├── vattweir
-│   │   │   ├── daevon
-│   │   │   ├── leyda
-│   │   │   ├── beeches
 │   │   │   ├── shaerrawedd  [forest]
 │   │   │   ├── kaer_morhen
 │   │   │   ├── ban_glean
 │   │   │   ├── ban_ard
-│   │   │   ├── loc_muinne
-│   │   │   ├── est_haemlet
-│   │   │   ├── ravine_of_the_hydra  [mountains]
 │   │   │   ├── kalkar
-│   │   │   ├── tiel
-│   │   │   └── kaedwen_dragon_foothills  [mountains]
-│   │   └── blue_mountains_area (4)
-│   │       ├── blue_mountains_north  [mountains]
-│   │       ├── blue_mountains_kaedwen  [mountains]
-│   │       ├── blue_mountains_aedirn  [mountains]
-│   │       └── blue_mountains_dol_blathanna  [mountains]
-│   └── the_northern_kingdoms_region (110)
-│       ├── temeria_area (21)
+│   │   │   ├── kaedwen_dragon_foothills  [mountains]
+│   │   │   ├── blue_mountains_north  [mountains]
+│   │   │   ├── blue_mountains_kaedwen  [mountains]
+│   │   │   └── dragon_mountains_kaedwen  [mountains]
+│   │   └── redania_area (8)
+│   │       ├── tretogor  [capital]
+│   │       ├── novigrad  [port]
+│   │       ├── oxenfurt
+│   │       ├── roggeveen  [port]
+│   │       ├── baldhorn  [port]
+│   │       ├── drakenborg
+│   │       ├── gelibol
+│   │       └── redanian_forests  [forest]
+│   └── the_northern_kingdoms_region (48)
+│       ├── temeria_area (22)
 │       │   ├── vizima  [capital]
-│       │   ├── white_orchard
-│       │   ├── burdorff
-│       │   ├── carreras
 │       │   ├── zavada
-│       │   ├── old_bottoms
-│       │   ├── cleves
 │       │   ├── mortara
-│       │   ├── brenna
-│       │   ├── magena
 │       │   ├── armeria
-│       │   ├── kazwan
-│       │   ├── ina
 │       │   ├── macibor
-│       │   ├── sodden_hill
-│       │   ├── keil_fort
-│       │   ├── napeus
-│       │   ├── vorune
-│       │   ├── tukai_hills  [mountains]
 │       │   ├── murky_waters
-│       │   └── jay_forest  [forest]
-│       ├── ellander_area (7)
+│       │   ├── jay_forest  [forest]
 │       │   ├── ellander
-│       │   ├── moen
-│       │   ├── dorndal
 │       │   ├── houtborg
-│       │   ├── white_bridge
 │       │   ├── flotsam
-│       │   └── temple_of_melitele
-│       ├── temerian_pontar_area (6)
 │       │   ├── la_valette
-│       │   ├── pontaria
-│       │   ├── windleg
 │       │   ├── findetann
-│       │   ├── chippira
-│       │   └── tegmond
-│       ├── velen_area (9)
 │       │   ├── velen
-│       │   ├── gors_velen
-│       │   ├── crows_perch
-│       │   ├── acorn_bay
-│       │   ├── dorian
-│       │   ├── anchor  [port]
+│       │   ├── acorn_bay  [port]
 │       │   ├── thanedd_island  [island]
 │       │   ├── kissberg
-│       │   └── petelsteun
-│       ├── brugge_area (8)
-│       │   ├── brugge  [capital]
-│       │   ├── vidort
-│       │   ├── carcano
+│       │   ├── brugge
 │       │   ├── burnt_stump
-│       │   ├── owl_hills
-│       │   ├── kernow
-│       │   ├── dillingen
-│       │   └── turlough_hills  [mountains]
-│       ├── mahakam_area (7)
+│       │   ├── turlough_hills  [mountains]
 │       │   ├── mahakam  [mountains]
-│       │   ├── mount_carbon  [mountains]
 │       │   ├── pass_of_klamat
-│       │   ├── angren
-│       │   ├── ysgith
-│       │   ├── caed_dhu
-│       │   └── groenwald_forest  [forest]
-│       ├── cidaris_area (10)
-│       │   ├── cidaris  [capital, port]
-│       │   ├── bremervoord
-│       │   ├── roggeveen_cidaris
-│       │   ├── vole
-│       │   ├── ravelin
-│       │   ├── vartburg
-│       │   ├── little_marsh
-│       │   ├── caelf
-│       │   ├── hirundum
-│       │   └── adalatte
-│       ├── kerack_area (3)
-│       │   ├── kerack  [port]
-│       │   ├── tiberghien
-│       │   └── ansegis
-│       ├── verden_area (5)
-│       │   ├── verden  [capital]
-│       │   ├── hamm
-│       │   ├── nastrog
-│       │   ├── rozrog
-│       │   └── bodrog
-│       ├── brokilon_area (4)
-│       │   ├── brokilon  [forest]
-│       │   ├── duen_canell
-│       │   ├── craag_an
-│       │   └── col_serrat  [mountains]
+│       │   └── caed_dhu
 │       ├── aedirn_area (11)
 │       │   ├── vengerberg  [capital]
-│       │   ├── aldersberg
-│       │   ├── gulet
 │       │   ├── hoshberg
-│       │   ├── gwendeith
 │       │   ├── eysenlaan
-│       │   ├── asheberg
 │       │   ├── vergen
-│       │   ├── hagge
 │       │   ├── upper_aedirn
-│       │   └── dol_angra
-│       ├── dol_blathanna_area (6)
 │       │   ├── dol_blathanna
-│       │   ├── upper_posada
-│       │   ├── lower_posada
 │       │   ├── ban_blathanna
-│       │   ├── derg
-│       │   └── aen_dal
-│       ├── lyria_area (3)
-│       │   ├── lyria  [capital]
-│       │   ├── ratsburg
-│       │   └── spalla
-│       ├── rivia_area (3)
-│       │   ├── rivia  [capital]
-│       │   ├── dillmoor
-│       │   └── scala
-│       └── skellige_area (7)
-│           ├── ard_skellig  [capital]
-│           ├── an_skellig
-│           ├── spikeroog
-│           ├── hindarsfjall
-│           ├── undvik
-│           ├── faroe
+│       │   ├── lyria
+│       │   ├── rivia
+│       │   ├── blue_mountains_aedirn  [mountains]
+│       │   └── blue_mountains_dol_blathanna  [mountains]
+│       └── coast_kingdoms_area (15)
+│           ├── cidaris  [port]
+│           ├── vole
+│           ├── little_marsh
+│           ├── kerack  [port]
+│           ├── verden
+│           ├── rozrog
+│           ├── brokilon  [forest]
+│           ├── craag_an
+│           ├── ard_skellig  [island]
+│           ├── an_skellig  [island]
+│           ├── spikeroog  [island]
+│           ├── hindarsfjall  [island]
+│           ├── undvik  [island]
+│           ├── faroe  [island]
 │           └── isle_of_mists  [island]
 └── south (sub-continent, south of the Yaruga)
-    ├── the_amell_marches_region (44)
-    │   ├── cintra_area (8)
-    │   │   ├── cintra  [capital, port]
-    │   │   ├── coldwater
-    │   │   ├── smallton
+    ├── the_amell_marches_region (21)
+    │   ├── cintra_area (6)
+    │   │   ├── cintra  [capital]
     │   │   ├── hochebuz
-    │   │   ├── ortagor
-    │   │   ├── tigg
     │   │   ├── strept
-    │   │   └── marnadal
-    │   ├── attre_area (3)
     │   │   ├── attre  [port]
     │   │   ├── marnadal_stairs  [mountains]
     │   │   └── armush_mountains  [mountains]
-    │   ├── riverdell_area (6)
-    │   │   ├── riverdell
-    │   │   ├── kagen
-    │   │   ├── riedbrune
-    │   │   ├── dol_angra_marches
-    │   │   ├── slopes
-    │   │   └── lac_mondulim  [lake]
-    │   ├── amell_range_area (7)
-    │   │   ├── amell_range  [mountains]
-    │   │   ├── mount_gorgon  [mountains]
-    │   │   ├── belhaven
-    │   │   ├── vedette
-    │   │   ├── fomerol
-    │   │   ├── tir_tochair_north  [mountains]
-    │   │   └── solveiga_gate
-    │   ├── toussaint_area (7)
-    │   │   ├── beauclair  [capital]
-    │   │   ├── castel_ravello
-    │   │   ├── fox_hollow
-    │   │   ├── corvo
-    │   │   ├── malheur_pass  [mountains]
-    │   │   ├── sansretour_pass  [mountains]
-    │   │   └── tir_tochair_toussaint  [mountains]
-    │   ├── nazair_area (6)
-    │   │   ├── nazair  [capital, port]
+    │   ├── yelena_area (6)
+    │   │   ├── nazair  [port]
     │   │   ├── rhys_rhun
-    │   │   ├── lake_muredach  [lake]
     │   │   ├── assengard
-    │   │   ├── neunreuth
-    │   │   └── yelena
-    │   └── mag_turga_area (7)
-    │       ├── mag_turga
-    │       ├── tor_zireael
-    │       ├── tarn_mira  [lake]
-    │       ├── mil_trachta  [lake]
-    │       ├── caravista
-    │       ├── mag_deira
-    │       └── sudduth
-    └── the_alba_region (55)
-        ├── metinna_area (7)
-        │   ├── metinna  [capital, port]
-        │   ├── forgeron
-        │   ├── tegamo
+    │   │   ├── mag_turga
+    │   │   ├── tor_zireael  [lake]
+    │   │   └── mag_deira
+    │   └── gorgon_area (9)
+    │       ├── riverdell
+    │       ├── riedbrune
+    │       ├── amell_range  [mountains]
+    │       ├── mount_gorgon  [mountains]
+    │       ├── vedette
+    │       ├── tir_tochair_north  [mountains]
+    │       ├── beauclair  [capital]
+    │       ├── fox_hollow
+    │       └── tir_tochair_toussaint  [mountains]
+    └── the_alba_region (26)
+        ├── velda_valley_area (6)
+        │   ├── metinna  [port]
         │   ├── lete
-        │   ├── unicorn
         │   ├── claremont
-        │   └── fano
-        ├── ebbing_area (6)
         │   ├── ebbing  [capital]
-        │   ├── dun_dare  [port]
         │   ├── tonnerre
-        │   ├── salm  [port]
-        │   ├── stygga_castle
-        │   └── arete
+        │   └── salm  [port]
         ├── maecht_area (8)
         │   ├── maecht  [capital]
-        │   ├── dudno
         │   ├── malhoun
-        │   ├── jealousy
-        │   ├── rocayne
-        │   ├── im_lebar
         │   ├── thurn
-        │   └── loredo
-        ├── geso_area (10)
-        │   ├── geso  [capital]
-        │   ├── amarillo
-        │   ├── druigh
+        │   ├── geso
         │   ├── tyffi
-        │   ├── fen_aspra
         │   ├── sarda
-        │   ├── new_forge
-        │   ├── glyswen
         │   ├── mount_hnat  [mountains]
         │   └── tir_tochair_geso  [mountains]
-        ├── gemmera_area (4)
+        ├── etolian_plain_area (8)
         │   ├── gemmera  [capital]
-        │   ├── daerlan
         │   ├── dyffra
-        │   └── darn_dyffra
-        ├── etolia_area (5)
-        │   ├── etolia  [capital]
-        │   ├── eiddon
+        │   ├── etolia
         │   ├── karkhiv
-        │   ├── tower_of_the_winds
-        │   └── baccala  [port]
-        ├── vicovaro_area (5)
-        │   ├── vicovaro  [capital]
-        │   ├── ymlac
+        │   ├── baccala  [port]
+        │   ├── vicovaro
         │   ├── loc_grim
-        │   ├── darn_ymlac
         │   └── tir_tochair_south  [mountains]
-        └── nilfgaard_area (10)
-            ├── nilfgaard  [capital, port]
-            ├── castel_graupian
+        └── nilfgaard_area (4)
+            ├── nilfgaard  [capital]
             ├── tarnhann
-            ├── winneburg  [port]
             ├── viroleda
-            ├── rowan
-            ├── darn_rowan
-            ├── ruach
-            ├── darn_ruach
-            └── lower_alba
+            └── darn_rowan
 ```
 
-Notes on placing `[map]`:
-- **Hengfors League** (pink on the map) holds Hengfors, Caingorn, Crinfrid, the Kestrel Mountains and the Chiava, Barefield and Braa river towns; it is one area.
-- **Kovir** and **Poviss** are the lavender strip in the north-west; Poviss is the western side (Narok, Toina, Velhad). Pont Vanis and Inis Porhoet belong to Kovir.
-- **Dol Blathanna** and **Aedirn** are in The Northern Kingdoms (owner decision, south of the Pontar); **Kaedwen** is in The North.
-- **Cidaris, Kerack, Verden, Brokilon, Brugge** are in The Northern Kingdoms. **Velen** (Gors Velen, Crow's Perch, Anchor) is an area of its own on the Temerian coast.
-- **Metinna** is on the Sylte; its north-bank coast is counted in the Alba (the map prints "Metinna" on both banks).
-- **Korath Desert, Zerrikania, Hakland** are only pointers on the east edge, not provinces (doc 08 phase 3).
-- Positions marked `[mtn]` that run along an edge (Tir Tochair, Blue Mountains, Dragon Mountains) are long ranges; each entry is one province-sized slice, so the number of slices can change when the real map is drawn.
+Placing decisions `[map]` (change any of them freely):
+- **Gorgon** is the owner's "Gordon" taken as Mount Gorgon. The area also holds the Amell Range, Riverdell, Riedbrune and Toussaint (Beauclair, Fox Hollow).
+- **Yelena** holds the Nazair coast, Rhys-Rhun, Assengard, Mag Turga and Tor Zireael.
+- **Temeria** holds Velen, Ellander, Brugge and Mahakam as provinces; **Aedirn** holds Dol Blathanna, Lyria and Rivia and the south-east Blue Mountains.
+- **Coast Kingdoms** holds Cidaris, Kerack, Verden, Brokilon and the six Skellige islands plus the Isle of Mists.
+- **Poviss and Narok** are provinces of the Kovir area. Pont Vanis and Inis Porhoet are Kovir too.
+- **Vicovaro, Ymlac and Loc Grim** are placed in the Etolian Plain; **Metinna** and **Ebbing** in the Velda Valley. The Nilfgaard area is small on purpose (the Nilfgaard of year 1000 is a tiny kingdom).
+- **Mountain ranges** (Dragon, Blue, Tir Tochair, Amell, Kestrel) are cut into province-sized slices and given to the nearest area; the number of slices will change when the real map is drawn.
+- **Korath Desert, Zerrikania and Hakland** are only pointers on the east edge, not provinces.
+
+### 2.1 Provinces and the locations known from the map
+
+Every settlement or feature printed on the reference map is listed under the province that should hold it. These are the **named** locations; the empty-field locations in between are added while drawing. Names in `locations.png` follow these lower-case keys.
+
+**kovir_area** (the_north_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `narok` | narok, toina_source, aedd_gynvael, rakverelin |
+| `poviss` | poviss, velhad, velhad_west |
+| `tridam` | tridam, targo |
+| `lan_exeter` | lan_exeter, talgar, tancarville, yspaden |
+| `pont_vanis` | pont_vanis |
+| `creyden` | creyden, kovir_marches |
+| `inis_porhoet` | inis_porhoet |
+| `kovir_western_mountains` | western_mountain_range |
+| `dragon_mountains_west` | dragon_mountains_west |
+| `dragon_mountains_kovir` | dragon_mountains_kovir |
+
+**hengfors_league_area** (the_north_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `hengfors` | hengfors, caingorn, crinfrid |
+| `malleore` | malleore, creigiau, great_kestrel |
+| `barefield` | barefield, braa, chiava |
+| `kestrel_mountains` | kestrel_mountains |
+| `arcsea` | arcsea, luton |
+| `yamurlak` | yamurlak, jamurlak, blaviken |
+| `dragon_mountains_central` | dragon_mountains_central |
+
+**kaedwen_area** (the_north_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `ard_carraigh` | ard_carraigh, vattweir, daevon, leyda |
+| `shaerrawedd` | shaerrawedd, beeches |
+| `kaer_morhen` | kaer_morhen, ravine_of_the_hydra |
+| `ban_glean` | ban_glean |
+| `ban_ard` | ban_ard, loc_muinne, est_haemlet |
+| `kalkar` | kalkar, tiel |
+| `kaedwen_dragon_foothills` | kaedwen_dragon_foothills |
+| `blue_mountains_north` | blue_mountains_north |
+| `blue_mountains_kaedwen` | blue_mountains_kaedwen |
+| `dragon_mountains_kaedwen` | dragon_mountains_kaedwen |
+
+**redania_area** (the_north_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `tretogor` | tretogor, coppertown, duppa |
+| `novigrad` | novigrad, temple_isle, novigrad_hinterland |
+| `oxenfurt` | oxenfurt, foam, rinde, devils_ford |
+| `roggeveen` | roggeveen, guamez, denesle, zgraggen |
+| `baldhorn` | baldhorn, pindal, knotgrass_meadow |
+| `drakenborg` | drakenborg, murivel, egremont |
+| `gelibol` | gelibol, esteken_manor, mirt, montecalvo |
+| `redanian_forests` | redanian_forests |
+
+**temeria_area** (the_northern_kingdoms_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `vizima` | vizima, white_orchard, burdorff, carreras |
+| `zavada` | zavada, old_bottoms, cleves |
+| `mortara` | mortara, brenna, magena |
+| `armeria` | armeria, kazwan, ina |
+| `macibor` | macibor, sodden_hill, keil_fort |
+| `murky_waters` | murky_waters, napeus, vorune |
+| `jay_forest` | jay_forest |
+| `ellander` | ellander, moen, dorndal |
+| `houtborg` | houtborg, white_bridge, temple_of_melitele |
+| `flotsam` | flotsam |
+| `la_valette` | la_valette, pontaria, windleg |
+| `findetann` | findetann, chippira, tegmond |
+| `velen` | velen, gors_velen, crows_perch |
+| `acorn_bay` | acorn_bay, dorian, anchor |
+| `thanedd_island` | thanedd_island |
+| `kissberg` | kissberg, petelsteun, tukai_hills |
+| `brugge` | brugge, vidort, carcano |
+| `burnt_stump` | burnt_stump, owl_hills, kernow, dillingen |
+| `turlough_hills` | turlough_hills |
+| `mahakam` | mahakam, mount_carbon |
+| `pass_of_klamat` | pass_of_klamat, angren, ysgith |
+| `caed_dhu` | caed_dhu, groenwald_forest |
+
+**aedirn_area** (the_northern_kingdoms_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `vengerberg` | vengerberg, aldersberg, gulet |
+| `hoshberg` | hoshberg, gwendeith |
+| `eysenlaan` | eysenlaan, asheberg |
+| `vergen` | vergen, hagge |
+| `upper_aedirn` | upper_aedirn, dol_angra |
+| `dol_blathanna` | dol_blathanna, upper_posada, lower_posada |
+| `ban_blathanna` | ban_blathanna, derg, aen_dal |
+| `lyria` | lyria, ratsburg, spalla |
+| `rivia` | rivia, dillmoor, scala |
+| `blue_mountains_aedirn` | blue_mountains_aedirn |
+| `blue_mountains_dol_blathanna` | blue_mountains_dol_blathanna |
+
+**coast_kingdoms_area** (the_northern_kingdoms_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `cidaris` | cidaris, bremervoord, roggeveen_cidaris |
+| `vole` | vole, ravelin, vartburg |
+| `little_marsh` | little_marsh, caelf, hirundum, adalatte |
+| `kerack` | kerack, tiberghien, ansegis |
+| `verden` | verden, hamm, nastrog |
+| `rozrog` | rozrog, bodrog |
+| `brokilon` | brokilon, duen_canell |
+| `craag_an` | craag_an, col_serrat |
+| `ard_skellig` | ard_skellig |
+| `an_skellig` | an_skellig |
+| `spikeroog` | spikeroog |
+| `hindarsfjall` | hindarsfjall |
+| `undvik` | undvik |
+| `faroe` | faroe |
+| `isle_of_mists` | isle_of_mists |
+
+**cintra_area** (the_amell_marches_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `cintra` | cintra, coldwater, smallton |
+| `hochebuz` | hochebuz, ortagor, tigg |
+| `strept` | strept, marnadal |
+| `attre` | attre |
+| `marnadal_stairs` | marnadal_stairs |
+| `armush_mountains` | armush_mountains |
+
+**yelena_area** (the_amell_marches_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `nazair` | nazair, yelena |
+| `rhys_rhun` | rhys_rhun, lake_muredach |
+| `assengard` | assengard, neunreuth |
+| `mag_turga` | mag_turga, caravista, sudduth |
+| `tor_zireael` | tor_zireael, tarn_mira, mil_trachta |
+| `mag_deira` | mag_deira |
+
+**gorgon_area** (the_amell_marches_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `riverdell` | riverdell, kagen, lac_mondulim |
+| `riedbrune` | riedbrune, dol_angra_marches, slopes |
+| `amell_range` | amell_range |
+| `mount_gorgon` | mount_gorgon, belhaven |
+| `vedette` | vedette, fomerol |
+| `tir_tochair_north` | tir_tochair_north, solveiga_gate |
+| `beauclair` | beauclair, corvo, castel_ravello |
+| `fox_hollow` | fox_hollow, malheur_pass, sansretour_pass |
+| `tir_tochair_toussaint` | tir_tochair_toussaint |
+
+**velda_valley_area** (the_alba_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `metinna` | metinna, forgeron, tegamo |
+| `lete` | lete, unicorn |
+| `claremont` | claremont, fano |
+| `ebbing` | ebbing, dun_dare |
+| `tonnerre` | tonnerre, arete |
+| `salm` | salm, stygga_castle |
+
+**maecht_area** (the_alba_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `maecht` | maecht, dudno, im_lebar |
+| `malhoun` | malhoun, jealousy, rocayne |
+| `thurn` | thurn, loredo |
+| `geso` | geso, amarillo, druigh |
+| `tyffi` | tyffi, fen_aspra, glyswen |
+| `sarda` | sarda, new_forge |
+| `mount_hnat` | mount_hnat |
+| `tir_tochair_geso` | tir_tochair_geso |
+
+**etolian_plain_area** (the_alba_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `gemmera` | gemmera, daerlan |
+| `dyffra` | dyffra, darn_dyffra |
+| `etolia` | etolia, eiddon |
+| `karkhiv` | karkhiv, tower_of_the_winds |
+| `baccala` | baccala |
+| `vicovaro` | vicovaro, ymlac |
+| `loc_grim` | loc_grim, darn_ymlac |
+| `tir_tochair_south` | tir_tochair_south |
+
+**nilfgaard_area** (the_alba_region)
+
+| Province | Locations known from the map |
+|---|---|
+| `nilfgaard` | nilfgaard, castel_graupian, lower_alba |
+| `tarnhann` | tarnhann, winneburg |
+| `viroleda` | viroleda, rowan |
+| `darn_rowan` | darn_rowan, ruach, darn_ruach |
+
 
 ## 7. Counts so far
 
@@ -387,9 +409,9 @@ Notes on placing `[map]`:
 | Continent | 1 |
 | Sub-continents | 2 |
 | Regions | 4 |
-| Areas | 8 (North) + 15 (Northern Kingdoms) + 7 (Marches) + 8 (Alba) = **38** |
-| Provinces | **291** (section 2) |
-| Named locations | none yet; drawn after the provinces |
+| Areas | 4 (North) + 3 (Northern Kingdoms) + 3 (Marches) + 4 (Alba) = **14** |
+| Provinces | **130** (section 2) |
+| Named locations (from the map, section 2.1) | **290**; empty-field locations are added when drawing |
 
 ### 7.1 Drawn map status (locations.png at commit 6c9598a, Dec 22)
 
@@ -400,7 +422,7 @@ The map image is now **6000 x 3840** (it was 2700 x 3840); the new width holds t
 | Land locations with a name in `named_locations` | **479** (406 generated `loc_####`, 37 hand-named, 36 `wasteland_####`) | 1,016 names remain after the dead-location clean-up |
 | Sea locations | **260** | |
 | Colours with no name (anti-aliasing or unfinished) | **113** | must be merged or named |
-| Province definitions in `definitions.txt` | 331 entries; **92 are empty**, 26 list only unpainted locations | the new tree has 291; the file will be regenerated from it |
+| Province definitions in `definitions.txt` | 331 entries; **92 are empty**, 26 list only unpainted locations | the new tree has 130; the file will be regenerated from it |
 | Provinces with at least one painted location | **213** | |
 | Provinces whose locations are all painted | **164** | |
 | Painted locations missing from any province | **41** (the 37 hand-named ones and 4 wastelands) | add to `definitions.txt` |
