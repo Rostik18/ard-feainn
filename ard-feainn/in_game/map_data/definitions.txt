@@ -1,2224 +1,304 @@
-﻿continent_01 = {
-	subcontinent_01 = {
-		region_01 = {
-			area_01 = {
-				province_001 = {
-					loc_0001
-					loc_0017
-					wasteland_0004
-				}
-				province_003 = {
-					loc_0006
-					wasteland_0007
-				}
-				province_009 = {
-					loc_0045
-					loc_0051
-				}
-				province_010 = {
-					loc_0022
-					loc_0065
-					loc_0077
-					loc_0094
-				}
-				province_012 = {
-					loc_0024
-				}
-				province_017 = {
-				}
-				province_019 = {
-					loc_0085
-					loc_0099
-				}
-				province_020 = {
-					loc_0053
-				}
-				province_029 = {
-					loc_0102
-					loc_0115
-				}
-				province_034 = {
-					loc_0120
-				}
-				province_036 = {
-					loc_0187
-				}
-				province_040 = {
-					loc_0153
-				}
-				province_041 = {
-					loc_0159
-					wasteland_0009
-				}
-				province_050 = {
-					loc_0207
-					loc_0256
-					loc_0284
-				}
-				province_051 = {
-					loc_0283
-				}
-				province_055 = {
-					loc_0313
-					wasteland_0010
-				}
-				province_057 = {
-					loc_0246
-					loc_0254
-				}
-				province_059 = {
-				}
-				province_060 = {
-					loc_0306
-					loc_0369
-					loc_0376
-					loc_0397
-				}
-				province_062 = {
-					loc_0286
-				}
-				province_070 = {
-					loc_0328
-					loc_0374
-					loc_0382
-				}
-				province_072 = {
-					loc_0340
-				}
-				province_267 = {
-				}
-				province_268 = {
-				}
-			}
-			area_07 = {
-				province_031 = {
-					loc_0179
-				}
-				province_045 = {
-				}
-				province_272 = {
-				}
-			}
-			area_09 = {
-				province_046 = {
-					loc_0203
-					loc_0217
-				}
-			}
-			area_12 = {
-				province_056 = {
-					loc_0274
-					loc_0276
-					loc_0298
-					loc_0304
-				}
-				province_064 = {
-					loc_0315
-					wasteland_0011
-				}
-				province_066 = {
-				}
-				province_071 = {
-					loc_0339
-					loc_0365
-				}
-				province_276 = {
-				}
-				province_280 = {
-				}
-			}
-			area_13 = {
-				province_069 = {
-					loc_0327
-					loc_0358
-					loc_0370
-					loc_0404
-				}
-				province_078 = {
-					loc_0384
-				}
-			}
-		}
-		region_02 = {
-			area_04 = {
-				province_005 = {
-					loc_0101
-				}
-				province_007 = {
-					loc_0128
-					loc_0155
-				}
-				province_022 = {
-				}
-				province_025 = {
-				}
-				province_026 = {
-				}
-				province_039 = {
-					loc_0186
-					loc_0197
-				}
-				province_049 = {
-					loc_0233
-					loc_0240
-				}
-				province_053 = {
-				}
-				province_058 = {
-					loc_0259
-					loc_0262
-				}
-				province_063 = {
-					loc_0294
-					loc_0302
-				}
-				province_065 = {
-					loc_0296
-				}
-				province_067 = {
-					loc_0332
-				}
-				province_068 = {
-					loc_0346
-					loc_0356
-				}
-				province_074 = {
-					loc_0352
-					loc_0373
-				}
-				province_075 = {
-					loc_0359
-					loc_0372
-					loc_0385
-				}
-				province_076 = {
-					loc_0381
-					loc_0387
-					loc_0398
-				}
-				province_079 = {
-					loc_0383
-					loc_0403
-					loc_0413
-				}
-				province_270 = {
-					loc_0165
-				}
-				province_273 = {
-				}
-				province_274 = {
-				}
-				province_275 = {
-				}
-				province_277 = {
-				}
-				province_278 = {
-				}
-				province_279 = {
-				}
-				province_281 = {
-				}
-			}
-			area_18 = {
-				province_084 = {
-					loc_0396
-					loc_0409
-					loc_0425
-					loc_0439
-					loc_0441
-				}
-				province_091 = {
-					loc_0433
-				}
-				province_099 = {
-					loc_0461
-				}
-				province_100 = {
-					loc_0464
-				}
-			}
-		}
-		region_03 = {
-			area_15 = {
-				province_080 = {
-					loc_0390
-					loc_0406
-					loc_0414
-				}
-				province_081 = {
-				}
-				province_087 = {
-					loc_0418
-					loc_0462
-				}
-				province_088 = {
-					loc_0420
-				}
-				province_089 = {
-					loc_0431
-				}
-				province_094 = {
-				}
-				province_098 = {
-					loc_0452
-				}
-				province_103 = {
-					loc_0472
-				}
-				province_114 = {
-					loc_0511
-				}
-			}
-		}
-		region_04 = {
-			area_16 = {
-				province_085 = {
-					loc_0405
-					loc_0427
-					loc_0429
-					loc_0436
-				}
-			}
-		}
-		region_05 = {
-			area_17 = {
-				province_092 = {
-					loc_0434
-				}
-				province_095 = {
-					loc_0444
-					loc_0463
-					loc_0485
-					loc_0503
-					loc_0514
-					loc_0525
-					wasteland_0013
-				}
-				province_106 = {
-					loc_0476
-				}
-				province_109 = {
-					loc_0495
-				}
-				province_110 = {
-					loc_0497
-					loc_0529
-					loc_0540
-					loc_0553
-					loc_0558
-					wasteland_0050
-				}
-				province_116 = {
-					loc_0518
-					loc_0556
-					loc_0589
-				}
-				province_119 = {
-					loc_0535
-				}
-				province_123 = {
-					loc_0544
-					loc_0599
-					loc_0680
-					loc_0697
-				}
-				province_124 = {
-					loc_0559
-					loc_0623
-				}
-				province_126 = {
-				}
-				province_130 = {
-					loc_0581
-				}
-				province_132 = {
-					loc_0601
-					loc_0605
-					loc_0631
-					loc_0650
-				}
-				province_135 = {
-					loc_0628
-					loc_0668
-					loc_0687
-					loc_0713
-				}
-				province_137 = {
-					loc_0656
-					loc_0681
-					wasteland_0138
-				}
-				province_138 = {
-					loc_0671
-					loc_0672
-					loc_0684
-				}
-				province_139 = {
-					loc_0663
-					loc_0706
-					loc_0724
-				}
-				province_141 = {
-					loc_0670
-				}
-				province_143 = {
-				}
-				province_146 = {
-					loc_0694
-					loc_0699
-					loc_0720
-					wasteland_0149
-					wasteland_0150
-				}
-				province_147 = {
-					loc_0698
-				}
-				province_148 = {
-					loc_0704
-				}
-				province_149 = {
-					loc_0711
-					loc_0744
-					loc_0780
-					loc_0785
-					wasteland_0151
-				}
-				province_150 = {
-					loc_0726
-					loc_0749
-				}
-				province_151 = {
-					loc_0728
-				}
-				province_157 = {
-				}
-				province_159 = {
-					loc_0767
-					wasteland_0101
-				}
-				province_161 = {
-					loc_0792
-					loc_0811
-					loc_0816
-					loc_0826
-					loc_0833
-					wasteland_0152
-					wasteland_0154
-				}
-				province_163 = {
-					loc_0777
-					loc_0797
-				}
-				province_165 = {
-					loc_0793
-					loc_0804
-					loc_0817
-					wasteland_0129
-				}
-				province_166 = {
-					loc_0795
-					loc_0813
-				}
-				province_168 = {
-					loc_0800
-				}
-				province_172 = {
-					loc_0808
-					loc_0830
-					loc_0839
-					loc_0856
-					loc_0858
-				}
-				province_173 = {
-					loc_0818
-				}
-				province_177 = {
-					loc_0829
-				}
-				province_179 = {
-					loc_0835
-				}
-				province_180 = {
-					loc_0837
-					loc_0842
-					loc_0854
-					loc_0886
-				}
-				province_186 = {
-					loc_0867
-					loc_0873
-					loc_0882
-					loc_0890
-					loc_0903
-				}
-				province_188 = {
-					loc_0861
-					loc_0872
-				}
-				province_189 = {
-				}
-				province_191 = {
-					loc_0880
-				}
-				province_193 = {
-					loc_0884
-					loc_0885
-					loc_0891
-					loc_0900
-					loc_0902
-					loc_0906
-				}
-				province_196 = {
-					loc_0895
-				}
-				province_197 = {
-					loc_0904
-					loc_0911
-					loc_0913
-				}
-				province_199 = {
-					loc_0908
-					loc_0935
-				}
-				province_205 = {
-					loc_0924
-				}
-				province_207 = {
-					loc_0929
-				}
-				province_209 = {
-					loc_0936
-					loc_0960
-					loc_0989
-					loc_0990
-					loc_0992
-					loc_0994
-					wasteland_0158
-				}
-				province_215 = {
-					loc_0956
-					loc_0965
-					loc_0984
-					loc_0995
-					loc_0998
-					loc_1004
-				}
-				province_217 = {
-					loc_0958
-					loc_0959
-					wasteland_0155
-				}
-				province_218 = {
-					loc_0972
-				}
-				province_224 = {
-					loc_0981
-				}
-				province_229 = {
-					loc_1001
-					loc_1008
-					loc_1010
-					loc_1014
-					loc_1016
-					loc_1017
-				}
-				province_231 = {
-					loc_1007
-					loc_1011
-					loc_1015
-					loc_1018
-					loc_1021
-					loc_1022
-				}
-				province_232 = {
-					loc_1012
-					loc_1031
-					loc_1038
-					loc_1041
-					loc_1049
-					loc_1050
-				}
-				province_235 = {
-					loc_1026
-					loc_1028
-					loc_1029
-					loc_1030
-					loc_1046
-					loc_1048
-				}
-				province_236 = {
-					loc_1027
-					loc_1034
-				}
-				province_237 = {
-					loc_1032
-					loc_1055
-					loc_1060
-					loc_1062
-					loc_1064
-					loc_1072
-					wasteland_0157
-				}
-				province_297 = {
-				}
-				province_298 = {
-					loc_1042
-				}
-				province_299 = {
-					loc_1053
-					loc_1061
-					loc_1063
-					loc_1065
-					loc_1071
-				}
-				province_300 = {
-					loc_1054
-					loc_1059
-					loc_1068
-					loc_1069
-					loc_1070
-				}
-				province_301 = {
-					loc_1077
-					loc_1078
-					loc_1082
-					loc_1088
-					loc_1095
-				}
-				province_302 = {
-					loc_1076
-					loc_1079
-					loc_1080
-					loc_1081
-					loc_1091
-				}
-				province_303 = {
-					loc_1090
-					loc_1097
-					loc_1101
-					loc_1105
-					loc_1110
-				}
-				province_304 = {
-					loc_1066
-					loc_1074
-					loc_1089
-					loc_1092
-					loc_1106
-				}
-				province_305 = {
-					loc_1118
-					loc_1120
-					loc_1132
-					loc_1134
-					loc_1156
-				}
-				province_306 = {
-					loc_1107
-					loc_1108
-					loc_1115
-					loc_1124
-					loc_1128
-					wasteland_0160
-				}
-				province_307 = {
-					loc_1111
-					loc_1119
-					loc_1136
-					loc_1142
-					loc_1157
-				}
-				province_310 = {
-					loc_1162
-					loc_1165
-					loc_1174
-					loc_1179
-					loc_1180
-				}
-				province_312 = {
-					loc_1182
-					loc_1192
-					loc_1195
-					loc_1196
-					loc_1211
-				}
-				province_313 = {
-					loc_1141
-					loc_1154
-					loc_1163
-					loc_1168
-					loc_1176
-				}
-				province_314 = {
-					loc_1164
-					loc_1190
-					loc_1205
-					loc_1214
-					loc_1216
-				}
-				province_318 = {
-					loc_1181
-					loc_1183
-					loc_1187
-					loc_1188
-					loc_1197
-				}
-				province_319 = {
-					loc_1194
-					loc_1198
-					loc_1203
-					loc_1209
-					loc_1215
-				}
-				province_320 = {
-					loc_1201
-					loc_1206
-					loc_1213
-					loc_1217
-					loc_1219
-				}
-			}
-			area_21 = {
-				province_111 = {
-					loc_0515
-					loc_0532
-					loc_0537
-					loc_0550
-					wasteland_0019
-				}
-				province_125 = {
-					loc_0560
-					loc_0568
-				}
-				province_129 = {
-					loc_0549
-				}
-				province_131 = {
-					loc_0618
-				}
-				province_133 = {
-				}
-				province_136 = {
-				}
-				province_140 = {
-					loc_0649
-					loc_0666
-					loc_0677
-				}
-				province_144 = {
-				}
-				province_260 = {
-				}
-				province_261 = {
-				}
-				province_262 = {
-				}
-				province_263 = {
-				}
-				province_264 = {
-				}
-				province_285 = {
-				}
-				province_286 = {
-					loc_0591
-				}
-				province_287 = {
-				}
-				province_288 = {
-				}
-				province_289 = {
-				}
-				province_290 = {
-				}
-				province_291 = {
-					loc_0653
-				}
-				province_292 = {
-				}
-				province_293 = {
-				}
-				province_294 = {
-				}
-				province_295 = {
-					loc_0700
-				}
-			}
-			area_22 = {
-				province_127 = {
-					loc_0576
-					loc_0600
-					loc_0604
-					loc_0609
-				}
-				province_128 = {
-				}
-			}
-			area_23 = {
-				province_134 = {
-				}
-			}
-			area_24 = {
-				province_142 = {
-				}
-			}
-			area_25 = {
-				province_145 = {
-					loc_0696
-				}
-				province_152 = {
-					loc_0730
-					loc_0735
-				}
-				province_153 = {
-					loc_0734
-				}
-				province_156 = {
-					loc_0751
-				}
-				province_158 = {
-					loc_0737
-					loc_0768
-				}
-				province_160 = {
-					loc_0748
-					loc_0786
-					wasteland_0153
-				}
-				province_164 = {
-					loc_0779
-					loc_0789
-					loc_0812
-					loc_0822
-				}
-				province_167 = {
-				}
-				province_169 = {
-					loc_0802
-					loc_0825
-				}
-				province_170 = {
-					loc_0803
-					loc_0824
-				}
-				province_171 = {
-				}
-				province_174 = {
-					loc_0819
-				}
-				province_175 = {
-					loc_0823
-				}
-				province_176 = {
-					loc_0844
-					loc_0852
-					loc_0855
-					loc_0857
-					loc_0859
-				}
-				province_178 = {
-					loc_0834
-				}
-				province_181 = {
-					loc_0841
-					loc_0851
-					loc_0853
-					loc_0870
-					loc_0876
-					loc_0893
-				}
-				province_182 = {
-					loc_0843
-					loc_0864
-					loc_0866
-					loc_0868
-					loc_0871
-					loc_0874
-				}
-				province_183 = {
-					loc_0846
-				}
-				province_184 = {
-				}
-				province_185 = {
-					loc_0849
-				}
-				province_187 = {
-					loc_0860
-					loc_0878
-					loc_0894
-					loc_0896
-					loc_0897
-				}
-				province_190 = {
-					loc_0875
-					loc_0877
-					loc_0879
-					loc_0881
-					loc_0888
-					loc_0889
-				}
-				province_192 = {
-					loc_0883
-				}
-				province_194 = {
-					loc_0887
-					loc_0901
-					loc_0914
-					loc_0917
-					loc_0920
-					loc_0933
-					wasteland_0156
-				}
-				province_195 = {
-					loc_0892
-					loc_0898
-					loc_0899
-					loc_0926
-					loc_0927
-					loc_0930
-				}
-				province_198 = {
-					loc_0905
-					loc_0918
-					loc_0939
-				}
-				province_200 = {
-					loc_0907
-					loc_0909
-					loc_0915
-					loc_0925
-				}
-				province_201 = {
-					loc_0910
-					loc_0916
-					loc_0919
-					loc_0923
-					loc_0931
-					loc_0934
-				}
-				province_202 = {
-					loc_0912
-				}
-				province_203 = {
-					loc_0921
-					loc_0944
-					loc_0945
-					loc_0949
-					loc_0950
-					loc_0953
-				}
-				province_204 = {
-					loc_0922
-				}
-				province_206 = {
-					loc_0928
-					loc_0942
-					loc_0943
-					loc_0946
-					loc_0947
-					loc_0952
-				}
-				province_208 = {
-					loc_0932
-				}
-				province_210 = {
-					loc_0937
-					loc_0940
-				}
-				province_211 = {
-					loc_0938
-				}
-				province_212 = {
-					loc_0941
-					loc_0948
-					loc_0964
-					loc_0967
-					loc_0970
-					loc_0982
-				}
-				province_213 = {
-					loc_0951
-					loc_0955
-					loc_0962
-					loc_0966
-					loc_0968
-					loc_0969
-				}
-				province_214 = {
-					loc_0954
-					loc_0961
-					loc_0963
-					loc_0971
-					loc_0973
-					loc_0976
-				}
-				province_216 = {
-					loc_0957
-				}
-				province_219 = {
-					loc_0974
-					loc_0980
-					loc_0986
-					loc_0987
-					loc_0991
-					loc_0997
-				}
-				province_220 = {
-					loc_0975
-				}
-				province_221 = {
-					loc_0977
-				}
-				province_222 = {
-					loc_0978
-					loc_0983
-					loc_0985
-					loc_0996
-					loc_1002
-					loc_1003
-				}
-				province_223 = {
-					loc_0979
-				}
-				province_225 = {
-					loc_0988
-				}
-				province_226 = {
-					loc_0993
-					loc_1005
-					loc_1020
-					loc_1044
-					loc_1052
-					loc_1073
-					wasteland_0159
-				}
-				province_227 = {
-					loc_0999
-				}
-				province_228 = {
-					loc_1000
-					loc_1013
-					loc_1024
-					loc_1036
-					loc_1037
-					loc_1047
-				}
-				province_230 = {
-					loc_1006
-					loc_1009
-					loc_1019
-					loc_1035
-					loc_1039
-					loc_1040
-				}
-				province_233 = {
-					loc_1023
-				}
-				province_234 = {
-					loc_1025
-					loc_1043
-					loc_1051
-					loc_1056
-					loc_1058
-					loc_1086
-				}
-				province_238 = {
-					loc_1033
-					loc_1045
-					loc_1057
-					loc_1067
-					loc_1075
-					loc_1084
-				}
-				province_265 = {
-				}
-				province_266 = {
-				}
-				province_296 = {
-					loc_0722
-				}
-				province_308 = {
-					loc_1102
-					loc_1103
-					loc_1109
-					loc_1121
-					loc_1125
-				}
-				province_309 = {
-					loc_1130
-					loc_1138
-					loc_1139
-					loc_1150
-					loc_1153
-				}
-				province_311 = {
-					loc_1083
-				}
-				province_315 = {
-					loc_1085
-					loc_1093
-					loc_1098
-					loc_1116
-					loc_1122
-				}
-				province_316 = {
-					loc_1123
-					loc_1126
-					loc_1131
-					loc_1140
-					loc_1143
-				}
-				province_317 = {
-					loc_1146
-					loc_1152
-					loc_1158
-					loc_1159
-					loc_1175
-				}
-				province_321 = {
-					loc_1094
-					loc_1104
-					loc_1114
-					loc_1117
-					loc_1127
-				}
-				province_322 = {
-					loc_1144
-					loc_1145
-					loc_1148
-					loc_1151
-					loc_1155
-				}
-				province_323 = {
-					loc_1166
-					loc_1169
-					loc_1178
-					loc_1185
-					loc_1189
-				}
-				province_324 = {
-					loc_1199
-					loc_1200
-					loc_1204
-					loc_1208
-					loc_1221
-				}
-				province_325 = {
-					loc_1113
-					loc_1133
-					loc_1135
-					loc_1137
-					loc_1147
-				}
-				province_326 = {
-					loc_1160
-					loc_1167
-					loc_1170
-					loc_1173
-					loc_1177
-				}
-				province_327 = {
-					loc_1184
-					loc_1186
-					loc_1191
-					loc_1202
-					loc_1207
-				}
-				province_328 = {
-					loc_1210
-					loc_1212
-					loc_1218
-					loc_1220
-				}
-				province_329 = {
-					loc_1087
-					loc_1096
-					loc_1099
-					loc_1100
-					loc_1112
-				}
-				province_330 = {
-					loc_1129
-					loc_1149
-					loc_1161
-					loc_1171
-					loc_1172
-				}
-				province_331 = {
-					loc_1193
-				}
-			}
-			area_26 = {
-				province_154 = {
-				}
-			}
-			area_27 = {
-				province_155 = {
-					loc_0746
-					loc_0758
-				}
-			}
-			area_28 = {
-				province_162 = {
-					loc_0775
-					loc_0796
-					loc_0807
-				}
-			}
-			region_05_sea_01 = {
-				region_05_sea_01_01 = {
-					sea_0119
-					sea_0132
-				}
-				region_05_sea_01_02 = {
-					sea_0141
-					sea_0143
-					sea_0150
-					sea_0144
-					sea_0151
-					sea_0152
-					sea_0158
-					sea_0160
-				}
-				region_05_sea_01_03 = {
-					sea_0149
-					sea_0155
-					sea_0162
-					sea_0165
-					sea_0166
-					sea_0171
-					sea_0168
-					sea_0173
-				}
-				region_05_sea_01_04 = {
-					sea_0175
-					sea_0177
-					sea_0182
-					sea_0180
-					sea_0185
-					sea_0187
-					sea_0186
-					sea_0192
-				}
-				region_05_sea_01_05 = {
-					sea_0195
-					sea_0197
-					sea_0201
-					sea_0199
-					sea_0207
-					sea_0208
-					sea_0211
-				}
-			}
-			region_05_sea_02 = {
-				region_05_sea_02_01 = {
-					sea_0212
-					sea_0213
-					sea_0216
-					sea_0219
-					sea_0220
-					sea_0221
-					sea_0228
-					sea_0227
-				}
-				region_05_sea_02_02 = {
-					sea_0230
-					sea_0232
-					sea_0236
-					sea_0239
-					sea_0242
-					sea_0245
-					sea_0250
-					sea_0244
-				}
-				region_05_sea_02_03 = {
-					sea_0251
-					sea_0258
-					sea_0259
-					sea_0263
-					sea_0262
-					sea_0267
-					sea_0266
-					sea_0279
-				}
-				region_05_sea_02_04 = {
-					sea_0271
-					sea_0272
-					sea_0273
-					sea_0282
-					sea_0288
-					sea_0281
-					sea_0285
-					sea_0293
-				}
-				region_05_sea_02_05 = {
-					sea_0294
-					sea_0299
-					sea_0302
-				}
-			}
-		}
-	}
-	subcontinent_02 = {
-		region_06 = {
-			area_10 = {
-				province_047 = {
-				}
-			}
-		}
-	}
-}
-
-continent_02 = {
-	subcontinent_03 = {
-		region_07 = {
-			area_02 = {
-				province_002 = {
-					wasteland_0001
-				}
-				province_006 = {
-				}
-				province_013 = {
-				}
-				province_014 = {
-				}
-				province_015 = {
-				}
-				province_016 = {
-				}
-				province_018 = {
-				}
-				province_021 = {
-				}
-				province_023 = {
-				}
-				province_024 = {
-				}
-				province_027 = {
-					loc_0137
-				}
-				province_028 = {
-				}
-				province_032 = {
-					loc_0123
-				}
-				province_033 = {
-				}
-				province_035 = {
-				}
-				province_037 = {
-				}
-				province_038 = {
-					loc_0139
-					loc_0194
-				}
-				province_042 = {
-				}
-				province_043 = {
-					loc_0173
-					loc_0215
-				}
-				province_269 = {
-				}
-				province_271 = {
-				}
-			}
-			area_05 = {
-				province_008 = {
-				}
-				province_030 = {
-				}
-				province_048 = {
-				}
-				province_239 = {
-				}
-				province_240 = {
-				}
-				province_241 = {
-				}
-			}
-			area_06 = {
-				province_011 = {
-				}
-			}
-			area_08 = {
-				province_044 = {
-				}
-			}
-			area_11 = {
-				province_052 = {
-				}
-				province_242 = {
-				}
-			}
-			region_07_sea_01 = {
-				region_07_sea_01_01 = {
-					sea_0001
-					sea_0002
-					sea_0003
-					sea_0004
-					sea_0005
-					sea_0006
-					sea_0008
-					sea_0007
-				}
-				region_07_sea_01_02 = {
-					sea_0013
-					sea_0024
-					sea_0021
-					sea_0028
-					sea_0030
-					sea_0035
-					sea_0027
-					sea_0036
-				}
-				region_07_sea_01_03 = {
-					sea_0016
-					sea_0019
-					sea_0038
-					sea_0041
-					sea_0022
-					sea_0031
-					sea_0037
-					sea_0050
-					sea_0053
-				}
-				region_07_sea_01_04 = {
-					sea_0039
-					sea_0042
-					sea_0043
-					sea_0048
-					sea_0049
-					sea_0046
-					sea_0051
-					sea_0056
-				}
-				region_07_sea_01_05 = {
-					sea_0045
-					sea_0047
-					sea_0060
-					sea_0064
-					sea_0066
-					sea_0063
-					sea_0062
-					sea_0059
-				}
-			}
-			region_07_sea_02 = {
-				region_07_sea_02_01 = {
-					sea_0009
-					sea_0010
-					sea_0011
-					sea_0023
-					sea_0015
-					sea_0032
-					sea_0017
-					sea_0033
-				}
-				region_07_sea_02_02 = {
-					sea_0025
-				}
-			}
-		}
-		region_08 = {
-			area_03 = {
-				province_004 = {
-				}
-			}
-		}
-	}
-}
-
-continent_03 = {
-	subcontinent_04 = {
-		region_09 = {
-			area_14 = {
-				province_054 = {
-				}
-				province_061 = {
-					loc_0269
-					loc_0295
-				}
-				province_073 = {
-				}
-				province_077 = {
-					loc_0349
-					loc_0368
-					loc_0395
-				}
-				province_082 = {
-					loc_0402
-					loc_0417
-					loc_0423
-				}
-				province_083 = {
-					loc_0400
-				}
-				province_086 = {
-				}
-				province_090 = {
-					loc_0422
-					loc_0424
-					loc_0442
-				}
-				province_093 = {
-					loc_0438
-					loc_0486
-					loc_0533
-					loc_0543
-					loc_0574
-				}
-				province_096 = {
-					loc_0446
-					loc_0453
-					loc_0457
-					loc_0459
-					loc_0470
-				}
-				province_097 = {
-					loc_0455
-				}
-				province_102 = {
-					loc_0471
-					loc_0478
-					loc_0491
-					loc_0496
-				}
-				province_105 = {
-					loc_0475
-					loc_0513
-				}
-				province_107 = {
-					loc_0483
-					loc_0488
-					loc_0490
-					loc_0499
-				}
-				province_108 = {
-					loc_0524
-				}
-				province_112 = {
-					loc_0501
-					loc_0507
-					loc_0509
-				}
-				province_113 = {
-					loc_0505
-					loc_0521
-				}
-				province_115 = {
-					loc_0517
-				}
-				province_118 = {
-					loc_0527
-					loc_0573
-					loc_0583
-					loc_0625
-					loc_0645
-				}
-				province_120 = {
-					loc_0548
-				}
-				province_121 = {
-					loc_0538
-					loc_0539
-					loc_0562
-				}
-				province_243 = {
-				}
-				province_244 = {
-				}
-				province_245 = {
-				}
-				province_246 = {
-				}
-				province_247 = {
-				}
-				province_248 = {
-					loc_0474
-				}
-				province_249 = {
-					loc_0547
-				}
-				province_250 = {
-					loc_0561
-					wasteland_0055
-				}
-				province_251 = {
-					loc_0592
-					wasteland_0070
-					wasteland_0082
-					wasteland_0100
-					wasteland_0115
-					wasteland_0117
-				}
-				province_252 = {
-					loc_0607
-				}
-				province_253 = {
-					loc_0612
-					wasteland_0085
-				}
-				province_254 = {
-					loc_0624
-				}
-				province_255 = {
-					wasteland_0105
-				}
-				province_256 = {
-					loc_0637
-					wasteland_0121
-				}
-				province_257 = {
-				}
-				province_258 = {
-				}
-				province_259 = {
-					loc_0678
-				}
-				province_282 = {
-				}
-				province_283 = {
-					loc_0416
-				}
-				province_284 = {
-				}
-			}
-			area_20 = {
-				province_104 = {
-					loc_0473
-					loc_0479
-					loc_0492
-				}
-			}
-			region_09_isle_05 = {
-				region_09_isle_05_01 = {
-				}
-			}
-			region_09_isle_06 = {
-				region_09_isle_06_01 = {
-				}
-			}
-			region_09_isle_07 = {
-				region_09_isle_07_01 = {
-				}
-			}
-			region_09_isle_08 = {
-				region_09_isle_08_01 = {
-				}
-			}
-			region_09_isle_09 = {
-				region_09_isle_09_01 = {
-				}
-			}
-			region_09_sea_01 = {
-				region_09_sea_01_01 = {
-					sea_0034
-					sea_0040
-					sea_0044
-					sea_0054
-					sea_0052
-					sea_0057
-					sea_0061
-				}
-				region_09_sea_01_02 = {
-					sea_0055
-					sea_0058
-					sea_0070
-					sea_0071
-					sea_0073
-					sea_0074
-					sea_0082
-					sea_0065
-				}
-				region_09_sea_01_03 = {
-					sea_0069
-					sea_0075
-					sea_0079
-					sea_0081
-					sea_0080
-					sea_0085
-					sea_0086
-				}
-				region_09_sea_01_04 = {
-					sea_0078
-					sea_0088
-				}
-				region_09_sea_01_05 = {
-					wasteland_0016
-				}
-				region_09_sea_01_06 = {
-				}
-				region_09_sea_01_07 = {
-				}
-				region_09_sea_01_08 = {
-					wasteland_0020
-				}
-				region_09_sea_01_09 = {
-				}
-				region_09_sea_01_10 = {
-				}
-				region_09_sea_01_11 = {
-				}
-				region_09_sea_01_12 = {
-				}
-				region_09_sea_01_13 = {
-				}
-				region_09_sea_01_14 = {
-				}
-				region_09_sea_01_15 = {
-				}
-				region_09_sea_01_16 = {
-					wasteland_0031
-				}
-				region_09_sea_01_17 = {
-				}
-				region_09_sea_01_18 = {
-				}
-				region_09_sea_01_19 = {
-				}
-				region_09_sea_01_20 = {
-				}
-				region_09_sea_01_21 = {
-				}
-				region_09_sea_01_22 = {
-				}
-				region_09_sea_01_23 = {
-				}
-				region_09_sea_01_24 = {
-				}
-				region_09_sea_01_25 = {
-				}
-				region_09_sea_01_26 = {
-				}
-				region_09_sea_01_27 = {
-				}
-				region_09_sea_01_28 = {
-				}
-				region_09_sea_01_29 = {
-				}
-				region_09_sea_01_30 = {
-				}
-				region_09_sea_01_31 = {
-				}
-			}
-			region_09_sea_02 = {
-				region_09_sea_02_01 = {
-					sea_0083
-					sea_0087
-					sea_0089
-					sea_0094
-					sea_0098
-				}
-				region_09_sea_02_02 = {
-					sea_0106
-					sea_0108
-					sea_0117
-				}
-				region_09_sea_02_03 = {
-					wasteland_0014
-				}
-				region_09_sea_02_04 = {
-				}
-				region_09_sea_02_05 = {
-				}
-				region_09_sea_02_06 = {
-				}
-				region_09_sea_02_07 = {
-				}
-				region_09_sea_02_08 = {
-				}
-				region_09_sea_02_09 = {
-				}
-				region_09_sea_02_10 = {
-				}
-				region_09_sea_02_11 = {
-				}
-				region_09_sea_02_12 = {
-				}
-				region_09_sea_02_13 = {
-				}
-				region_09_sea_02_14 = {
-				}
-				region_09_sea_02_15 = {
-				}
-				region_09_sea_02_16 = {
-				}
-				region_09_sea_02_17 = {
-				}
-				region_09_sea_02_18 = {
-				}
-				region_09_sea_02_19 = {
-				}
-				region_09_sea_02_20 = {
-					wasteland_0066
-				}
-				region_09_sea_02_21 = {
-					wasteland_0068
-				}
-				region_09_sea_02_22 = {
-				}
-				region_09_sea_02_23 = {
-				}
-				region_09_sea_02_24 = {
-				}
-				region_09_sea_02_25 = {
-				}
-				region_09_sea_02_26 = {
-				}
-				region_09_sea_02_27 = {
-				}
-				region_09_sea_02_28 = {
-				}
-				region_09_sea_02_29 = {
-				}
-				region_09_sea_02_30 = {
-				}
-				region_09_sea_02_31 = {
-				}
-				region_09_sea_02_32 = {
-				}
-				region_09_sea_02_33 = {
-				}
-				region_09_sea_02_34 = {
-				}
-				region_09_sea_02_35 = {
-				}
-				region_09_sea_02_36 = {
-				}
-				region_09_sea_02_37 = {
-				}
-				region_09_sea_02_38 = {
-				}
-				region_09_sea_02_39 = {
-				}
-				region_09_sea_02_40 = {
-				}
-				region_09_sea_02_41 = {
-				}
-				region_09_sea_02_42 = {
-				}
-				region_09_sea_02_43 = {
-				}
-				region_09_sea_02_44 = {
-				}
-				region_09_sea_02_45 = {
-				}
-				region_09_sea_02_46 = {
-				}
-				region_09_sea_02_47 = {
-				}
-				region_09_sea_02_48 = {
-					wasteland_0118
-				}
-				region_09_sea_02_49 = {
-				}
-			}
-			region_09_sea_03 = {
-				region_09_sea_03_01 = {
-					sea_0104
-					sea_0118
-				}
-				region_09_sea_03_02 = {
-					sea_0134
-					sea_0136
-					sea_0135
-					sea_0146
-					sea_0148
-				}
-				region_09_sea_03_03 = {
-					sea_0131
-					sea_0137
-					sea_0142
-					sea_0147
-				}
-				region_09_sea_03_04 = {
-				}
-				region_09_sea_03_05 = {
-					wasteland_0083
-				}
-				region_09_sea_03_06 = {
-				}
-				region_09_sea_03_07 = {
-				}
-				region_09_sea_03_08 = {
-				}
-				region_09_sea_03_09 = {
-				}
-				region_09_sea_03_10 = {
-				}
-				region_09_sea_03_11 = {
-				}
-				region_09_sea_03_12 = {
-					wasteland_0125
-				}
-				region_09_sea_03_13 = {
-				}
-				region_09_sea_03_14 = {
-				}
-				region_09_sea_03_15 = {
-				}
-				region_09_sea_03_16 = {
-				}
-				region_09_sea_03_17 = {
-				}
-				region_09_sea_03_18 = {
-				}
-				region_09_sea_03_19 = {
-				}
-				region_09_sea_03_20 = {
-				}
-				region_09_sea_03_21 = {
-				}
-				region_09_sea_03_22 = {
-				}
-				region_09_sea_03_23 = {
-					wasteland_0140
-				}
-				region_09_sea_03_24 = {
-				}
-				region_09_sea_03_25 = {
-				}
-				region_09_sea_03_26 = {
-					wasteland_0143
-				}
-				region_09_sea_03_27 = {
-				}
-				region_09_sea_03_28 = {
-				}
-				region_09_sea_03_29 = {
-				}
-			}
-			region_09_sea_04 = {
-				region_09_sea_04_01 = {
-					sea_0120
-					sea_0130
-					sea_0128
-					sea_0138
-					sea_0140
-				}
-				region_09_sea_04_02 = {
-				}
-				region_09_sea_04_03 = {
-				}
-				region_09_sea_04_04 = {
-					wasteland_0136
-				}
-				region_09_sea_04_05 = {
-				}
-				region_09_sea_04_06 = {
-				}
-			}
-		}
-	}
-}
-
-continent_04 = {
-	subcontinent_05 = {
-		region_10 = {
-			area_19 = {
-				province_101 = {
-					loc_0467
-					loc_0493
-					loc_0526
-					loc_0554
-					loc_0564
-					loc_0611
-					wasteland_0012
-				}
-				province_117 = {
-					loc_0522
-				}
-				province_122 = {
-					loc_0541
-				}
-			}
-		}
-	}
-}
-
-ocean_continent_01 = {
-	ocean_subcontinent_01 = {
-		ocean_subcontinent_01_region = {
-			ocean_subcontinent_01_region_sea_01 = {
-				ocean_subcontinent_01_region_sea_01_01 = {
-					sea_0169
-					sea_0179
-					sea_0183
-					sea_0188
-					sea_0189
-					sea_0191
-					sea_0194
-					sea_0196
-				}
-				ocean_subcontinent_01_region_sea_01_02 = {
-					sea_0198
-					sea_0202
-					sea_0206
-					sea_0203
-					sea_0210
-					sea_0214
-					sea_0209
-					sea_0217
-				}
-				ocean_subcontinent_01_region_sea_01_03 = {
-					sea_0205
-					sea_0218
-					sea_0223
-					sea_0225
-					sea_0231
-					sea_0226
-					sea_0235
-					sea_0233
-				}
-				ocean_subcontinent_01_region_sea_01_04 = {
-					sea_0215
-					sea_0222
-					sea_0229
-					sea_0224
-					sea_0234
-					sea_0240
-					sea_0237
-					sea_0238
-				}
-				ocean_subcontinent_01_region_sea_01_05 = {
-					sea_0241
-					sea_0247
-					sea_0249
-					sea_0254
-					sea_0246
-					sea_0253
-					sea_0260
-					sea_0248
-				}
-			}
-			ocean_subcontinent_01_region_sea_02 = {
-				ocean_subcontinent_01_region_sea_02_01 = {
-					sea_0243
-					sea_0252
-					sea_0255
-					sea_0256
-					sea_0264
-					sea_0257
-					sea_0268
-					sea_0274
-				}
-				ocean_subcontinent_01_region_sea_02_02 = {
-					sea_0261
-					sea_0270
-					sea_0278
-					sea_0269
-					sea_0283
-					sea_0284
-					sea_0290
-					sea_0265
-					sea_0296
-				}
-				ocean_subcontinent_01_region_sea_02_03 = {
-					sea_0275
-					sea_0276
-					sea_0286
-					sea_0287
-					sea_0289
-					sea_0277
-					sea_0291
-					sea_0292
-				}
-				ocean_subcontinent_01_region_sea_02_04 = {
-					sea_0280
-					sea_0295
-					sea_0300
-					sea_0303
-				}
-				ocean_subcontinent_01_region_sea_02_05 = {
-					sea_0297
-					sea_0298
-					sea_0301
-				}
-			}
-		}
-	}
-}
-
-ocean_continent_02 = {
-	ocean_subcontinent_03 = {
-		ocean_subcontinent_03_region = {
-			ocean_subcontinent_03_region_sea_01 = {
-				ocean_subcontinent_03_region_sea_01_01 = {
-					sea_0067
-					sea_0068
-					sea_0076
-				}
-			}
-			ocean_subcontinent_03_region_sea_02 = {
-				ocean_subcontinent_03_region_sea_02_01 = {
-					sea_0072
-					sea_0077
-				}
-			}
-		}
-	}
-}
-
-ocean_continent_03 = {
-	ocean_subcontinent_04 = {
-		ocean_subcontinent_04_region = {
-			ocean_subcontinent_04_region_sea_01 = {
-				ocean_subcontinent_04_region_sea_01_01 = {
-					sea_0084
-				}
-			}
-			ocean_subcontinent_04_region_sea_02 = {
-				ocean_subcontinent_04_region_sea_02_01 = {
-					sea_0145
-					sea_0153
-					sea_0159
-					sea_0154
-					sea_0164
-					sea_0167
-					sea_0156
-					sea_0163
-				}
-				ocean_subcontinent_04_region_sea_02_02 = {
-					sea_0157
-					sea_0161
-					sea_0172
-					sea_0174
-					sea_0181
-					sea_0170
-					sea_0176
-					sea_0190
-				}
-				ocean_subcontinent_04_region_sea_02_03 = {
-					sea_0178
-					sea_0184
-					sea_0193
-					sea_0200
-					sea_0204
-				}
-			}
-		}
-	}
-}
-
-continent = {
-	north = {
+﻿# Generated by dev/tools/gen_definitions.py from dev/data/geography_tree.json. Do not edit by hand.
+# Provinces are empty until their locations are drawn; comments list the locations known from the reference map.
+the_continent = {
+	north_sub_continent = {
 		the_north_region = {
-			poviss_area = {
-				poviss_lowlands_province
-				poviss_mountains_province
-				poviss_river_province
-				poviss_marches_province
-				Narok = {
-					inis_porhoet
-					narok_west_cost
-					narok_toina_source
-					Rakverelin
-					narok_horn
-					narok_flatland
-				}
-				Poviss_province = {
-					Tridam
-					Proviss_flatland
-					Proviss_midterr
-					Aedd_gynvael
-				}
-				proviss_dragon_mountains = {
-					Western_Mountain_Range
-					proviss_dm
-				}
-			}
 			kovir_area = {
-				Velhad = {
-					Lan_Exeter
-					Targo_cost
-					Velhad_west
-					Velhad_north
-					Velhad_Mountain_Branch
-					Exeter_field
+				narok_province = { # narok toina_source aedd_gynvael rakverelin
 				}
-				Talgar = {
-					Pont_Vanis
-					Talgar_point
-					Talgar_flat
+				poviss_province = { # poviss velhad velhad_west
 				}
-				kovir_dragon_mountains = {
-					North_Kovir_dragon_mountains
-					Kovir_Mountain_Range
+				tridam_province = { # tridam targo
 				}
-			}
-			hengfors_area = {
-				Creyden = {
-					Tancarville
-					Creyden_town
-					creyden_flat
-					Creyden_forest
-					Creyden_Brea_Bank
+				lan_exeter_province = { # lan_exeter talgar tancarville yspaden
 				}
-				Melleore = {
-					Creigiau
-					Malleore_town
-					Malleore_forest
-					Malleore_Corridor
+				pont_vanis_province = { # pont_vanis
 				}
-				Barefield = {
-					Barefield_Town
-					Chiava_flat
-					Braa_flat
-					Barefield_corridor
+				creyden_province = { # creyden kovir_marches
 				}
-				hengfors_dragon_mountains = {
-					Malleore_mountain
-					Greate_kestrel
+				inis_porhoet_province = { # inis_porhoet
+				}
+				kovir_western_mountains_province = { # western_mountain_range
+				}
+				dragon_mountains_west_province = { # dragon_mountains_west
+				}
+				dragon_mountains_kovir_province = { # dragon_mountains_kovir
 				}
 			}
-			dragon_mountains_area = {
-				Western_dragon_mountains = {
-					Western_Mountain_Range
+			hengfors_league_area = {
+				hengfors_province = { # hengfors caingorn crinfrid
+				}
+				malleore_province = { # malleore creigiau great_kestrel
+				}
+				barefield_province = { # barefield braa chiava
+				}
+				kestrel_mountains_province = { # kestrel_mountains
+				}
+				arcsea_province = { # arcsea luton
+				}
+				yamurlak_province = { # yamurlak jamurlak blaviken
+				}
+				dragon_mountains_central_province = { # dragon_mountains_central
 				}
 			}
-			redania_area
-			novigrad_area
-			kaedwen_area
-			blue_mountains_area
-			north_pontar_area
+			kaedwen_area = {
+				ard_carraigh_province = { # ard_carraigh vattweir daevon leyda
+				}
+				shaerrawedd_province = { # shaerrawedd beeches
+				}
+				kaer_morhen_province = { # kaer_morhen ravine_of_the_hydra
+				}
+				ban_glean_province = { # ban_glean
+				}
+				ban_ard_province = { # ban_ard loc_muinne est_haemlet
+				}
+				kalkar_province = { # kalkar tiel
+				}
+				kaedwen_dragon_foothills_province = { # kaedwen_dragon_foothills
+				}
+				blue_mountains_north_province = { # blue_mountains_north
+				}
+				blue_mountains_kaedwen_province = { # blue_mountains_kaedwen
+				}
+				dragon_mountains_kaedwen_province = { # dragon_mountains_kaedwen
+				}
+			}
+			redania_area = {
+				tretogor_province = { # tretogor coppertown duppa
+				}
+				novigrad_province = { # novigrad temple_isle novigrad_hinterland
+				}
+				oxenfurt_province = { # oxenfurt foam rinde devils_ford
+				}
+				roggeveen_province = { # roggeveen guamez denesle zgraggen
+				}
+				baldhorn_province = { # baldhorn pindal knotgrass_meadow
+				}
+				drakenborg_province = { # drakenborg murivel egremont
+				}
+				gelibol_province = { # gelibol esteken_manor mirt montecalvo
+				}
+				redanian_forests_province = { # redanian_forests
+				}
+			}
 		}
 		the_northern_kingdoms_region = {
-			temeria_area
-			lyria_area
-			rivia_area
-			aedirn_area
-			dol_blathanna_area
-			mahakam_area
-			brokilon_area
-			verden_area
-			kerack_area
-			cidaris_area
-			brugge_area
-			yaruga_valley_area
-			skellige_area
-			isle_of_mists_area
+			temeria_area = {
+				vizima_province = { # vizima white_orchard burdorff carreras
+				}
+				zavada_province = { # zavada old_bottoms cleves
+				}
+				mortara_province = { # mortara brenna magena
+				}
+				armeria_province = { # armeria kazwan ina
+				}
+				macibor_province = { # macibor sodden_hill keil_fort
+				}
+				murky_waters_province = { # murky_waters napeus vorune
+				}
+				jay_forest_province = { # jay_forest
+				}
+				ellander_province = { # ellander moen dorndal
+				}
+				houtborg_province = { # houtborg white_bridge temple_of_melitele
+				}
+				flotsam_province = { # flotsam
+				}
+				la_valette_province = { # la_valette pontaria windleg
+				}
+				findetann_province = { # findetann chippira tegmond
+				}
+				velen_province = { # velen gors_velen crows_perch
+				}
+				acorn_bay_province = { # acorn_bay dorian anchor
+				}
+				thanedd_island_province = { # thanedd_island
+				}
+				kissberg_province = { # kissberg petelsteun tukai_hills
+				}
+				brugge_province = { # brugge vidort carcano
+				}
+				burnt_stump_province = { # burnt_stump owl_hills kernow dillingen
+				}
+				turlough_hills_province = { # turlough_hills
+				}
+				mahakam_province = { # mahakam mount_carbon
+				}
+				pass_of_klamat_province = { # pass_of_klamat angren ysgith
+				}
+				caed_dhu_province = { # caed_dhu groenwald_forest
+				}
+			}
+			aedirn_area = {
+				vengerberg_province = { # vengerberg aldersberg gulet
+				}
+				hoshberg_province = { # hoshberg gwendeith
+				}
+				eysenlaan_province = { # eysenlaan asheberg
+				}
+				vergen_province = { # vergen hagge
+				}
+				upper_aedirn_province = { # upper_aedirn dol_angra
+				}
+				dol_blathanna_province = { # dol_blathanna upper_posada lower_posada
+				}
+				ban_blathanna_province = { # ban_blathanna derg aen_dal
+				}
+				lyria_province = { # lyria ratsburg spalla
+				}
+				rivia_province = { # rivia dillmoor scala
+				}
+				blue_mountains_aedirn_province = { # blue_mountains_aedirn
+				}
+				blue_mountains_dol_blathanna_province = { # blue_mountains_dol_blathanna
+				}
+			}
+			coast_kingdoms_area = {
+				cidaris_province = { # cidaris bremervoord roggeveen_cidaris
+				}
+				vole_province = { # vole ravelin vartburg
+				}
+				little_marsh_province = { # little_marsh caelf hirundum adalatte
+				}
+				kerack_province = { # kerack tiberghien ansegis
+				}
+				verden_province = { # verden hamm nastrog
+				}
+				rozrog_province = { # rozrog bodrog
+				}
+				brokilon_province = { # brokilon duen_canell
+				}
+				craag_an_province = { # craag_an col_serrat
+				}
+				ard_skellig_province = { # ard_skellig
+				}
+				an_skellig_province = { # an_skellig
+				}
+				spikeroog_province = { # spikeroog
+				}
+				hindarsfjall_province = { # hindarsfjall
+				}
+				undvik_province = { # undvik
+				}
+				faroe_province = { # faroe
+				}
+				isle_of_mists_province = { # isle_of_mists
+				}
+			}
 		}
 	}
-	south = {
+	south_sub_continent = {
 		the_amell_marches_region = {
-			cintra_area
-			amell_mountains_area
-			nazair_area
-			mag_turga_area
-			toussaint_area
-			sylte_north_area
+			cintra_area = {
+				cintra_province = { # cintra coldwater smallton
+				}
+				hochebuz_province = { # hochebuz ortagor tigg
+				}
+				strept_province = { # strept marnadal
+				}
+				attre_province = { # attre
+				}
+				marnadal_stairs_province = { # marnadal_stairs
+				}
+				armush_mountains_province = { # armush_mountains
+				}
+			}
+			yelena_area = {
+				nazair_province = { # nazair yelena
+				}
+				rhys_rhun_province = { # rhys_rhun lake_muredach
+				}
+				assengard_province = { # assengard neunreuth
+				}
+				mag_turga_province = { # mag_turga caravista sudduth
+				}
+				tor_zireael_province = { # tor_zireael tarn_mira mil_trachta
+				}
+				mag_deira_province = { # mag_deira
+				}
+			}
+			gorgon_area = {
+				riverdell_province = { # riverdell kagen lac_mondulim
+				}
+				riedbrune_province = { # riedbrune dol_angra_marches slopes
+				}
+				amell_range_province = { # amell_range
+				}
+				mount_gorgon_province = { # mount_gorgon belhaven
+				}
+				vedette_province = { # vedette fomerol
+				}
+				tir_tochair_north_province = { # tir_tochair_north solveiga_gate
+				}
+				beauclair_province = { # beauclair corvo castel_ravello
+				}
+				fox_hollow_province = { # fox_hollow malheur_pass sansretour_pass
+				}
+				tir_tochair_toussaint_province = { # tir_tochair_toussaint
+				}
+			}
 		}
 		the_alba_region = {
-			nilfgaard_area
-			metinna_area
-			maecht_area
-			geso_area
-			ebbing_area
-			gemmera_area
-			etolia_area
-			vicovaro_area
-			southern_coast_area
+			velda_valley_area = {
+				metinna_province = { # metinna forgeron tegamo
+				}
+				lete_province = { # lete unicorn
+				}
+				claremont_province = { # claremont fano
+				}
+				ebbing_province = { # ebbing dun_dare
+				}
+				tonnerre_province = { # tonnerre arete
+				}
+				salm_province = { # salm stygga_castle
+				}
+			}
+			maecht_area = {
+				maecht_province = { # maecht dudno im_lebar
+				}
+				malhoun_province = { # malhoun jealousy rocayne
+				}
+				thurn_province = { # thurn loredo
+				}
+				geso_province = { # geso amarillo druigh
+				}
+				tyffi_province = { # tyffi fen_aspra glyswen
+				}
+				sarda_province = { # sarda new_forge
+				}
+				mount_hnat_province = { # mount_hnat
+				}
+				tir_tochair_geso_province = { # tir_tochair_geso
+				}
+			}
+			etolian_plain_area = {
+				gemmera_province = { # gemmera daerlan
+				}
+				dyffra_province = { # dyffra darn_dyffra
+				}
+				etolia_province = { # etolia eiddon
+				}
+				karkhiv_province = { # karkhiv tower_of_the_winds
+				}
+				baccala_province = { # baccala
+				}
+				vicovaro_province = { # vicovaro ymlac
+				}
+				loc_grim_province = { # loc_grim darn_ymlac
+				}
+				tir_tochair_south_province = { # tir_tochair_south
+				}
+			}
+			nilfgaard_area = {
+				nilfgaard_province = { # nilfgaard castel_graupian lower_alba
+				}
+				tarnhann_province = { # tarnhann winneburg
+				}
+				viroleda_province = { # viroleda rowan
+				}
+				darn_rowan_province = { # darn_rowan ruach darn_ruach
+				}
+			}
 		}
 	}
 }

@@ -9,7 +9,7 @@ Status: draft v0.2, Dec 22, 2026 (v0.1 Dec 19). Builds on doc 08 (map and provin
 | Level | EU5 key suffix | Example | Target count |
 |---|---|---|---|
 | Continent | `continent` | `the_continent` | 1 |
-| Sub-continent | `sub_continent` | `north`, `south` | 2 |
+| Sub-continent | `sub_continent` | `north_sub_continent`, `south_sub_continent` | 2 |
 | Region | `_region` | `the_north_region` | 4 |
 | Area | `_area` | `temeria_area` | **14** |
 | Province (province_definition) | `_province` | `vizima_province` | **130** (tree in section 2) |
@@ -20,6 +20,8 @@ Rules: keys are lower-case with underscores; a location key is the place's name 
 Province count follows the tree in section 2 (130 provinces). The earlier budget of 331 (The North 85, The Northern Kingdoms 110, The Amell Marches 40, The Alba 96) came from the generated test map and no longer applies.
 
 ## 2. The tree
+
+Machine-readable copy: `dev/data/geography_tree.json`. `dev/tools/gen_definitions.py` turns it into `definitions.txt` (provinces empty, known locations as comments). Edit the JSON, not the generated file.
 
 One tree for the whole Continent, built from the reference map `map-3.webp` (Nolan Kotulan, "The Continent"), the **source of truth** for geopolitics `[map]`. Already drawn provinces in `locations.png` are ignored; they are redrawn to match this tree.
 
