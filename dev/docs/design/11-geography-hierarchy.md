@@ -38,20 +38,96 @@ Full form down to locations (example for the first area; the same shape for ever
 ```
 the_continent
 ├── north (sub-continent, north of the Yaruga)
-│   ├── the_north_region
-│   │   ├── kovir_area
-│   │   │   ├── narok_province
-│   │   │   │   ├── narok_flatland        (location, painted)
-│   │   │   │   ├── narok_horn            (location, painted)
-│   │   │   │   └── narok_west_cost       (location, painted)
-│   │   │   ├── lan_exeter_province
-│   │   │   │   ├── lan_exeter            (location, painted, capital)
-│   │   │   │   └── exeter_field          (location, painted)
-│   │   │   └── tridam_province
-│   │   │       └── tridam                (location, painted)
-│   │   ├── poviss_area
-│   │   ├── hengfors_area
-│   │   └── ...
+│   ├── the_north_region (85)
+│   │	├── kovir_area (10)
+│   │	│   ├── narok *
+│   │	│   ├── lan_exeter *
+│   │	│   ├── tridam *
+│   │	│   ├── targo_coast *
+│   │	│   ├── aedd_gynvael *
+│   │	│   ├── rakverelin *
+│   │	│   ├── kovir_coast
+│   │	│   ├── kovir_fjords
+│   │	│   ├── kovir_pass
+│   │	│   └── kovir_highlands
+│   │	├── poviss_area (8)
+│   │	│   ├── poviss_lowlands
+│   │	│   ├── poviss_mountains
+│   │	│   ├── poviss_river
+│   │	│   ├── poviss_marches
+│   │	│   ├── poviss_midlands *
+│   │	│   ├── velhad_north *
+│   │	│   ├── velhad_west *
+│   │	│   └── velhad_mountains *
+│   │	├── hengfors_area (5)
+│   │	│   ├── hengfors
+│   │	│   ├── hengfors_valleys
+│   │	│   ├── hengfors_lake
+│   │	│   ├── hengfors_4 [F]
+│   │	│   └── hengfors_5 [F]
+│   │	├── creyden_area (8)
+│   │	│   ├── creyden *
+│   │	│   ├── malleore *
+│   │	│   ├── barefield *
+│   │	│   ├── talgar *
+│   │	│   ├── tancarville *
+│   │	│   ├── chiava *
+│   │	│   ├── braa *
+│   │	│   └── great_kestrel *
+│   │	├── dragon_mountains_area (10)
+│   │	│   ├── dragon_peaks_north
+│   │	│   ├── dragon_peaks_west
+│   │	│   ├── dragon_pass
+│   │	│   ├── dragon_foothills
+│   │	│   ├── kovir_mountain_range *
+│   │	│   ├── north_dragon_mountains *
+│   │	│   ├── dragon_mountains_7 [F]
+│   │	│   ├── dragon_mountains_8 [F]
+│   │	│   ├── dragon_mountains_9 [F]
+│   │	│   └── dragon_mountains_10 [F]
+│   │	├── redania_area (12)
+│   │	│   ├── tretogor
+│   │	│   ├── oxenfurt
+│   │	│   ├── rinde
+│   │	│   ├── redanian_pontar
+│   │	│   ├── redanian_coast
+│   │	│   ├── redanian_forests
+│   │	│   ├── redanian_marches
+│   │	│   ├── redanian_plains
+│   │	│   ├── redania_9 [F]
+│   │	│   ├── redania_10 [F]
+│   │	│   ├── redania_11 [F]
+│   │	│   └── redania_12 [F]
+│   │	├── novigrad_area (4)
+│   │	│   ├── novigrad
+│   │	│   ├── novigrad_hinterland
+│   │	│   ├── novigrad_harbour
+│   │	│   └── novigrad_4 [F]
+│   │	├── kaedwen_area (12)
+│   │	│   ├── ard_carraigh
+│   │	│   ├── kaer_morhen
+│   │	│   ├── kaedwen_highlands
+│   │	│   ├── kaedwen_plains
+│   │	│   ├── kaedwen_foothills
+│   │	│   ├── kaedwen_border
+│   │	│   ├── kaedwen_northern
+│   │	│   ├── kaedwen_8 [F]
+│   │	│   ├── kaedwen_9 [F]
+│   │	│   ├── kaedwen_10 [F]
+│   │	│   ├── kaedwen_11 [F]
+│   │	│   └── kaedwen_12 [F]
+│   │	├── blue_mountains_area (6)
+│   │	│   ├── blue_mountains_north
+│   │	│   ├── blue_mountains_south
+│   │	│   ├── blue_pass
+│   │	│   ├── blue_mountains_4 [F]
+│   │	│   ├── blue_mountains_5 [F]
+│   │	│   └── blue_mountains_6 [F]
+│   │	└── north_pontar_area (10)
+│   │		├── north_pontar_1 [F]
+│   │		├── north_pontar_2 [F]
+│   │		├── ...
+│   │		└── north_pontar_10 [F]
 │   └── the_northern_kingdoms_region
 │       └── ...
 └── south (sub-continent, south of the Yaruga)
@@ -77,99 +153,6 @@ Location keys in the drawn map still mix cases (`Lan_Exeter`, `creyden_flat`); t
 ### 3.1 Full tree of the_north_region (85 provinces)
 
 Down to provinces only. Names are keys without the `_province` suffix to keep the lines short. `*` = name taken from the drawn map (`locations.png`), `[F]` = filler province named by pattern `<area>_N`, to be renamed when the map is finished. Confidence of the area grouping is in section 3. This table sets the per-area counts and replaces the rough ones above; the sum is **85**.
-
-```
-the_north_region (85)
-├── kovir_area (10)
-│   ├── narok *
-│   ├── lan_exeter *            (capital)
-│   ├── tridam *
-│   ├── targo_coast *
-│   ├── aedd_gynvael *
-│   ├── rakverelin *
-│   ├── kovir_coast
-│   ├── kovir_fjords
-│   ├── kovir_pass
-│   └── kovir_highlands
-├── poviss_area (8)
-│   ├── poviss_lowlands
-│   ├── poviss_mountains
-│   ├── poviss_river
-│   ├── poviss_marches
-│   ├── poviss_midlands *
-│   ├── velhad_north *
-│   ├── velhad_west *
-│   └── velhad_mountains *
-├── hengfors_area (5)
-│   ├── hengfors
-│   ├── hengfors_valleys
-│   ├── hengfors_lake
-│   ├── hengfors_4 [F]
-│   └── hengfors_5 [F]
-├── creyden_area (8)            (drawn names, area grouping L)
-│   ├── creyden *
-│   ├── malleore *
-│   ├── barefield *
-│   ├── talgar *
-│   ├── tancarville *
-│   ├── chiava *
-│   ├── braa *
-│   └── great_kestrel *
-├── dragon_mountains_area (10)
-│   ├── dragon_peaks_north
-│   ├── dragon_peaks_west
-│   ├── dragon_pass
-│   ├── dragon_foothills
-│   ├── kovir_mountain_range *
-│   ├── north_dragon_mountains *
-│   ├── dragon_mountains_7 [F]
-│   ├── dragon_mountains_8 [F]
-│   ├── dragon_mountains_9 [F]
-│   └── dragon_mountains_10 [F]
-├── redania_area (12)
-│   ├── tretogor                (capital)
-│   ├── oxenfurt
-│   ├── rinde
-│   ├── redanian_pontar
-│   ├── redanian_coast
-│   ├── redanian_forests
-│   ├── redanian_marches
-│   ├── redanian_plains
-│   ├── redania_9 [F]
-│   ├── redania_10 [F]
-│   ├── redania_11 [F]
-│   └── redania_12 [F]
-├── novigrad_area (4)
-│   ├── novigrad                (city, Temple Isle)
-│   ├── novigrad_hinterland
-│   ├── novigrad_harbour
-│   └── novigrad_4 [F]
-├── kaedwen_area (12)
-│   ├── ard_carraigh            (capital)
-│   ├── kaer_morhen
-│   ├── kaedwen_highlands
-│   ├── kaedwen_plains
-│   ├── kaedwen_foothills
-│   ├── kaedwen_border
-│   ├── kaedwen_northern
-│   ├── kaedwen_8 [F]
-│   ├── kaedwen_9 [F]
-│   ├── kaedwen_10 [F]
-│   ├── kaedwen_11 [F]
-│   └── kaedwen_12 [F]
-├── blue_mountains_area (6)
-│   ├── blue_mountains_north
-│   ├── blue_mountains_south
-│   ├── blue_pass
-│   ├── blue_mountains_4 [F]
-│   ├── blue_mountains_5 [F]
-│   └── blue_mountains_6 [F]
-└── north_pontar_area (10)
-    ├── north_pontar_1 [F]
-    ├── north_pontar_2 [F]
-    ├── ...
-    └── north_pontar_10 [F]
-```
 
 Counts: Kovir 10, Poviss 8, Hengfors 5, Creyden 8, Dragon Mountains 10, Redania 12, Novigrad 4, Kaedwen 12, Blue Mountains 6, North Pontar 10 = **85**. Named (canon or drawn-map names): **56**; filler `[F]`: **29** (all ten `north_pontar_*` and 19 in other areas).
 
