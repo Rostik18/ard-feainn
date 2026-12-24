@@ -1191,3 +1191,6 @@ dol_blathanna_east_blue_mountains_loc = { topography = flatland vegetation = gra
 liria_blue_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
 great_sea_middle_waters_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
 greate_sea_wastland_07 = { topography = flatland vegetation = grasslands climate = tropical }
+brokilon_forest_south_loc = { topography = flatland vegetation = grasslands climate = tropical }
+coast_kingdoms_coast_sea_02 = { topography = flatland vegetation = grasslands climate = tropical }
+pont_vanis_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }

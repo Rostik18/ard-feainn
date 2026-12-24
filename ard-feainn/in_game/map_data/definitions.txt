@@ -68,6 +68,7 @@ the_continent = {
 					sea_0033
 					loc_0269
 					yspaden_bay
+					pont_vanis_sea_loc_01
 				}
 				gulf_of_praxeda_waters_1_province = {
 					sea_0053
@@ -438,6 +439,7 @@ the_continent = {
 					loc_0560
 					loc_0550
 					loc_0583
+					brokilon_forest_south_loc
 				}
 				west_skellige_province = {
 					loc_0637
@@ -479,6 +481,7 @@ the_continent = {
 					coast_kingdoms_coast_sea_3
 					sea_0103
 					new_sea_loc_1
+					coast_kingdoms_coast_sea_02
 				}
 				west_skellige_sea_province = {
 					mists_sea_2

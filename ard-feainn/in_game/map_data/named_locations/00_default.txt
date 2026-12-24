@@ -1191,3 +1191,6 @@ dol_blathanna_east_blue_mountains_loc = 6e8ab9
 liria_blue_mountains_loc = 2aa75a
 great_sea_middle_waters_sea_loc_01 = f68bee
 greate_sea_wastland_07 = 18a0aa
+brokilon_forest_south_loc = 23720d
+coast_kingdoms_coast_sea_02 = 8708f8
+pont_vanis_sea_loc_01 = 27458b

@@ -321,6 +321,36 @@ sea_zones = {
 	greate_sea_wastland_06
 	great_sea_middle_waters_sea_loc_01
 	greate_sea_wastland_07
+	sea_0098
+	sea_0120
+	sea_0285
+	roggeven_sea_01
+	roggeveen_sea_loc
+	coast_kingdoms_coast_sea_1
+	coast_kingdoms_coast_sea_3
+	coast_kingdoms_coast_sea_02
+	pont_vanis_sea_loc_01
+	pont_vanis_sea_1
+	north_sea_waters_sea_0013
+	north_sea_waters_3_sea_1
+	nsea_0001
+	great_sea_north_waters_sea_loc_1122
+	great_sea_north_waters_sea_loc_002
+	greate_sea_wastland_04
+	mists_sea_4
+	mists_sea_3
+	d_sea_0012
+	d_sea_01488
+	faroe_sea_3
+	faroe_sea_2
+	faroe_sea_1
+	mists_sea_brg
+	loc_0509
+	faroe_sea_4
+	faroe_sea_5
+	kaer_trolde_harbor_sea_loc
+	kaer_trolde_way_sea_loc
+	north_skellige_sea_rock_loc_01
 }
 
 impassable_mountains = {
@@ -537,6 +567,7 @@ impassable_mountains = {
 	upper_aedirn_blue_mountains_loc
 	dol_blathanna_east_blue_mountains_loc
 	liria_blue_mountains_loc
+	brokilon_forest_south_loc
 }
 
 lakes = { }
