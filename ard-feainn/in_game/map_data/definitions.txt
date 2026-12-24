@@ -1,4 +1,4 @@
-the_continent = {
+﻿the_continent = {
 	north_sub_continent = {
 		the_north_region = {
 			kovir_area = {
@@ -75,7 +75,6 @@ the_continent = {
 					sea_0016
 					sea_0019
 					sea_0041
-					sea_0038
 					sea_0050
 					sea_0025
 					hengfors_sea
@@ -171,8 +170,6 @@ the_continent = {
 					ban_glean_blue_mountains_loc
 				}
 				blue_mountains_kaedwen_province = {
-					north_blue_mountain_loc_01
-					loc_0179
 				}
 				gwenllech_lixela_province = {
 					loc_0203
@@ -231,8 +228,6 @@ the_continent = {
 				redania_coast_1_province = {
 					sea_0034
 					sea_0040
-					sea_0044
-					sea_0054
 					buina_bay
 				}
 				redania_coast_2_province = {
@@ -240,7 +235,6 @@ the_continent = {
 					sea_0065
 					sea_0069
 					pontar_delta
-					sea_0052
 					roggeven_sea_01
 				}
 			}
@@ -398,7 +392,6 @@ the_continent = {
 					loc_0522
 				}
 				blue_mountains_aedirn_province = {
-					wasteland_0010
 				}
 			}
 			coast_kingdoms_area = {
@@ -538,7 +531,6 @@ the_continent = {
 			cintra_area = {
 				cintra_province = {
 					cintra_islands_loc
-					loc_0696
 					cintra_loc
 					loc_0735
 					loc_0730
@@ -751,7 +743,6 @@ the_continent = {
 					loc_0922
 					loc_0933
 					loc_0951
-					wasteland_0156
 					claremont_mountain_loc
 				}
 				ebbing_province = {
@@ -973,7 +964,6 @@ great_sea_continent = {
 					sea_0062
 					sea_0059
 					sea_0058
-					sea_0070
 					sea_0073
 					sea_0068
 					sea_0067
@@ -982,7 +972,6 @@ great_sea_continent = {
 					sea_0061
 					sea_0055
 					sea_0071
-					sea_0074
 					sea_0082
 					sea_0078
 					sea_0076
@@ -992,11 +981,8 @@ great_sea_continent = {
 					sea_0077
 					sea_0072
 					sea_0089
-					sea_0094
 					sea_0083
 					sea_0108
-					sea_0106
-					north_sea_waters_3_sea_1
 					greate_sea_wastland_02
 					sea_0084
 					sea_0085
@@ -1022,12 +1008,8 @@ great_sea_continent = {
 					great_sea_north_waters_sea_loc_1122
 				}
 				great_sea_north_waters_2_province = {
-					sea_0117
-					sea_0128
-					sea_0134
 				}
 				great_sea_north_waters_3_province = {
-					sea_0130
 					sea_0138
 					sea_0145
 					sea_0153
@@ -1041,7 +1023,6 @@ great_sea_continent = {
 				}
 				great_sea_north_waters_4_province = {
 					sea_0135
-					sea_0147
 					sea_0157
 					sea_0161
 					great_sea_north_waters_sea_001
@@ -1174,7 +1155,6 @@ great_sea_continent = {
 					sea_0252
 					sea_0255
 					sea_0256
-					sea_0264
 					sea_0268
 					greate_sea_wastland_04
 					great_sea_south_waters_loc_0110

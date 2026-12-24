@@ -39,13 +39,11 @@ sea_zones = {
 	sea_0035
 	sea_0036
 	sea_0037
-	sea_0038
 	sea_0039
 	sea_0040
 	sea_0041
 	sea_0042
 	sea_0043
-	sea_0044
 	sea_0045
 	sea_0046
 	sea_0047
@@ -53,9 +51,7 @@ sea_zones = {
 	sea_0049
 	sea_0050
 	sea_0051
-	sea_0052
 	sea_0053
-	sea_0054
 	sea_0055
 	sea_0056
 	sea_0057
@@ -71,11 +67,9 @@ sea_zones = {
 	sea_0067
 	sea_0068
 	sea_0069
-	sea_0070
 	sea_0071
 	sea_0072
 	sea_0073
-	sea_0074
 	sea_0075
 	sea_0076
 	sea_0077
@@ -91,18 +85,12 @@ sea_zones = {
 	sea_0087
 	sea_0088
 	sea_0089
-	sea_0094
 	sea_0104
-	sea_0106
 	sea_0108
-	sea_0117
 	sea_0118
 	sea_0119
-	sea_0128
-	sea_0130
 	sea_0131
 	sea_0132
-	sea_0134
 	sea_0135
 	sea_0136
 	sea_0137
@@ -113,9 +101,7 @@ sea_zones = {
 	sea_0144
 	sea_0145
 	sea_0146
-	sea_0147
 	sea_0148
-	sea_0149
 	sea_0150
 	sea_0151
 	sea_0152
@@ -230,7 +216,6 @@ sea_zones = {
 	sea_0261
 	sea_0262
 	sea_0263
-	sea_0264
 	sea_0265
 	sea_0266
 	sea_0267
@@ -321,9 +306,6 @@ sea_zones = {
 	greate_sea_wastland_06
 	great_sea_middle_waters_sea_loc_01
 	greate_sea_wastland_07
-	sea_0098
-	sea_0120
-	sea_0285
 	roggeven_sea_01
 	roggeveen_sea_loc
 	coast_kingdoms_coast_sea_1
@@ -332,7 +314,6 @@ sea_zones = {
 	pont_vanis_sea_loc_01
 	pont_vanis_sea_1
 	north_sea_waters_sea_0013
-	north_sea_waters_3_sea_1
 	nsea_0001
 	great_sea_north_waters_sea_loc_1122
 	great_sea_north_waters_sea_loc_002
@@ -354,22 +335,17 @@ sea_zones = {
 }
 
 impassable_mountains = {
-	wasteland_0001
 	wasteland_0002
 	wasteland_0003
-	wasteland_0004
 	wasteland_0005
 	wasteland_0006
 	wasteland_0007
 	wasteland_0008
 	wasteland_0009
-	wasteland_0010
 	wasteland_0011
 	wasteland_0012
 	wasteland_0013
-	wasteland_0014
 	wasteland_0015
-	wasteland_0016
 	wasteland_0017
 	wasteland_0018
 	wasteland_0019
@@ -419,9 +395,7 @@ impassable_mountains = {
 	wasteland_0063
 	wasteland_0064
 	wasteland_0065
-	wasteland_0066
 	wasteland_0067
-	wasteland_0068
 	wasteland_0069
 	wasteland_0070
 	wasteland_0071
@@ -453,12 +427,10 @@ impassable_mountains = {
 	wasteland_0097
 	wasteland_0098
 	wasteland_0099
-	wasteland_0100
 	wasteland_0101
 	wasteland_0102
 	wasteland_0103
 	wasteland_0104
-	wasteland_0105
 	wasteland_0106
 	wasteland_0107
 	wasteland_0108
@@ -471,29 +443,24 @@ impassable_mountains = {
 	wasteland_0115
 	wasteland_0116
 	wasteland_0117
-	wasteland_0118
 	wasteland_0119
 	wasteland_0120
 	wasteland_0121
 	wasteland_0122
 	wasteland_0123
 	wasteland_0124
-	wasteland_0125
 	wasteland_0126
 	wasteland_0127
 	wasteland_0128
-	wasteland_0129
 	wasteland_0130
 	wasteland_0131
 	wasteland_0132
 	wasteland_0133
 	wasteland_0134
 	wasteland_0135
-	wasteland_0136
 	wasteland_0137
 	wasteland_0138
 	wasteland_0139
-	wasteland_0140
 	wasteland_0141
 	wasteland_0142
 	wasteland_0143
@@ -508,21 +475,15 @@ impassable_mountains = {
 	wasteland_0152
 	wasteland_0153
 	wasteland_0154
-	wasteland_0155
-	wasteland_0157
 	wasteland_0158
 	wasteland_0159
-	wasteland_0160
 	Western_Mountain_Range
 	Kovir_Mountain_Range
 	North_Kovir_dragon_mountains
 	proviss_dm
-	Malleore_mountain
 	hengfors_dragon_mountains
 	Greate_kestrel
 	kestrel_three_peaks
-	loc_0179
-	north_blue_mountain_loc_01
 	loc_0254
 	barefield_mountains_shield
 	east_kestrel_mountains
