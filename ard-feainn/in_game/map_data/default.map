@@ -268,6 +268,59 @@ sea_zones = {
 	sea_0301
 	sea_0302
 	sea_0303
+	hengfors_sea
+	yspaden_bay
+	loc_0269
+	buina_bay
+	blue_sea_1
+	pontar_delta
+	far_sea_1
+	mists_sea_1
+	mists_sea_2
+	sea_0102
+	sea_0101
+	sea_0103
+	great_sea_north_waters_sea_001
+	greate_sea_wastland_01
+	spikeroog_sea_loc_01
+	spikeroog_sea_loc_02
+	spikeroog_sea_loc_03
+	undvik_sea_loc_01
+	undvik_sea_loc_02
+	undvik_sea_loc_03
+	elverum_sea_loc_01
+	fyresdal_harbor_sea_loc
+	hindarfsjall_sea_loc_02
+	hindarfsjall_sea_loc_01
+	redgrill_sea_loc_01
+	undvik_sea_loc_04
+	hindarfsjall_sea_loc_03
+	hindarfsjall_sea_loc_04
+	an_skellig_sea_loc_02
+	skellige_free_sea_loc_01
+	an_skellig_sea_loc_01
+	an_skellig_sea_rocks_loc_01
+	an_skellig_sea_rocks_loc_02
+	north_skellige_sea_rock_loc_02
+	verden_sea_corridor_loc_01
+	verden_sea_corridor_loc_02
+	cintra_sea_loc_01
+	cintra_sea_loc_02
+	cintra_sea_loc_03
+	cintra_sea_loc_04
+	cintra_sea_loc_05
+	new_sea_loc_1
+	yaruga_delta_sea_loc
+	etolian_wind_sea_loc
+	alba_delta_sea_loc
+	nilfgaard_sea_loc_01
+	great_sea_south_waters_loc_0110
+	greate_sea_wastland_05
+	greate_sea_wastland_02
+	greate_sea_wastland_03
+	greate_sea_wastland_06
+	great_sea_middle_waters_sea_loc_01
+	greate_sea_wastland_07
 }
 
 impassable_mountains = {
@@ -426,7 +479,6 @@ impassable_mountains = {
 	wasteland_0153
 	wasteland_0154
 	wasteland_0155
-	wasteland_0156
 	wasteland_0157
 	wasteland_0158
 	wasteland_0159
@@ -437,6 +489,54 @@ impassable_mountains = {
 	proviss_dm
 	Malleore_mountain
 	hengfors_dragon_mountains
+	Greate_kestrel
+	kestrel_three_peaks
+	loc_0179
+	north_blue_mountain_loc_01
+	loc_0254
+	barefield_mountains_shield
+	east_kestrel_mountains
+	carbon_mt_loc
+	carbon_south_east_loc
+	carreras_eysenlaan_pass_loc
+	loc_0471
+	loc_0374
+	loc_0532
+	east_skellige_rock_island_01
+	south_amell_mountains_loc
+	stept_south_amell_mountains_loc
+	slopes_amell_mountains_loc
+	central_amell_mountains_range_loc
+	north_west_amell_mountains_loc
+	solveiga_south_blue_mountains_loc
+	elskerderg_mountains_loc
+	tir_tochair_south_mountains_loc_01
+	vedette_tir_tochair_mountains_loc
+	dol_blathanna_blue_mounth_range_loc
+	north_korath_desert_loc
+	mid_korath_desert_loc
+	tir_tochair_sylte_source_loc
+	stugga_mountains_loc
+	sarda_tir_tochair_mountain_loc
+	glyswen_north_tir_tochair_mounth_loc
+	glyswen_south_tir_tochair_mounth_loc
+	mt_anur_loc
+	magne_tir_tochair_moutain_range_loc
+	vicovaro_tir_torchain_mounth_loc
+	south_rowan_tir_tochair_mountain_loc
+	north_rowan_tir_tochair_mountain_loc
+	loc_1163
+	poviss_dragon_mountains_loc
+	malleore_north_dragon_mountains_loc
+	barefield_dragon_mountains_loc
+	kaedwen_west_dragon_mountains_loc
+	kaedwen_north_east_dragon_mountains_loc
+	ban_glean_blue_mountains_loc
+	shaerrawedd_blue_mountains_loc
+	kaer_morhem_blue_mountains_loc
+	upper_aedirn_blue_mountains_loc
+	dol_blathanna_east_blue_mountains_loc
+	liria_blue_mountains_loc
 }
 
 lakes = { }
