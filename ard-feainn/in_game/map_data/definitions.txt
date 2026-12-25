@@ -1,4 +1,4 @@
-the_continent = {
+﻿the_continent = {
 	north_sub_continent = {
 		the_north_region = {
 			kovir_area = {
@@ -23,7 +23,7 @@ the_continent = {
 					targo_cost
 					Velhad_north
 					Exeter_field
-					Velhad_Mountain_Branch
+					velhad_valley
 					proviss_dm
 					kovir_greate_dragon_mountains_loc
 				}
@@ -730,7 +730,7 @@ the_continent = {
 					loc_0932
 					loc_0939
 					loc_0941
-					late_mountain_loc
+					late_highlands_loc
 				}
 				claremont_province = {
 					loc_0901
@@ -739,7 +739,7 @@ the_continent = {
 					loc_0922
 					loc_0933
 					loc_0951
-					claremont_mountain_loc
+					claremont_highlands_loc
 				}
 				ebbing_province = {
 					loc_0938
