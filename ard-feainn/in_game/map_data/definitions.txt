@@ -340,17 +340,17 @@ the_continent = {
 			aedirn_area = {
 				upper_aedirn_province = {
 					loc_0365
-					loc_0382
-					loc_0376
+					hagge
+					vergen
 					loc_0369
 					loc_0327
-					loc_0358
+					tiel
 					loc_0340
 					upper_aedirn_blue_mountains_loc
 				}
 				asheberg_province = {
 					loc_0390
-					loc_0406
+					asheberg
 					loc_0374
 					loc_0414
 					loc_0420
@@ -360,33 +360,33 @@ the_continent = {
 					loc_0397
 					loc_0404
 					loc_0384
-					loc_0370
+					upper_posada
 					dol_blathanna_blue_mounth_range_loc
 					dol_blathanna_east_blue_mountains_loc
 				}
 				vengerberg_province = {
 					vengerberg_loc
 					loc_0472
-					loc_0452
+					eysenlaan
 					loc_0467
 					loc_0431
 				}
 				hushberg_province = {
 					loc_0463
-					loc_0434
-					loc_0444
+					hoshberg
+					gulet
 					wasteland_0013
 				}
 				lyria_province = {
-					loc_0476
+					aldersberg
 					loc_0503
-					loc_0485
+					ratsburg
 					loc_0514
 					liria_blue_mountains_loc
 				}
 				rivia_province = {
-					rivia_loc
-					dillmoore
+					rivia_west_loc
+					rivia
 					loc_0511
 					loc_0493
 					loc_0522
@@ -649,7 +649,7 @@ the_continent = {
 			}
 			gorgon_area = {
 				glevitzingen_province = {
-					glevitzingen_loc
+					dillmoor
 					loc_0544
 					loc_0628
 					loc_0599
