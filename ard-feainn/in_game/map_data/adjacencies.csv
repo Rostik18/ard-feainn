@@ -1,8 +1,3 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
-loc_0435;loc_0448;sea;sea_0069;1128;2848;1135;2828;loc_0435-loc_0448
-loc_0445;loc_0448;sea;sea_0069;1141;2831;1135;2828;loc_0445-loc_0448
-loc_0474;loc_0483;sea;sea_0081;1119;2686;1140;2664;loc_0474-loc_0483
-loc_0689;loc_0673;sea;sea_0127;1095;2168;1133;2188;loc_0689-loc_0673
-loc_0695;loc_0703;sea;sea_0126;1139;2151;1151;2109;loc_0695-loc_0703
-loc_0794;loc_0768;sea;sea_0152;1228;1863;1267;1872;loc_0794-loc_0768
--1;-1;;-1;-1;-1;-1;-1;
+oxenfurt_loc;loc_0455;sea;pontar_delta;1647;2846;1630;2813;oxenfurt_loc-loc_0455
+loc_0474;loc_0483;sea;sea_0081;1621;2677;1637;2676;loc_0474-loc_0483

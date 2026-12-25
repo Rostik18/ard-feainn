@@ -409,7 +409,6 @@ impassable_mountains = {
 	wasteland_0079
 	wasteland_0080
 	wasteland_0081
-	wasteland_0082
 	wasteland_0083
 	wasteland_0084
 	wasteland_0085
@@ -529,6 +528,14 @@ impassable_mountains = {
 	dol_blathanna_east_blue_mountains_loc
 	liria_blue_mountains_loc
 	brokilon_forest_south_loc
+	kovir_greate_dragon_mountains_loc
+	malleore_mountains
+	solveiga_north_blue_mountains_loc
+	pomerol_tir_tochair_mountains_loc
+	north_tir_tochair_mountains_loc
+	corvo_tir_tochair_mountains_loc
+	south_korath_desert_loc
+	wasteland_0082
 }
 
 lakes = { }

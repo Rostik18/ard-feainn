@@ -1,4 +1,4 @@
-﻿the_continent = {
+the_continent = {
 	north_sub_continent = {
 		the_north_region = {
 			kovir_area = {
@@ -168,8 +168,6 @@
 					loc_0286
 					lost_loc_0103
 					ban_glean_blue_mountains_loc
-				}
-				blue_mountains_kaedwen_province = {
 				}
 				gwenllech_lixela_province = {
 					loc_0203
@@ -390,8 +388,6 @@
 					loc_0511
 					loc_0493
 					loc_0522
-				}
-				blue_mountains_aedirn_province = {
 				}
 			}
 			coast_kingdoms_area = {
@@ -1008,8 +1004,6 @@ great_sea_continent = {
 					great_sea_north_waters_sea_loc_1122
 				}
 				great_sea_north_waters_2_province = {
-				}
-				great_sea_north_waters_3_province = {
 					sea_0138
 					sea_0145
 					sea_0153
@@ -1021,7 +1015,7 @@ great_sea_continent = {
 					d_sea_0012
 					greate_sea_wastland_05
 				}
-				great_sea_north_waters_4_province = {
+				great_sea_north_waters_3_province = {
 					sea_0135
 					sea_0157
 					sea_0161
@@ -1031,7 +1025,7 @@ great_sea_continent = {
 					sea_0156
 					sea_0148
 				}
-				great_sea_north_waters_5_province = {
+				great_sea_north_waters_4_province = {
 					sea_0155
 					sea_0162
 					sea_0165
@@ -1039,7 +1033,7 @@ great_sea_continent = {
 					sea_0158
 					sea_0166
 				}
-				great_sea_north_waters_6_province = {
+				great_sea_north_waters_5_province = {
 					sea_0164
 					sea_0167
 					sea_0170
@@ -1048,14 +1042,14 @@ great_sea_continent = {
 					sea_0184
 					greate_sea_wastland_03
 				}
-				great_sea_north_waters_7_province = {
+				great_sea_north_waters_6_province = {
 					sea_0163
 					sea_0174
 					sea_0172
 					sea_0181
 					sea_0183
 				}
-				great_sea_north_waters_8_province = {
+				great_sea_north_waters_7_province = {
 					sea_0169
 					sea_0180
 					sea_0179
