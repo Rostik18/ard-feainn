@@ -421,6 +421,7 @@ impassable_mountains = {
 	corvo_tir_tochair_mountains_loc
 	south_korath_desert_loc
 	wasteland_0082
+	big_unimplemented_loc
 }
 
 lakes = { }
