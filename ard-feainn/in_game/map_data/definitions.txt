@@ -100,15 +100,15 @@ the_continent = {
 					barefield_dragon_mountains_loc
 				}
 				yamurlak_province = {
-					loc_0137
+					yspaden
 					loc_0123
-					loc_0173
-					loc_0215
-					loc_0194
+					luton
+					blaviken
+					jamurlak
 				}
 				caingorn_province = {
 					hengfors
-					loc_0101
+					crinfrid
 					loc_0155
 				}
 				creyden_province = {

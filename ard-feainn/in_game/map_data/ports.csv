@@ -8,9 +8,9 @@ lan_exeter;sea_0009;1195;3539;x
 Talgar_flat;sea_0010;1285;3488;x
 Pont_Vanis;sea_0023;1249;3337;x
 talgar;yspaden_bay;1529;3488;x
-loc_0137;yspaden_bay;1589;3469;x
-loc_0173;yspaden_bay;1683;3399;x
-loc_0215;buina_bay;1715;3318;x
+yspaden;yspaden_bay;1589;3469;x
+luton;yspaden_bay;1683;3399;x
+blaviken;buina_bay;1715;3318;x
 loc_0296;buina_bay;1699;3286;x
 loc_0295;sea_0034;1597;3235;x
 loc_0349;sea_0040;1536;3149;x

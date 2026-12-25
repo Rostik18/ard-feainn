@@ -299,7 +299,7 @@ locations = {
 	loc_0100 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.444 }
 	}
-	loc_0101 = {
+	crinfrid = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.358 }
 	}
 	loc_0102 = {
@@ -407,7 +407,7 @@ locations = {
 	loc_0136 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.333 }
 	}
-	loc_0137 = {
+	yspaden = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.383 }
 	}
 	loc_0138 = {
@@ -515,7 +515,7 @@ locations = {
 	loc_0172 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.357 }
 	}
-	loc_0173 = {
+	luton = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.306 }
 	}
 	loc_0174 = {
@@ -578,7 +578,7 @@ locations = {
 	loc_0193 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.353 }
 	}
-	loc_0194 = {
+	jamurlak = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.437 }
 	}
 	loc_0195 = {
@@ -641,7 +641,7 @@ locations = {
 	loc_0214 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.276 }
 	}
-	loc_0215 = {
+	blaviken = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.361 }
 	}
 	loc_0216 = {
