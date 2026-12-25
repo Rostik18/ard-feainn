@@ -738,7 +738,7 @@ mortara_loc = { topography = flatland vegetation = grasslands climate = tropical
 carbon_mt_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 carbon_south_west_loc = { topography = flatland vegetation = grasslands climate = tropical }
 carbon_south_east_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-carreras_eysenlaan_pass_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+carreras_eysenlaan_pass_loc = { topography = mountains vegetation = sparse climate = tropical }
 vengerberg_loc = { topography = flatland vegetation = grasslands climate = tropical }
 rivia_loc = { topography = flatland vegetation = grasslands climate = tropical }
 dillmoore = { topography = flatland vegetation = grasslands climate = tropical }
@@ -855,3 +855,5 @@ greate_sea_wastland_07 = { topography = ocean climate = continental }
 brokilon_forest_south_loc = { topography = flatland_wasteland vegetation = forest climate = tropical }
 coast_kingdoms_coast_sea_02 = { topography = coastal_ocean climate = mediterranean }
 pont_vanis_sea_loc_01 = { topography = coastal_ocean climate = continental }
+mahakam_mountains_01 = { topography = mountains vegetation = grasslands climate = tropical }
+mahakam_mountains_loc_02 = { topography = mountains vegetation = grasslands climate = tropical }

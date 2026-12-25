@@ -327,6 +327,8 @@ the_continent = {
 					carbon_south_east_loc
 					carreras_eysenlaan_pass_loc
 					wasteland_0012
+					mahakam_mountains_01
+					mahakam_mountains_loc_02
 				}
 				temeria_coast_1_province = {
 					sea_0075

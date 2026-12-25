@@ -851,3 +851,5 @@ greate_sea_wastland_07 = 18a0aa
 brokilon_forest_south_loc = 23720d
 coast_kingdoms_coast_sea_02 = 8708f8
 pont_vanis_sea_loc_01 = 27458b
+mahakam_mountains_01 = e431e2
+mahakam_mountains_loc_02 = b4d9e1

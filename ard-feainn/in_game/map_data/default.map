@@ -373,7 +373,6 @@ impassable_mountains = {
 	east_kestrel_mountains
 	carbon_mt_loc
 	carbon_south_east_loc
-	carreras_eysenlaan_pass_loc
 	loc_0471
 	loc_0374
 	loc_0532
@@ -422,6 +421,8 @@ impassable_mountains = {
 	south_korath_desert_loc
 	wasteland_0082
 	big_unimplemented_loc
+	mahakam_mountains_01
+	mahakam_mountains_loc_02
 }
 
 lakes = { }
