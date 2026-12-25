@@ -1,4 +1,4 @@
-﻿sea_0001 = { topography = ocean climate = arctic }
+sea_0001 = { topography = ocean climate = arctic }
 sea_0002 = { topography = coastal_ocean climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
 sea_0004 = { topography = coastal_ocean climate = arctic }

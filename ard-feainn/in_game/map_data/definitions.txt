@@ -1,4 +1,4 @@
-﻿the_continent = {
+the_continent = {
 	north_sub_continent = {
 		the_north_region = {
 			kovir_area = {
