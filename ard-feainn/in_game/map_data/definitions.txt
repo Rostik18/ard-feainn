@@ -179,11 +179,11 @@ the_continent = {
 			}
 			redania_area = {
 				gelibol_province = {
-					loc_0186
+					esteken_manor
 					mirt
-					montecalvo
-					loc_0233
+					buina_valley
 					gelibol
+					montecalvo
 					wasteland_0009
 				}
 				knotgrass_province = {

@@ -491,7 +491,7 @@ locations = {
 	loc_0164 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.519 }
 	}
-	montecalvo = {
+	buina_valley = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.434 }
 	}
 	loc_0166 = {
@@ -554,7 +554,7 @@ locations = {
 	loc_0185 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.529 }
 	}
-	loc_0186 = {
+	esteken_manor = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.952 }
 	}
 	loc_0187 = {
@@ -695,7 +695,7 @@ locations = {
 	loc_0232 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.42 }
 	}
-	loc_0233 = {
+	gelibol = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.702 }
 	}
 	loc_0234 = {
@@ -716,7 +716,7 @@ locations = {
 	loc_0239 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.097 }
 	}
-	gelibol = {
+	montecalvo = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.09 }
 	}
 	loc_0241 = {
