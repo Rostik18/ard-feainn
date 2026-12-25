@@ -1,4 +1,4 @@
-sea_0001 = { topography = ocean climate = arctic }
+﻿sea_0001 = { topography = ocean climate = arctic }
 sea_0002 = { topography = coastal_ocean climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
 sea_0004 = { topography = coastal_ocean climate = arctic }
@@ -66,7 +66,7 @@ loc_0256 = { topography = mountains vegetation = sparse climate = cold_arid reli
 loc_0259 = { topography = plateau vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = millet }
 sea_0034 = { topography = coastal_ocean climate = continental }
 loc_0262 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wool }
-loc_0269 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture }
+loc_0269 = { topography = coastal_ocean climate = continental }
 loc_0274 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 sea_0035 = { topography = ocean climate = continental }
 loc_0276 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
@@ -196,10 +196,10 @@ loc_0473 = { topography = hills vegetation = woods climate = oceanic religion = 
 loc_0474 = { topography = mountains vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = silver natural_harbor_suitability = 0.5 }
 loc_0475 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 loc_0476 = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = fur }
-sea_0084 = { topography = flatland vegetation = grasslands climate = tropical }
+sea_0084 = { topography = ocean climate = continental }
 loc_0478 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 loc_0479 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-sea_0085 = { topography = flatland vegetation = grasslands climate = tropical }
+sea_0085 = { topography = ocean climate = continental }
 loc_0483 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 loc_0485 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = maize }
 loc_0486 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
@@ -219,7 +219,7 @@ loc_0499 = { topography = plateau vegetation = woods climate = continental relig
 loc_0501 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
 loc_0503 = { topography = mountains vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = iron }
 loc_0505 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = coal }
-loc_0509 = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+loc_0509 = { topography = coastal_ocean climate = mediterranean }
 loc_0511 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fiber_crops }
 loc_0513 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
 loc_0514 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
@@ -690,36 +690,36 @@ proviss_flat = { topography = flatland vegetation = grasslands climate = tropica
 lan_exeter = { topography = flatland vegetation = grasslands climate = tropical }
 velhad_source = { topography = flatland vegetation = grasslands climate = tropical }
 targo_cost = { topography = flatland vegetation = grasslands climate = tropical }
-yspaden_bay = { topography = flatland vegetation = grasslands climate = tropical }
-hengfors_sea = { topography = flatland vegetation = grasslands climate = tropical }
-buina_bay = { topography = flatland vegetation = grasslands climate = tropical }
-blue_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-pont_vanis_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-pontar_delta = { topography = flatland vegetation = grasslands climate = tropical }
-far_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-mists_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-mists_sea_2 = { topography = flatland vegetation = grasslands climate = tropical }
-mists_sea_3 = { topography = flatland vegetation = grasslands climate = tropical }
-mists_sea_4 = { topography = flatland vegetation = grasslands climate = tropical }
-mists_sea_brg = { topography = flatland vegetation = grasslands climate = tropical }
-faroe_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-faroe_sea_2 = { topography = flatland vegetation = grasslands climate = tropical }
-faroe_sea_3 = { topography = flatland vegetation = grasslands climate = tropical }
-faroe_sea_4 = { topography = flatland vegetation = grasslands climate = tropical }
-faroe_sea_5 = { topography = flatland vegetation = grasslands climate = tropical }
-sea_0101 = { topography = flatland vegetation = grasslands climate = tropical }
-sea_0102 = { topography = flatland vegetation = grasslands climate = tropical }
-sea_0103 = { topography = flatland vegetation = grasslands climate = tropical }
-coast_kingdoms_coast_sea_1 = { topography = flatland vegetation = grasslands climate = tropical }
-coast_kingdoms_coast_sea_3 = { topography = flatland vegetation = grasslands climate = tropical }
-new_sea_loc_1 = { topography = flatland vegetation = grasslands climate = tropical }
-great_sea_north_waters_sea_001 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_01 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_02 = { topography = flatland vegetation = grasslands climate = tropical }
-roggeven_sea_01 = { topography = flatland vegetation = grasslands climate = tropical }
-north_sea_waters_sea_0013 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_03 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_04 = { topography = flatland vegetation = grasslands climate = tropical }
+yspaden_bay = { topography = coastal_ocean climate = continental }
+hengfors_sea = { topography = ocean climate = continental }
+buina_bay = { topography = coastal_ocean climate = continental }
+blue_sea_1 = { topography = ocean climate = continental }
+pont_vanis_sea_1 = { topography = ocean climate = continental }
+pontar_delta = { topography = coastal_ocean climate = continental }
+far_sea_1 = { topography = ocean climate = continental }
+mists_sea_1 = { topography = coastal_ocean climate = continental }
+mists_sea_2 = { topography = coastal_ocean climate = mediterranean }
+mists_sea_3 = { topography = coastal_ocean climate = mediterranean }
+mists_sea_4 = { topography = coastal_ocean climate = continental }
+mists_sea_brg = { topography = ocean climate = mediterranean }
+faroe_sea_1 = { topography = coastal_ocean climate = continental }
+faroe_sea_2 = { topography = coastal_ocean climate = mediterranean }
+faroe_sea_3 = { topography = coastal_ocean climate = mediterranean }
+faroe_sea_4 = { topography = coastal_ocean climate = mediterranean }
+faroe_sea_5 = { topography = coastal_ocean climate = mediterranean }
+sea_0101 = { topography = coastal_ocean climate = oceanic }
+sea_0102 = { topography = coastal_ocean climate = continental }
+sea_0103 = { topography = coastal_ocean climate = continental }
+coast_kingdoms_coast_sea_1 = { topography = coastal_ocean climate = continental }
+coast_kingdoms_coast_sea_3 = { topography = coastal_ocean climate = mediterranean }
+new_sea_loc_1 = { topography = coastal_ocean climate = mediterranean }
+great_sea_north_waters_sea_001 = { topography = ocean climate = mediterranean }
+greate_sea_wastland_01 = { topography = ocean climate = continental }
+greate_sea_wastland_02 = { topography = ocean climate = continental }
+roggeven_sea_01 = { topography = coastal_ocean climate = continental }
+north_sea_waters_sea_0013 = { topography = ocean climate = continental }
+greate_sea_wastland_03 = { topography = ocean climate = subtropical }
+greate_sea_wastland_04 = { topography = ocean climate = tropical }
 kestrel_three_peaks = { topography = flatland vegetation = grasslands climate = tropical }
 malleore_mountains = { topography = flatland vegetation = grasslands climate = tropical }
 ravine_of_the_hydra = { topography = flatland vegetation = grasslands climate = tropical }
@@ -751,46 +751,46 @@ fyresdal_loc = { topography = flatland vegetation = grasslands climate = tropica
 east_skellige_rock_island_01 = { topography = flatland vegetation = grasslands climate = tropical }
 blandate_loc = { topography = flatland vegetation = grasslands climate = tropical }
 gedyneith_loc = { topography = flatland vegetation = grasslands climate = tropical }
-nsea_0001 = { topography = flatland vegetation = grasslands climate = tropical }
-roggeveen_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-kaer_trolde_harbor_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-spikeroog_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-spikeroog_sea_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-spikeroog_sea_loc_03 = { topography = flatland vegetation = grasslands climate = tropical }
-great_sea_north_waters_sea_loc_002 = { topography = flatland vegetation = grasslands climate = tropical }
-kaer_trolde_way_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-undvik_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-undvik_sea_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-undvik_sea_loc_03 = { topography = flatland vegetation = grasslands climate = tropical }
-undvik_sea_loc_04 = { topography = flatland vegetation = grasslands climate = tropical }
-elverum_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-fyresdal_harbor_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-redgrill_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-d_sea_01488 = { topography = flatland vegetation = grasslands climate = tropical }
-d_sea_0012 = { topography = flatland vegetation = grasslands climate = tropical }
-hindarfsjall_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-hindarfsjall_sea_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-hindarfsjall_sea_loc_03 = { topography = flatland vegetation = grasslands climate = tropical }
-hindarfsjall_sea_loc_04 = { topography = flatland vegetation = grasslands climate = tropical }
-an_skellig_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-an_skellig_sea_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-an_skellig_sea_rocks_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-skellige_free_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-an_skellig_sea_rocks_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-north_skellige_sea_rock_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-north_skellige_sea_rock_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-great_sea_north_waters_sea_loc_1122 = { topography = flatland vegetation = grasslands climate = tropical }
-verden_sea_corridor_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-verden_sea_corridor_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
+nsea_0001 = { topography = ocean climate = continental }
+roggeveen_sea_loc = { topography = coastal_ocean climate = oceanic }
+kaer_trolde_harbor_sea_loc = { topography = coastal_ocean climate = continental }
+spikeroog_sea_loc_01 = { topography = coastal_ocean climate = continental }
+spikeroog_sea_loc_02 = { topography = coastal_ocean climate = continental }
+spikeroog_sea_loc_03 = { topography = coastal_ocean climate = continental }
+great_sea_north_waters_sea_loc_002 = { topography = ocean climate = mediterranean }
+kaer_trolde_way_sea_loc = { topography = coastal_ocean climate = continental }
+undvik_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+undvik_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+undvik_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
+undvik_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+elverum_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+fyresdal_harbor_sea_loc = { topography = coastal_ocean climate = mediterranean }
+redgrill_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+d_sea_01488 = { topography = ocean climate = mediterranean }
+d_sea_0012 = { topography = ocean climate = mediterranean }
+hindarfsjall_sea_loc_01 = { topography = coastal_ocean climate = continental }
+hindarfsjall_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+hindarfsjall_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
+hindarfsjall_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+an_skellig_sea_loc_01 = { topography = coastal_ocean climate = continental }
+an_skellig_sea_loc_02 = { topography = coastal_ocean climate = continental }
+an_skellig_sea_rocks_loc_01 = { topography = coastal_ocean climate = oceanic }
+skellige_free_sea_loc_01 = { topography = coastal_ocean climate = continental }
+an_skellig_sea_rocks_loc_02 = { topography = coastal_ocean climate = oceanic }
+north_skellige_sea_rock_loc_01 = { topography = coastal_ocean climate = continental }
+north_skellige_sea_rock_loc_02 = { topography = coastal_ocean climate = continental }
+great_sea_north_waters_sea_loc_1122 = { topography = ocean climate = mediterranean }
+verden_sea_corridor_loc_01 = { topography = ocean climate = mediterranean }
+verden_sea_corridor_loc_02 = { topography = ocean climate = mediterranean }
 cintra_islands_loc = { topography = flatland vegetation = grasslands climate = tropical }
 cintra_loc = { topography = flatland vegetation = grasslands climate = tropical }
 smallton_loc = { topography = flatland vegetation = grasslands climate = tropical }
-yaruga_delta_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-cintra_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-cintra_sea_loc_02 = { topography = flatland vegetation = grasslands climate = tropical }
-cintra_sea_loc_03 = { topography = flatland vegetation = grasslands climate = tropical }
-cintra_sea_loc_04 = { topography = flatland vegetation = grasslands climate = tropical }
-cintra_sea_loc_05 = { topography = flatland vegetation = grasslands climate = tropical }
+yaruga_delta_sea_loc = { topography = coastal_ocean climate = mediterranean }
+cintra_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+cintra_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+cintra_sea_loc_03 = { topography = ocean climate = mediterranean }
+cintra_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+cintra_sea_loc_05 = { topography = coastal_ocean climate = mediterranean }
 tor_zirael_loc = { topography = flatland vegetation = grasslands climate = tropical }
 curavista_loc = { topography = flatland vegetation = grasslands climate = tropical }
 south_amell_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
@@ -828,16 +828,16 @@ magne_tir_tochair_moutain_range_loc = { topography = flatland vegetation = grass
 baccala_loc = { topography = flatland vegetation = grasslands climate = tropical }
 vicovaro_east_loc = { topography = flatland vegetation = grasslands climate = tropical }
 vicovaro_tir_torchain_mounth_loc = { topography = flatland vegetation = grasslands climate = tropical }
-etolian_wind_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-alba_delta_sea_loc = { topography = flatland vegetation = grasslands climate = tropical }
-nilfgaard_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
+etolian_wind_sea_loc = { topography = coastal_ocean climate = tropical }
+alba_delta_sea_loc = { topography = coastal_ocean climate = tropical }
+nilfgaard_sea_loc_01 = { topography = coastal_ocean climate = tropical }
 darn_rowan_loc = { topography = flatland vegetation = grasslands climate = tropical }
 north_rowan_tir_tochair_mountain_loc = { topography = flatland vegetation = grasslands climate = tropical }
 south_rowan_tir_tochair_mountain_loc = { topography = flatland vegetation = grasslands climate = tropical }
-great_sea_south_waters_loc_0110 = { topography = flatland vegetation = grasslands climate = tropical }
+great_sea_south_waters_loc_0110 = { topography = ocean climate = tropical }
 big_unimplemented_loc = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_05 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_06 = { topography = flatland vegetation = grasslands climate = tropical }
+greate_sea_wastland_05 = { topography = ocean climate = mediterranean }
+greate_sea_wastland_06 = { topography = ocean climate = tropical }
 poviss_dragon_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
 kovir_greate_dragon_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
 malleore_north_dragon_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
@@ -850,8 +850,8 @@ kaer_morhem_blue_mountains_loc = { topography = flatland vegetation = grasslands
 upper_aedirn_blue_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
 dol_blathanna_east_blue_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
 liria_blue_mountains_loc = { topography = flatland vegetation = grasslands climate = tropical }
-great_sea_middle_waters_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
-greate_sea_wastland_07 = { topography = flatland vegetation = grasslands climate = tropical }
+great_sea_middle_waters_sea_loc_01 = { topography = ocean climate = subtropical }
+greate_sea_wastland_07 = { topography = ocean climate = continental }
 brokilon_forest_south_loc = { topography = flatland vegetation = grasslands climate = tropical }
-coast_kingdoms_coast_sea_02 = { topography = flatland vegetation = grasslands climate = tropical }
-pont_vanis_sea_loc_01 = { topography = flatland vegetation = grasslands climate = tropical }
+coast_kingdoms_coast_sea_02 = { topography = coastal_ocean climate = mediterranean }
+pont_vanis_sea_loc_01 = { topography = coastal_ocean climate = continental }

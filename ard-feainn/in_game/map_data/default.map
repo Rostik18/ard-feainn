@@ -335,139 +335,25 @@ sea_zones = {
 }
 
 impassable_mountains = {
-	wasteland_0002
-	wasteland_0003
-	wasteland_0005
-	wasteland_0006
 	wasteland_0007
-	wasteland_0008
 	wasteland_0009
 	wasteland_0011
 	wasteland_0012
 	wasteland_0013
-	wasteland_0015
-	wasteland_0017
-	wasteland_0018
 	wasteland_0019
 	wasteland_0020
-	wasteland_0021
-	wasteland_0022
-	wasteland_0023
-	wasteland_0024
-	wasteland_0025
-	wasteland_0026
-	wasteland_0027
-	wasteland_0028
-	wasteland_0029
-	wasteland_0030
 	wasteland_0031
-	wasteland_0032
-	wasteland_0033
-	wasteland_0034
-	wasteland_0035
-	wasteland_0036
-	wasteland_0037
-	wasteland_0038
-	wasteland_0039
-	wasteland_0040
-	wasteland_0041
-	wasteland_0042
-	wasteland_0043
-	wasteland_0044
-	wasteland_0045
-	wasteland_0046
-	wasteland_0047
-	wasteland_0048
-	wasteland_0049
 	wasteland_0050
-	wasteland_0051
-	wasteland_0052
-	wasteland_0053
-	wasteland_0054
 	wasteland_0055
-	wasteland_0056
-	wasteland_0057
-	wasteland_0058
-	wasteland_0059
-	wasteland_0060
-	wasteland_0061
-	wasteland_0062
-	wasteland_0063
-	wasteland_0064
-	wasteland_0065
-	wasteland_0067
-	wasteland_0069
 	wasteland_0070
-	wasteland_0071
-	wasteland_0072
-	wasteland_0073
-	wasteland_0074
-	wasteland_0075
-	wasteland_0076
-	wasteland_0077
-	wasteland_0078
-	wasteland_0079
-	wasteland_0080
-	wasteland_0081
 	wasteland_0083
-	wasteland_0084
 	wasteland_0085
-	wasteland_0086
-	wasteland_0087
-	wasteland_0088
-	wasteland_0089
-	wasteland_0090
-	wasteland_0091
-	wasteland_0092
-	wasteland_0093
-	wasteland_0094
-	wasteland_0095
-	wasteland_0096
-	wasteland_0097
-	wasteland_0098
-	wasteland_0099
 	wasteland_0101
-	wasteland_0102
-	wasteland_0103
-	wasteland_0104
-	wasteland_0106
-	wasteland_0107
-	wasteland_0108
-	wasteland_0109
-	wasteland_0110
-	wasteland_0111
-	wasteland_0112
-	wasteland_0113
-	wasteland_0114
 	wasteland_0115
-	wasteland_0116
 	wasteland_0117
-	wasteland_0119
-	wasteland_0120
 	wasteland_0121
-	wasteland_0122
-	wasteland_0123
-	wasteland_0124
-	wasteland_0126
-	wasteland_0127
-	wasteland_0128
-	wasteland_0130
-	wasteland_0131
-	wasteland_0132
-	wasteland_0133
-	wasteland_0134
-	wasteland_0135
-	wasteland_0137
 	wasteland_0138
-	wasteland_0139
-	wasteland_0141
-	wasteland_0142
 	wasteland_0143
-	wasteland_0144
-	wasteland_0145
-	wasteland_0146
-	wasteland_0147
-	wasteland_0148
 	wasteland_0149
 	wasteland_0150
 	wasteland_0151
@@ -480,7 +366,6 @@ impassable_mountains = {
 	Kovir_Mountain_Range
 	North_Kovir_dragon_mountains
 	proviss_dm
-	hengfors_dragon_mountains
 	Greate_kestrel
 	kestrel_three_peaks
 	loc_0254
