@@ -180,29 +180,29 @@ the_continent = {
 			redania_area = {
 				gelibol_province = {
 					loc_0186
-					loc_0197
-					loc_0165
+					mirt
+					montecalvo
 					loc_0233
-					loc_0240
+					gelibol
 					wasteland_0009
 				}
 				knotgrass_province = {
 					loc_0296
-					loc_0295
+					baldhorn
 					loc_0349
-					loc_0332
-					loc_0259
+					coppertown
+					pindal
 					knotgrass_meadow_loc
 				}
 				drakenborg_province = {
-					loc_0302
+					drakenborg
 					loc_0294
 					loc_0262
 				}
 				tretogor_province = {
-					loc_0368
-					loc_0400
-					loc_0373
+					roggeven
+					denesle
+					tretogor
 					guamez_loc
 				}
 				novigrad_province = {
@@ -213,15 +213,15 @@ the_continent = {
 				oxenfurt_province = {
 					oxenfurt_loc
 					loc_0422
-					loc_0423
-					loc_0402
-					loc_0398
+					foam
+					zgraggen
+					devils_ford
 				}
 				murivel_province = {
-					loc_0352
+					rinde
 					loc_0387
-					loc_0356
-					loc_0346
+					murivel
+					egremont
 				}
 				redania_coast_1_province = {
 					sea_0034

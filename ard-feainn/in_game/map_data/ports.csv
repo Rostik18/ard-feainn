@@ -12,10 +12,10 @@ yspaden;yspaden_bay;1589;3469;x
 luton;yspaden_bay;1683;3399;x
 blaviken;buina_bay;1715;3318;x
 loc_0296;buina_bay;1699;3286;x
-loc_0295;sea_0034;1597;3235;x
+baldhorn;sea_0034;1597;3235;x
 loc_0349;sea_0040;1536;3149;x
-loc_0368;roggeven_sea_01;1503;3092;x
-loc_0400;sea_0057;1559;2969;x
+roggeven;roggeven_sea_01;1503;3092;x
+denesle;sea_0057;1559;2969;x
 loc_0417;sea_0057;1570;2922;x
 novigrad_island_loc;sea_0065;1532;2902;x
 novigrad_loc;sea_0069;1563;2856;x
