@@ -413,7 +413,7 @@ locations = {
 	loc_0138 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.41 }
 	}
-	loc_0139 = {
+	hengfors = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.348 }
 	}
 	loc_0140 = {

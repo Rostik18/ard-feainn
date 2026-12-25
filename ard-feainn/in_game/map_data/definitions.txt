@@ -30,7 +30,7 @@ the_continent = {
 				pont_vanis_province = {
 					Pont_Vanis
 					Talgar_flat
-					Talgar_point
+					talgar
 					Kovir_Mountain_Range
 				}
 				kovir_coast_1_province = {
@@ -107,7 +107,7 @@ the_continent = {
 					loc_0194
 				}
 				caingorn_province = {
-					loc_0139
+					hengfors
 					loc_0101
 					loc_0155
 				}

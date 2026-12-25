@@ -27,7 +27,7 @@ loc_0128 = { topography = flatland vegetation = sparse climate = arctic religion
 loc_0137 = { topography = hills vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = legumes natural_harbor_suitability = 0.5 }
 sea_0010 = { topography = coastal_ocean climate = arctic }
 sea_0011 = { topography = coastal_ocean climate = arctic }
-loc_0139 = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
+hengfors = { topography = mountains vegetation = sparse climate = cold_arid religion = catholic culture = custom_culture raw_material = camels }
 wasteland_0009 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 loc_0153 = { topography = flatland vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = fur }
 loc_0155 = { topography = plateau vegetation = sparse climate = arctic religion = catholic culture = custom_culture raw_material = stone }
@@ -660,7 +660,7 @@ Velhad_north = { topography = flatland vegetation = grasslands climate = tropica
 velhad_valley = { topography = flatland vegetation = grasslands climate = tropical }
 Exeter_field = { topography = flatland vegetation = grasslands climate = tropical }
 Pont_Vanis = { topography = flatland vegetation = grasslands climate = tropical }
-Talgar_point = { topography = flatland vegetation = grasslands climate = tropical }
+talgar = { topography = flatland vegetation = grasslands climate = tropical }
 Talgar_flat = { topography = flatland vegetation = grasslands climate = tropical }
 Tancarville = { topography = flatland vegetation = grasslands climate = tropical }
 Creyden_town = { topography = flatland vegetation = grasslands climate = tropical }
