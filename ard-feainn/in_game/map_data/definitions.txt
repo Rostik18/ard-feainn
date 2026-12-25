@@ -240,12 +240,12 @@ the_continent = {
 		the_northern_kingdoms_region = {
 			temeria_area = {
 				pontaria_province = {
-					loc_0455
-					loc_0442
-					loc_0453
-					loc_0436
-					loc_0446
-					loc_0429
+					crows_perch
+					acorn_bay
+					tegmond
+					findetann
+					chippira
+					windley
 				}
 				vizima_province = {
 					vizima_loc
@@ -256,64 +256,64 @@ the_continent = {
 				}
 				ellander_province = {
 					ellender_loc
-					loc_0409
+					houtborg
 					loc_0403
 					loc_0383
-					loc_0372
+					bondar
 					loc_0359
-					loc_0385
+					ellander
 				}
 				velen_province = {
-					loc_0483
-					loc_0459
-					loc_0457
+					gors_velen
+					anchor
+					dorian
 					loc_0474
 					loc_0471
 				}
 				napeys_province = {
 					loc_0478
-					loc_0491
-					loc_0496
+					petrelsteyn
+					rissberg
 					loc_0470
-					loc_0513
+					napeys
 					wasteland_0019
 				}
 				maribor_province = {
-					loc_0497
+					cleves
 					loc_0486
 					loc_0475
 					mortara_loc
-					loc_0439
+					white_orchard
 					loc_0433
-					loc_0461
+					zavada
 					loc_0441
-					loc_0425
+					dorndal
 				}
 				angren_province = {
 					loc_0564
 					loc_0541
-					loc_0554
+					dregsdon
 					loc_0535
 					loc_0553
 					loc_0558
 				}
 				carcano_province = {
-					loc_0609
-					loc_0605
+					armeria
+					razwan
 					loc_0601
-					loc_0540
+					mayena
 					wasteland_0050
-					loc_0529
+					maribor
 				}
 				armeria_province = {
 					loc_0576
-					loc_0543
+					brenna
 					loc_0517
 					loc_0533
 					old_bottoms_loc
 				}
 				brugge_province = {
-					loc_0574
+					brugge
 					loc_0600
 					loc_0604
 					loc_0645

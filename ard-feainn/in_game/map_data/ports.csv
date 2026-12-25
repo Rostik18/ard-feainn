@@ -20,10 +20,10 @@ loc_0417;sea_0057;1570;2922;x
 novigrad_island_loc;sea_0065;1532;2902;x
 novigrad_loc;sea_0069;1563;2856;x
 oxenfurt_loc;pontar_delta;1664;2839;x
-loc_0442;pontar_delta;1693;2823;x
-loc_0455;sea_0075;1564;2780;x
-loc_0459;sea_0081;1616;2719;x
-loc_0483;sea_0081;1637;2679;x
+acorn_bay;pontar_delta;1693;2823;x
+crows_perch;sea_0075;1564;2780;x
+anchor;sea_0081;1616;2719;x
+gors_velen;sea_0081;1637;2679;x
 loc_0488;sea_0081;1628;2657;x
 loc_0474;sea_0081;1600;2690;x
 loc_0479;sea_0081;1562;2674;x

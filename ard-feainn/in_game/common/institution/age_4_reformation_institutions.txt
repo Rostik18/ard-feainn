@@ -101,7 +101,7 @@ global_trade = {
 
 artillery_institution = {
 	age = age_4_reformation
-	location = loc_0461
+	location = zavada
 	can_spawn = {
 		OR = {
 			AND = {

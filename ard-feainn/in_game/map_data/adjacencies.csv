@@ -1,3 +1,3 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
-oxenfurt_loc;loc_0455;sea;pontar_delta;1647;2846;1630;2813;oxenfurt_loc-loc_0455
-loc_0474;loc_0483;sea;sea_0081;1621;2677;1637;2676;loc_0474-loc_0483
+oxenfurt_loc;crows_perch;sea;pontar_delta;1647;2846;1630;2813;oxenfurt_loc-crows_perch
+loc_0474;gors_velen;sea;sea_0081;1621;2677;1637;2676;loc_0474-gors_velen

@@ -92,7 +92,7 @@ industrialization = {
 
 levee_en_masse = {
 	age = age_6_revolutions
-	location = loc_0461
+	location = zavada
 	can_spawn = {
 		OR = {
 			AND = {

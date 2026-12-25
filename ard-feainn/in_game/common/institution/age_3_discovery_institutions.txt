@@ -89,7 +89,7 @@ printing_press = {
 
 pike_and_shot = {
 	age = age_3_discovery
-	location = loc_0461
+	location = zavada
 	can_spawn = {
 		OR = {
 			AND = {

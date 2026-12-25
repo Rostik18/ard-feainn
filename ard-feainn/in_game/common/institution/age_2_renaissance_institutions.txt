@@ -142,7 +142,7 @@ banking = {
 
 professional_armies = {
 	age = age_2_renaissance
-	location = loc_0461
+	location = zavada
 	can_spawn = {
 		OR = {
 			AND = {

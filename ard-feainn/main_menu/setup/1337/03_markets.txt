@@ -5,7 +5,7 @@ market_manager = {
 	add_market = loc_0075
 	add_market = loc_0592
 	add_market = loc_0841
-	add_market = loc_0461
+	add_market = zavada
 	add_market = loc_0628
 	add_market = loc_0559
 }

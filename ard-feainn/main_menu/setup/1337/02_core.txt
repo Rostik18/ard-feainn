@@ -3,7 +3,7 @@ institution_manager = {
 	institutions = {
 		feudalism = {
 			active = yes
-			birth_place = loc_0461
+			birth_place = zavada
 		}
 		legalism = {
 			active = yes
