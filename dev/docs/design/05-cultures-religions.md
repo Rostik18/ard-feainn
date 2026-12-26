@@ -5,7 +5,8 @@ Tags: `[books]`, `[games]`, `[fan]` (wiki, unverified), `[mod]` (our decision).
 Confidence: High / Medium / Low. EU5 mapping: Verified / To verify / Risk.
 
 Related: [02-world-state-1000.md](02-world-state-1000.md) (polities, short culture and religion tables),
-[03-mechanics.md](03-mechanics.md) (EU5 technical foundation), [04-characters.md](04-characters.md).
+[03-mechanics.md](03-mechanics.md) (EU5 technical foundation), [04-characters.md](04-characters.md),
+[12-real-world-analogues.md](12-real-world-analogues.md) (real-world parallels and vanilla graphics reuse).
 
 ---
 
