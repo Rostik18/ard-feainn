@@ -25,9 +25,9 @@ crows_perch;sea_0075;1564;2780;x
 anchor;sea_0081;1616;2719;x
 gors_velen;sea_0081;1637;2679;x
 loc_0488;sea_0081;1628;2657;x
-loc_0474;sea_0081;1600;2690;x
+thanedd_island;sea_0081;1600;2690;x
 loc_0479;sea_0081;1562;2674;x
-loc_0473;sea_0079;1455;2694;x
+cidaris;sea_0079;1455;2694;x
 loc_0492;roggeveen_sea_loc;1403;2619;x
 bremervood_loc;sea_0086;1267;2577;x
 loc_0501;sea_0102;1430;2544;x
@@ -40,7 +40,7 @@ loc_0618;coast_kingdoms_coast_sea_02;1530;2320;x
 loc_0653;new_sea_loc_1;1635;2186;x
 loc_0666;yaruga_delta_sea_loc;1697;2188;x
 loc_0649;yaruga_delta_sea_loc;1752;2196;x
-loc_0645;yaruga_delta_sea_loc;1775;2200;x
+kernow;yaruga_delta_sea_loc;1775;2200;x
 loc_0677;yaruga_delta_sea_loc;1776;2188;x
 cintra_loc;yaruga_delta_sea_loc;1677;2157;x
 cintra_islands_loc;cintra_sea_loc_01;1594;2156;x

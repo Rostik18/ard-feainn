@@ -65,7 +65,7 @@ manufactories = {
 
 scientific_revolution = {
 	age = age_5_absolutism
-	location = loc_0433
+	location = carreras
 	can_spawn = {
 		OR = {
 			AND = {

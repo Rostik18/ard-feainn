@@ -46,7 +46,7 @@ new_world = {
 
 printing_press = {
 	age = age_3_discovery
-	location = loc_0433
+	location = carreras
 	can_spawn = {
 		OR = {
 			AND = {

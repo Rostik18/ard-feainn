@@ -125,7 +125,7 @@ the_continent = {
 					loc_0022
 					loc_0024
 					loc_0128
-					loc_0120
+					wattweir
 					loc_0077
 					loc_0065
 					loc_0017
@@ -137,15 +137,15 @@ the_continent = {
 					wasteland_0007
 				}
 				ard_carraigh_province = {
-					loc_0102
-					loc_0115
+					daevon
+					ard_carraigh
 					loc_0085
-					loc_0053
+					kaer_morhen
 					kaer_morhem_blue_mountains_loc
 				}
 				beaches_fields_province = {
 					loc_0159
-					loc_0274
+					beeches
 					loc_0298
 					loc_0304
 					loc_0339
@@ -154,19 +154,19 @@ the_continent = {
 					wasteland_0011
 				}
 				shaerrawedd_province = {
-					loc_0246
-					loc_0217
+					shaerrawedd
+					leyda
 					loc_0283
 					loc_0284
 					loc_0256
 					loc_0254
 				}
 				ban_glean_province = {
-					loc_0328
+					ban_glean
 					loc_0306
-					loc_0313
-					loc_0286
-					lost_loc_0103
+					loc_muinne
+					est_haemlet
+					ban_ard
 					ban_glean_blue_mountains_loc
 				}
 				gwenllech_lixela_province = {
@@ -249,75 +249,75 @@ the_continent = {
 				}
 				vizima_province = {
 					vizima_loc
-					loc_0464
-					loc_0427
-					loc_0405
+					white_orchard
+					morky_waters
+					la_valette
 					loc_0413
 				}
 				ellander_province = {
-					ellender_loc
-					houtborg
-					loc_0403
-					loc_0383
-					bondar
-					loc_0359
 					ellander
+					houtborg
+					moen
+					bondar
+					white_bridge
+					flotsam
+					temple_of_melitele
 				}
 				velen_province = {
 					gors_velen
 					anchor
 					dorian
-					loc_0474
+					thanedd_island
 					loc_0471
 				}
 				napeys_province = {
-					loc_0478
+					napeys
 					petrelsteyn
 					rissberg
 					loc_0470
-					napeys
+					vorune
 					wasteland_0019
 				}
 				maribor_province = {
+					maribor
 					cleves
-					loc_0486
 					loc_0475
 					mortara_loc
-					white_orchard
-					loc_0433
+					burdorff
+					carreras
 					zavada
 					loc_0441
 					dorndal
 				}
 				angren_province = {
-					loc_0564
+					caed_dhu
 					loc_0541
-					dregsdon
+					dregsdon_east_fields
 					loc_0535
-					loc_0553
-					loc_0558
+					dregsdon
+					groundcherry_forest
 				}
 				carcano_province = {
-					armeria
+					carcano
+					sodden_hill
+					red_port
 					razwan
-					loc_0601
-					mayena
 					wasteland_0050
-					maribor
+					pass_of_klamat
 				}
 				armeria_province = {
-					loc_0576
+					armeria
+					mayena
 					brenna
-					loc_0517
 					loc_0533
 					old_bottoms_loc
 				}
 				brugge_province = {
 					brugge
-					loc_0600
+					vidort
 					loc_0604
-					loc_0645
-					loc_0573
+					kernow
+					burnt_stump
 					loc_0625
 					loc_0527
 				}
@@ -339,62 +339,62 @@ the_continent = {
 			}
 			aedirn_area = {
 				upper_aedirn_province = {
-					loc_0365
 					hagge
 					vergen
+					vergen_tiel_fields
 					loc_0369
-					loc_0327
 					tiel
-					loc_0340
+					kaikar
+					berg_aen_dal
 					upper_aedirn_blue_mountains_loc
 				}
 				asheberg_province = {
-					loc_0390
 					asheberg
+					asheberg_gulet_fields
 					loc_0374
 					loc_0414
 					loc_0420
-					loc_0418
+					gulet
 				}
 				dol_blathanna_province = {
 					loc_0397
-					loc_0404
-					loc_0384
+					dan_blathanna
 					upper_posada
+					lower_posada
 					dol_blathanna_blue_mounth_range_loc
 					dol_blathanna_east_blue_mountains_loc
 				}
 				vengerberg_province = {
 					vengerberg_loc
-					loc_0472
-					eysenlaan
+					aldersberg
+					eysenlaan_vengerberg_fields
 					loc_0467
-					loc_0431
+					eysenlaan
 				}
 				hushberg_province = {
 					loc_0463
+					gwendeith
 					hoshberg
-					gulet
 					wasteland_0013
 				}
 				lyria_province = {
-					aldersberg
-					loc_0503
-					ratsburg
+					lyria
+					spalla
+					scala
 					loc_0514
 					liria_blue_mountains_loc
 				}
 				rivia_province = {
-					rivia_west_loc
 					rivia
-					loc_0511
+					dillmoor
+					ratsburg
 					loc_0493
 					loc_0522
 				}
 			}
 			coast_kingdoms_area = {
 				cidaris_province = {
-					loc_0473
+					cidaris
 					loc_0479
 					loc_0488
 					loc_0499
@@ -649,7 +649,7 @@ the_continent = {
 			}
 			gorgon_area = {
 				glevitzingen_province = {
-					dillmoor
+					glevitzingen
 					loc_0544
 					loc_0628
 					loc_0599

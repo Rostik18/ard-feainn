@@ -51,7 +51,7 @@ confessionalism = {
 
 global_trade = {
 	age = age_4_reformation
-	location = loc_0433
+	location = carreras
 	can_spawn = {
 		OR = {
 			AND = {

@@ -49,7 +49,7 @@ enlightenment = {
 
 industrialization = {
 	age = age_6_revolutions
-	location = loc_0433
+	location = carreras
 	can_spawn = {
 		OR = {
 			AND = {

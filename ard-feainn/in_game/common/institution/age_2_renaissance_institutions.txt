@@ -100,7 +100,7 @@ renaissance = {
 
 banking = {
 	age = age_2_renaissance
-	location = loc_0433
+	location = carreras
 	can_spawn = {
 		OR = {
 			AND = {

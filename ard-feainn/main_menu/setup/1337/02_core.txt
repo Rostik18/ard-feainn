@@ -11,7 +11,7 @@ institution_manager = {
 		}
 		meritocracy = {
 			active = yes
-			birth_place = loc_0433
+			birth_place = carreras
 		}
 	}
 }
