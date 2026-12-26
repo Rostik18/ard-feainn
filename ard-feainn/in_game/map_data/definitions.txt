@@ -315,7 +315,7 @@ the_continent = {
 				brugge_province = {
 					brugge
 					vidort
-					loc_0604
+					dillinger
 					kernow
 					burnt_stump
 					loc_0625
@@ -531,36 +531,36 @@ the_continent = {
 					cintra_islands_loc
 					cintra_loc
 					loc_0735
-					loc_0730
+					hochebuz
 					loc_0700
 					loc_0677
-					loc_0671
+					coldwater
 				}
 				sodden_province = {
 					loc_0672
-					loc_0656
+					sodden_steppe
 					loc_0631
 				}
 				riverdell_province = {
-					loc_0650
-					loc_0611
-					loc_0668
+					kagen
+					kagen_east_forest
+					dankwood_wild
 					loc_0687
-					loc_0711
+					kiedbrune
 					loc_0713
 					loc_0728
 					slopes_amell_mountains_loc
 				}
 				strept_province = {
-					loc_0749
-					loc_0726
+					strept_valley
+					ortagor
 					loc_0775
-					loc_0734
+					tigg
 					stept_south_amell_mountains_loc
 					north_west_amell_mountains_loc
 				}
 				attre_province = {
-					loc_0737
+					attre
 					loc_0748
 					wasteland_0153
 					loc_0768
@@ -599,20 +599,20 @@ the_continent = {
 					loc_0819
 					loc_0822
 					loc_0812
-					loc_0786
+					rhys_rhun
 					loc_0796
 				}
 				mag_turga_province = {
 					tor_zirael_loc
-					loc_0846
-					loc_0789
+					mag_deira
+					assengard
 					loc_0779
 					loc_0751
-					loc_0803
+					neunreuth
 				}
 				north_metinna_province = {
-					loc_0876
-					loc_0860
+					metinna
+					metinna_north_hills
 					loc_0834
 					loc_0870
 					loc_0849
@@ -631,17 +631,17 @@ the_continent = {
 				}
 				sudduth_province = {
 					curavista_loc
-					loc_0839
-					loc_0829
+					sudduth_fields
+					sudduth_fields_east
 					loc_0811
 					wasteland_0154
-					loc_0816
+					martblanc_and_sansmerci_pass
 					loc_0824
 				}
 				tergano_province = {
-					loc_0797
+					tergano
 					loc_0808
-					loc_0777
+					theodula_pass
 					south_amell_mountains_loc
 					wasteland_0152
 					central_amell_mountains_range_loc
@@ -664,30 +664,30 @@ the_continent = {
 					loc_0518
 					loc_0559
 					loc_0581
-					loc_0623
+					solveriga_gate_north_loc
 					solveiga_south_blue_mountains_loc
 					solveiga_north_blue_mountains_loc
 				}
 				mount_gorgon_province = {
-					loc_0744
+					belhaven
 					wasteland_0151
-					loc_0746
-					loc_0758
-					loc_0785
+					gervanted_pass
+					vedette
+					dun_tynne
 					loc_0780
 					caed_myrkvid_loc
 					vedette_tir_tochair_mountains_loc
 				}
 				ravello_province = {
-					loc_0800
+					castel_ravello
 					fox_hollow_loc
-					loc_0792
+					malheur_pass
 				}
 				beauclair_province = {
-					loc_0804
-					loc_0817
-					loc_0826
-					loc_0793
+					beauclair
+					corvo
+					toussaint_vineyards
+					pomerol
 					corvo_tir_tochair_mountains_loc
 					pomerol_tir_tochair_mountains_loc
 				}
@@ -701,7 +701,7 @@ the_continent = {
 					tir_tochair_sylte_source_loc
 				}
 				fiery_mountains_foothills_province = {
-					loc_0663
+					solveriga_gate_south_loc
 					loc_0670
 					loc_0704
 					loc_0706
@@ -744,7 +744,7 @@ the_continent = {
 					claremont_highlands_loc
 				}
 				ebbing_province = {
-					loc_0938
+					malhoun
 					loc_0955
 					loc_0954
 					loc_0976
@@ -779,60 +779,60 @@ the_continent = {
 			}
 			maecht_area = {
 				south_metinna_province = {
-					loc_0899
-					loc_0897
+					forgeham
+					tegamo
 					loc_0843
 					loc_0892
 					loc_0927
-					loc_0915
+					loredo
 					loc_0911
 					loc_0891
 				}
 				jealousy_province = {
-					loc_0940
+					jealousy
 					loc_0943
 				}
 				maecht_province = {
-					loc_0963
+					maecht
 					loc_0953
-					loc_0965
+					dudno
 				}
 				thurn_province = {
-					loc_0921
+					thurn
 					loc_0926
 					loc_0936
-					loc_0937
+					rocayne
 					loc_0956
 				}
 			}
 			geso_area = {
 				amarillo_province = {
-					loc_0913
-					loc_0929
-					loc_0900
+					amarillo
+					druigh
+					tyffi
 					loc_0908
-					loc_0903
+					amarillo_north_hills
 				}
 				sarda_province = {
-					loc_0880
+					sarda
 					loc_0890
 					loc_0886
-					loc_0854
+					new_forge
 					loc_0861
 					sarda_tir_tochair_mountain_loc
 				}
 				glyswen_province = {
-					loc_0924
+					glyswen
 					loc_0895
 					loc_0872
-					loc_0935
+					fen_aspra
 					glyswen_north_tir_tochair_mounth_loc
 					glyswen_south_tir_tochair_mounth_loc
 				}
 				magne_pass_province = {
 					loc_0960
 					loc_0958
-					loc_0959
+					magne
 					mt_anur_loc
 					magne_tir_tochair_moutain_range_loc
 				}
