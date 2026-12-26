@@ -276,7 +276,7 @@ the_continent = {
 					rissberg
 					loc_0470
 					vorune
-					wasteland_0019
+					tukaj_hills
 				}
 				maribor_province = {
 					maribor
@@ -395,49 +395,49 @@ the_continent = {
 			coast_kingdoms_area = {
 				cidaris_province = {
 					cidaris
-					loc_0479
-					loc_0488
+					caelf
+					little_marsh
 					loc_0499
-					loc_0505
-					loc_0521
+					vartburg
+					kerack
 				}
 				bremervoord_province = {
 					bremervood_loc
-					loc_0492
-					loc_0501
-					loc_0490
+					roggeveen
+					vole
+					ravelin
 				}
 				kerack_province = {
-					loc_0515
-					loc_0548
+					cizmar
+					ansegis
 					loc_0524
 					loc_0539
-					loc_0538
+					tiberghien
 				}
 				verden_province = {
 					loc_0562
 					loc_0549
-					loc_0618
+					hamm
 					loc_0591
-					loc_0666
-					loc_0649
-					loc_0653
+					rozrog
+					bodrog
+					nastrog
 				}
 				brokilon_province = {
-					loc_0537
-					loc_0532
-					loc_0568
-					loc_0560
-					loc_0550
-					loc_0583
+					craag_an
+					brokilon_forest_north_loc
+					brokilon_west_forest_corridor_loc
+					col_serrai
+					brokilon_mid_forest_loc
+					duen_canell
 					brokilon_forest_south_loc
 				}
 				west_skellige_province = {
-					loc_0637
+					undvik
 					wasteland_0143
-					loc_0561
+					spikeroog
 					isle_of_mists_loc
-					loc_0607
+					aringbjorn
 					holmsteins_loc
 					wasteland_0117
 					wasteland_0121
@@ -448,18 +448,18 @@ the_continent = {
 				east_skellige_province = {
 					wasteland_0020
 					east_skellige_rock_island_01
-					loc_0624
+					kaer_trolde
 					wasteland_0070
 					wasteland_0083
-					loc_0547
+					an_skellig
 					wasteland_0031
 					wasteland_0082
 					wasteland_0115
 					blandate_loc
 					gedyneith_loc
-					loc_0612
+					hindersfiall
 					wasteland_0085
-					loc_0678
+					faroe
 				}
 				coast_kingdoms_coast_1_province = {
 					sea_0086

@@ -340,7 +340,7 @@ impassable_mountains = {
 	wasteland_0011
 	wasteland_0012
 	wasteland_0013
-	wasteland_0019
+	tukaj_hills
 	wasteland_0020
 	wasteland_0031
 	wasteland_0050
@@ -375,7 +375,7 @@ impassable_mountains = {
 	carbon_south_east_loc
 	loc_0471
 	loc_0374
-	loc_0532
+	brokilon_forest_north_loc
 	east_skellige_rock_island_01
 	south_amell_mountains_loc
 	stept_south_amell_mountains_loc
