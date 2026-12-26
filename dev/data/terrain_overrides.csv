@@ -1,0 +1,24 @@
+location,topography,vegetation,climate,reason
+Creyden_forest,flatland,forest,,owner: passable forest
+Malleore_forest,flatland,forest,,owner: passable forest
+fiery_mountains_foothills_loc_01,flatland,grasslands,,owner: plain
+fiery_mountains_foothills_loc_02,flatland,grasslands,,owner: plain
+velhad_valley,flatland,grasslands,,owner: plain between mountains
+zerrikania_desert_pass_loc,flatland,sparse,arid,owner: passable pass
+carreras_eysenlaan_pass_loc,hills,sparse,,passable corridor through the impassable block
+mahakam_mountains_01,mountains,sparse,,Mahakam
+mahakam_mountains_loc_02,mountains,sparse,,Mahakam
+thanedd_island,hills,sparse,oceanic,island with the mages' towers
+brokilon_forest_south_loc,flatland,forest,oceanic,Brokilon
+brokilon_forest_north_loc,flatland,forest,oceanic,Brokilon
+brokilon_mid_forest_loc,flatland,forest,oceanic,Brokilon
+brokilon_west_forest_corridor_loc,flatland,forest,oceanic,Brokilon
+craag_an,flatland,forest,oceanic,Brokilon
+duen_canell,flatland,forest,oceanic,Brokilon
+col_serrai,hills,forest,oceanic,Brokilon pass
+dan_blathanna,hills,forest,continental,Dol Blathanna
+lower_posada,flatland,forest,continental,Dol Blathanna
+upper_posada,hills,forest,continental,Dol Blathanna
+loc_0397,hills,forest,continental,Dol Blathanna
+little_marsh,wetlands,grasslands,oceanic,marsh name
+loc_0471,hills,forest,oceanic,Jay Forest
