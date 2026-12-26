@@ -2762,7 +2762,7 @@ locations = {
 	thurn = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.568 }
 	}
-	loc_0922 = {
+	unicorn = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.1 }
 	}
 	loc_0923 = {
@@ -2798,7 +2798,7 @@ locations = {
 	loc_0933 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.404 }
 	}
-	loc_0934 = {
+	fano = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.056 }
 	}
 	fen_aspra = {
@@ -2819,7 +2819,7 @@ locations = {
 	jealousy = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.632 }
 	}
-	loc_0941 = {
+	dun_dare = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.472 }
 	}
 	loc_0942 = {
@@ -2837,7 +2837,7 @@ locations = {
 	loc_0946 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.536 }
 	}
-	loc_0947 = {
+	claremont = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.488 }
 	}
 	loc_0948 = {
@@ -2858,16 +2858,16 @@ locations = {
 	loc_0953 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.912 }
 	}
-	loc_0954 = {
+	ebbing_valley_east = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.19 }
 	}
-	loc_0955 = {
+	ebbing_valley_west = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19 }
 	}
 	loc_0956 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.056 }
 	}
-	loc_0957 = {
+	pereplut = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.38 }
 	}
 	loc_0958 = {
@@ -2906,7 +2906,7 @@ locations = {
 	loc_0969 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.38 }
 	}
-	loc_0970 = {
+	tonnerre = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.53 }
 	}
 	loc_0971 = {
@@ -2960,7 +2960,7 @@ locations = {
 	loc_0987 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.27 }
 	}
-	loc_0988 = {
+	stygga_castle = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.76 }
 	}
 	loc_0989 = {
@@ -2987,7 +2987,7 @@ locations = {
 	loc_0996 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.73 }
 	}
-	loc_0997 = {
+	salm = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.632 }
 	}
 	loc_0998 = {
@@ -3095,16 +3095,16 @@ locations = {
 	loc_1032 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.49 }
 	}
-	loc_1033 = {
+	daerlan = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.3 }
 	}
-	loc_1034 = {
+	darn_dyffra = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.35 }
 	}
 	loc_1035 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.528 }
 	}
-	loc_1036 = {
+	gemmera = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.384 }
 	}
 	loc_1037 = {
@@ -3125,7 +3125,7 @@ locations = {
 	loc_1042 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.26 }
 	}
-	loc_1043 = {
+	etolia_east_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.367 }
 	}
 	loc_1044 = {
@@ -3134,7 +3134,7 @@ locations = {
 	loc_1045 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.864 }
 	}
-	loc_1046 = {
+	vicovaro = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.02 }
 	}
 	loc_1047 = {
@@ -3152,13 +3152,13 @@ locations = {
 	loc_1051 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.331 }
 	}
-	loc_1052 = {
+	etolia_west_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.59 }
 	}
 	loc_1053 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.4 }
 	}
-	loc_1054 = {
+	eiddon_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.384 }
 	}
 	loc_1055 = {
@@ -3170,7 +3170,7 @@ locations = {
 	loc_1057 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.528 }
 	}
-	loc_1058 = {
+	karkhiv = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.49 }
 	}
 	loc_1059 = {
@@ -3215,7 +3215,7 @@ locations = {
 	loc_1072 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.912 }
 	}
-	loc_1073 = {
+	tower_of_the_winds = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.431 }
 	}
 	loc_1074 = {
@@ -3272,7 +3272,7 @@ locations = {
 	loc_1091 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.06 }
 	}
-	loc_1092 = {
+	ymlac_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.87 }
 	}
 	loc_1093 = {
@@ -3284,7 +3284,7 @@ locations = {
 	loc_1095 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.3 }
 	}
-	loc_1096 = {
+	eiddon = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.976 }
 	}
 	loc_1097 = {
@@ -3308,10 +3308,10 @@ locations = {
 	loc_1103 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.352 }
 	}
-	loc_1104 = {
+	loc_grim = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.83 }
 	}
-	loc_1105 = {
+	darn_ymlac = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.64 }
 	}
 	loc_1106 = {
@@ -3335,7 +3335,7 @@ locations = {
 	loc_1112 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.056 }
 	}
-	loc_1113 = {
+	nilfgaard = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.856 }
 	}
 	loc_1114 = {
@@ -3365,7 +3365,7 @@ locations = {
 	loc_1122 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.11 }
 	}
-	loc_1123 = {
+	darn_ruach = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.92 }
 	}
 	loc_1124 = {
@@ -3431,7 +3431,7 @@ locations = {
 	loc_1144 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.71 }
 	}
-	loc_1145 = {
+	tarnhann = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.328 }
 	}
 	loc_1146 = {
@@ -3455,7 +3455,7 @@ locations = {
 	loc_1152 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.472 }
 	}
-	loc_1153 = {
+	viroleda = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.67 }
 	}
 	loc_1154 = {
@@ -3467,7 +3467,7 @@ locations = {
 	loc_1156 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.456 }
 	}
-	loc_1157 = {
+	liddertal = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.376 }
 	}
 	loc_1158 = {
@@ -3476,7 +3476,7 @@ locations = {
 	loc_1159 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.29 }
 	}
-	loc_1160 = {
+	castel_graupain = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.77 }
 	}
 	loc_1161 = {
@@ -3554,7 +3554,7 @@ locations = {
 	loc_1185 = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.224 }
 	}
-	loc_1186 = {
+	winnerburg = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.89 }
 	}
 	loc_1187 = {

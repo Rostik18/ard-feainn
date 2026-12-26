@@ -6,7 +6,7 @@ locations = {
 	loc_0592 = { rank = town town_setup = german_coastal_town }
 	loc_0628 = { rank = town town_setup = german_town }
 	loc_0841 = { rank = town town_setup = german_coastal_town }
-	loc_0941 = { rank = town town_setup = german_coastal_town }
+	dun_dare = { rank = town town_setup = german_coastal_town }
 	loc_1044 = { rank = town town_setup = german_coastal_town }
 }
 

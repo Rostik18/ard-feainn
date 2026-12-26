@@ -731,31 +731,31 @@ the_continent = {
 					loc_0905
 					loc_0932
 					loc_0939
-					loc_0941
+					dun_dare
 					late_highlands_loc
 				}
 				claremont_province = {
 					loc_0901
-					loc_0934
-					loc_0947
-					loc_0922
+					fano
+					claremont
+					unicorn
 					loc_0933
 					loc_0951
 					claremont_highlands_loc
 				}
 				ebbing_province = {
 					malhoun
-					loc_0955
-					loc_0954
+					ebbing_valley_west
+					ebbing_valley_east
 					loc_0976
 				}
 				salm_province = {
-					loc_0957
-					loc_0970
+					pereplut
+					tonnerre
 					loc_0977
-					loc_0988
+					stygga_castle
 					loc_0987
-					loc_0997
+					salm
 					stugga_mountains_loc
 					wasteland_0159
 				}
@@ -839,30 +839,30 @@ the_continent = {
 			}
 			etolian_plain_area = {
 				gemmera_province = {
-					loc_1036
+					gemmera
 					loc_1003
 					loc_1025
-					loc_1054
+					eiddon_steppe
 					loc_1010
 					loc_0984
 				}
 				etolia_province = {
-					loc_1073
-					loc_1052
+					tower_of_the_winds
+					etolia_west_steppe
 					loc_1044
-					loc_1033
-					loc_1043
+					daerlan
+					etolia_east_steppe
 				}
 				baccala_province = {
 					baccala_loc
-					loc_1096
+					eiddon
 					loc_1087
-					loc_1058
+					karkhiv
 				}
 				vicovaro_province = {
-					loc_1046
+					vicovaro
 					loc_1081
-					loc_1034
+					darn_dyffra
 					loc_1011
 					loc_0981
 					wasteland_0158
@@ -883,25 +883,25 @@ the_continent = {
 			}
 			nilfgaard_area = {
 				nilfgaard_province = {
-					loc_1113
-					loc_1160
-					loc_1145
+					nilfgaard
+					castel_graupain
+					tarnhann
 					loc_1094
 				}
 				winneburg_province = {
-					loc_1186
+					winnerburg
 					loc_1218
 					loc_1196
 					loc_1214
 					loc_1163
 				}
 				ymlac_province = {
-					loc_1104
-					loc_1123
+					loc_grim
+					darn_ruach
 					loc_1106
-					loc_1092
-					loc_1105
-					loc_1157
+					ymlac_steppe
+					darn_ymlac
+					liddertal
 				}
 				rowan_province = {
 					loc_1141
@@ -919,7 +919,7 @@ the_continent = {
 				lower_alba_province = {
 					loc_1116
 					loc_1138
-					loc_1153
+					viroleda
 					loc_1155
 				}
 			}

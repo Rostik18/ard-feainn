@@ -54,16 +54,16 @@ loc_0887;sea_0186;1760;1367;x
 loc_0905;sea_0192;1682;1318;x
 loc_0932;sea_0201;1606;1197;x
 loc_0939;sea_0213;1703;1077;x
-loc_0957;sea_0213;1756;1043;x
-loc_0970;sea_0227;1836;915;x
-loc_0997;sea_0232;1838;805;x
+pereplut;sea_0213;1756;1043;x
+tonnerre;sea_0227;1836;915;x
+salm;sea_0232;1838;805;x
 loc_1044;sea_0251;1870;641;x
-loc_1073;etolian_wind_sea_loc;1779;507;x
-loc_1096;sea_0273;1943;359;x
+tower_of_the_winds;etolian_wind_sea_loc;1779;507;x
+eiddon;sea_0273;1943;359;x
 baccala_loc;sea_0273;1983;344;x
-loc_1113;alba_delta_sea_loc;2044;272;x
-loc_1160;nilfgaard_sea_loc_01;2029;205;x
-loc_1186;sea_0302;2062;68;x
+nilfgaard;alba_delta_sea_loc;2044;272;x
+castel_graupain;nilfgaard_sea_loc_01;2029;205;x
+winnerburg;sea_0302;2062;68;x
 
 spikeroog;spikeroog_sea_loc_01;895;2424;x
 an_skellig;an_skellig_sea_loc_02;1115;2458;x
