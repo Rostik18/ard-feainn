@@ -1,0 +1,129 @@
+{
+  "_comment": "Goods by terrain class (mtn, hill, flat, wood) and coast (any non-mountain location touching the sea). Pools are cycled in sorted location order inside each province. Province entries override area entries.",
+  "_default": {
+    "mtn": ["iron", "stone", "copper"],
+    "hill": ["wool", "livestock", "wheat"],
+    "flat": ["wheat", "livestock", "legumes"],
+    "wood": ["lumber", "wild_game", "fur"],
+    "coast": ["fish", "wheat"]
+  },
+  "kovir_area": {
+    "mtn": ["silver", "tin", "iron"],
+    "hill": ["tin", "livestock", "wool"],
+    "flat": ["legumes", "livestock", "fiber_crops", "wheat"],
+    "wood": ["lumber", "fur", "wild_game"],
+    "coast": ["fish", "salt", "fish", "fur"]
+  },
+  "poviss": { "coast": ["amber", "salt", "fish"], "flat": ["salt", "legumes", "livestock"] },
+  "hengfors_league_area": {
+    "mtn": ["iron", "stone", "tin"],
+    "hill": ["livestock", "wool", "lead"],
+    "flat": ["millet", "legumes", "livestock", "wheat"],
+    "wood": ["lumber", "fur", "wild_game", "beeswax"],
+    "coast": ["fish", "salt", "fish"]
+  },
+  "kaedwen_area": {
+    "mtn": ["iron", "stone", "lead", "copper"],
+    "hill": ["wool", "livestock", "lead"],
+    "flat": ["millet", "livestock", "legumes", "wheat", "fur"],
+    "wood": ["lumber", "fur", "wild_game"]
+  },
+  "redania_area": {
+    "mtn": ["iron", "stone"],
+    "hill": ["wool", "livestock", "wheat"],
+    "flat": ["wheat", "wheat", "livestock", "fiber_crops", "beeswax", "legumes"],
+    "wood": ["lumber", "beeswax", "wild_game"],
+    "coast": ["fish", "wheat", "salt"]
+  },
+  "temeria_area": {
+    "mtn": ["iron", "stone"],
+    "hill": ["wool", "livestock", "fruit"],
+    "flat": ["wheat", "livestock", "legumes", "fruit", "wheat", "fiber_crops"],
+    "wood": ["lumber", "wild_game", "fur"],
+    "coast": ["fish", "wheat"]
+  },
+  "mahakam": {
+    "mtn": ["iron", "iron", "coal", "copper", "stone", "gems", "goods_gold", "marble"],
+    "hill": ["iron", "stone", "coal"],
+    "flat": ["livestock", "legumes"]
+  },
+  "velen": { "flat": ["legumes", "livestock", "millet", "fish"], "wood": ["lumber", "wild_game", "medicaments"], "hill": ["wool", "livestock"] },
+  "aedirn_area": {
+    "mtn": ["iron", "lead", "stone", "tin"],
+    "hill": ["wool", "lead", "livestock"],
+    "flat": ["wheat", "millet", "livestock", "legumes"],
+    "wood": ["lumber", "fur", "wild_game"]
+  },
+  "dol_blathanna": { "wood": ["lumber", "fruit", "medicaments", "wild_game"], "flat": ["fruit", "fiber_crops", "wheat"], "hill": ["fruit", "wool"], "mtn": ["stone", "iron"] },
+  "coast_kingdoms_area": {
+    "mtn": ["iron", "stone"],
+    "hill": ["wool", "livestock", "fish"],
+    "flat": ["wheat", "livestock", "fish", "legumes"],
+    "wood": ["lumber", "fur", "wild_game"],
+    "coast": ["fish", "salt", "wheat", "fish"]
+  },
+  "west_skellige": { "flat": ["fish", "wool", "fur"], "hill": ["wool", "fur"], "wood": ["lumber", "wild_game"], "coast": ["fish", "wool", "salt"], "mtn": ["iron", "stone"] },
+  "east_skellige": { "flat": ["fish", "wool", "fur"], "hill": ["wool", "fur"], "wood": ["lumber", "wild_game"], "coast": ["fish", "wool", "salt"], "mtn": ["iron", "stone"] },
+  "brokilon": { "flat": ["lumber", "beeswax", "medicaments"], "hill": ["lumber", "wild_game", "fur"], "wood": ["lumber", "wild_game", "beeswax", "medicaments", "fur"], "mtn": ["stone"], "coast": ["lumber", "wild_game"] },
+  "cintra_area": {
+    "mtn": ["iron", "stone", "tin"],
+    "hill": ["wool", "wine", "livestock"],
+    "flat": ["wheat", "livestock", "fruit", "wine"],
+    "wood": ["lumber", "wild_game", "fur"],
+    "coast": ["fish", "wheat", "salt"]
+  },
+  "sodden": { "flat": ["wine", "wheat", "wine"], "hill": ["wine", "wool"] },
+  "yelena_area": {
+    "mtn": ["iron", "copper", "stone"],
+    "hill": ["wool", "horses", "livestock"],
+    "flat": ["wheat", "livestock", "horses", "fiber_crops", "fruit"],
+    "wood": ["lumber", "wild_game", "fur"],
+    "coast": ["fish", "wheat", "salt"]
+  },
+  "gorgon_area": {
+    "mtn": ["iron", "copper", "stone", "goods_gold"],
+    "hill": ["wine", "wool", "livestock"],
+    "flat": ["wheat", "livestock", "fruit", "legumes"],
+    "wood": ["lumber", "wild_game", "fur"]
+  },
+  "beauclair": { "flat": ["wine", "olives", "fruit"], "hill": ["wine", "olives"], "wood": ["wine", "fruit"], "mtn": ["marble", "wine"] },
+  "ravello": { "flat": ["wine", "olives", "fruit"], "hill": ["wine", "olives"], "mtn": ["marble", "stone"] },
+  "mount_gorgon": { "mtn": ["iron", "goods_gold", "gems", "stone"], "hill": ["iron", "stone", "marble"] },
+  "tir_tochair_mountains": { "mtn": ["iron", "copper", "silver", "stone", "tin"], "hill": ["iron", "stone", "wool"], "flat": ["livestock", "legumes"], "wood": ["lumber", "fur"] },
+  "velda_valley_area": {
+    "mtn": ["iron", "stone", "marble"],
+    "hill": ["wine", "wool", "livestock"],
+    "flat": ["wheat", "horses", "livestock", "fruit", "wine"],
+    "wood": ["lumber", "wild_game", "fur"],
+    "coast": ["fish", "wheat", "salt"]
+  },
+  "maecht_area": {
+    "mtn": ["iron", "stone"],
+    "hill": ["wine", "livestock", "wool"],
+    "flat": ["wheat", "horses", "livestock", "wine"],
+    "wood": ["lumber", "wild_game"],
+    "coast": ["fish", "wheat"]
+  },
+  "geso_area": {
+    "mtn": ["iron", "marble", "stone"],
+    "hill": ["olives", "wine", "wool"],
+    "flat": ["wheat", "olives", "wine", "fruit", "horses"],
+    "wood": ["lumber", "wild_game", "fruit"],
+    "coast": ["fish", "olives", "salt"]
+  },
+  "etolian_plain_area": {
+    "mtn": ["iron", "stone", "marble"],
+    "hill": ["olives", "wine", "wool"],
+    "flat": ["wheat", "horses", "olives", "livestock", "wine"],
+    "wood": ["lumber", "wild_game"],
+    "coast": ["fish", "salt", "olives", "dyes"]
+  },
+  "nilfgaard_area": {
+    "mtn": ["marble", "iron", "stone", "copper"],
+    "hill": ["olives", "wine", "marble", "wool"],
+    "flat": ["wheat", "horses", "olives", "fruit", "fiber_crops", "wine", "wheat"],
+    "wood": ["lumber", "wild_game", "fruit"],
+    "coast": ["fish", "salt", "olives", "dyes"]
+  },
+  "lower_alba": { "flat": ["wheat", "clay", "fiber_crops", "horses"], "coast": ["fish", "clay", "dyes"] }
+}
