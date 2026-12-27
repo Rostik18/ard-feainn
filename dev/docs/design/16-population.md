@@ -1,6 +1,6 @@
 # 16. Population (year 1000)
 
-Status: **plan only**. Data: `dev/data/population_plan.csv`; tools: `dev/tools/plan_population.py` (model), `dev/tools/apply_population.py` (writes `main_menu/setup/1337/06_pops.txt`, which `setup/1000` includes; dry run by default, **not applied yet**).
+Status: **applied** to the mod on 2026-12-27 (re-run `plan_population.py` and `apply_population.py --write` after terrain or settlement changes). Data: `dev/data/population_plan.csv`; tools: `dev/tools/plan_population.py` (model), `dev/tools/apply_population.py` (writes `main_menu/setup/1000/06_pops.txt`; dry run by default).
 Units: EU5 pop sizes are in **thousands** (`size = 12.5` = 12,500 people).
 
 ## 1. Principles

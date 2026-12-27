@@ -1,6 +1,6 @@
 # 17. Great markets (market centres)
 
-Status: **plan only**. `ard-feainn/main_menu/setup/1337/03_markets.txt` is **not changed** (it still holds 8 placeholder markets from the map generator, one of them with the dead location `loc_0075`).
+Status: **applied** to `ard-feainn/main_menu/setup/1000/03_markets.txt` on 2026-12-27 (it replaced 8 placeholder markets from the map generator).
 Data: `dev/data/market_plan.csv`; tool: `dev/tools/plan_markets.py`. Owner's list of centres, 2026-12-27.
 
 ## 1. Centres
@@ -8,7 +8,7 @@ Data: `dev/data/market_plan.csv`; tool: `dev/tools/plan_markets.py`. Owner's lis
 Thirteen market centres, each a location that gets `add_market = <location>` in the start setup:
 `Pont_Vanis`, `hengfors`, `ard_carraigh`, `novigrad_loc`, `vizima_loc`, `vengerberg_loc`, `kaer_trolde`, `cidaris`, `cintra_loc`, `beauclair`, `metinna`, `maecht`, `nilfgaard`.
 
-Proposed `03_markets.txt` (to apply later):
+`03_markets.txt`:
 
 ```
 market_manager = {

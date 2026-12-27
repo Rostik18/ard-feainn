@@ -1,2 +1,16 @@
-# Ard Feainn start 1000: empty world on the generated map (v0.1). Reuses the generated 1337 files until countries are placed.
-include = "setup/1337/03_markets"
+# Ard Feainn great markets (dev/docs/design/17-great-markets.md)
+market_manager = {
+	add_market = Pont_Vanis
+	add_market = hengfors
+	add_market = ard_carraigh
+	add_market = novigrad_loc
+	add_market = vizima_loc
+	add_market = vengerberg_loc
+	add_market = kaer_trolde
+	add_market = cidaris
+	add_market = cintra_loc
+	add_market = beauclair
+	add_market = metinna
+	add_market = maecht
+	add_market = nilfgaard
+}
