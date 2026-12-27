@@ -1,7 +1,7 @@
 # 18. Peoples, cultures, languages and religions: population model for 1000
 
 Status: draft for owner review (Dec 2026). Extends doc 05 (concepts) with numbers; totals come from doc 16
-(about 5.29 million people). Data: `dev/data/culture_plan.csv`; generator: `dev/tools/plan_cultures.py`.
+(about 5.28 million people). Data: `dev/data/culture_plan.csv`; generator: `dev/tools/plan_cultures.py`.
 
 ## 0. The honest base line
 
@@ -21,58 +21,63 @@ EU5 has no race concept (checked in game files, doc 05), so each people is a cul
 
 | Kind | Cultures | Canon | Share of 1000 population |
 |---|---|---|---|
-| Humans, Northern (Nordlings) | temerian, redanian, novigradian, kaedweni, aedirnian, lyrian, cintran, cidarian, verdenese, velenese, kovirian, caingornese, maechtish | Term "Nordlings" is mostly Nilfgaardian. Only Rivians (Rivs), Vizimans, Caingornese, Barefielders and Kerack people are named `[fan]`. Common Speech `[fan]` | ~38% |
+| Humans, Northern (Nordlings) | temerian, redanian, kaedweni, aedirnian, lyrian, cintran, cidarian, verdenese, velenese, kovirian, caingornese, maechtish | Term "Nordlings" is mostly Nilfgaardian. Only Rivians (Rivs), Vizimans, Caingornese, Barefielders and Kerack people are named `[fan]`. Common Speech `[fan]` | ~36% |
 | Humans, Insular | skelliger | Clans, Freya, Skellige jargon of Hen Llinge `[fan]` | 0.5% |
-| Humans, Southern and Eastern fringe | nilfgaardian, ymlacian, vicovaran, etolian, gemmeran, gesoan, veldan, toussaintois, nazairi, metinnese, magturgan | Names of lands are canon, names of peoples are `[mod]` | ~55% |
-| Elves (Aen Seidhe) | aen_seidhe | Hen Llinge; Dol Blathanna and Kaedwen foothills last free lands (13th c.) `[fan]`; at 1000 they are more widespread | 4.0% |
-| Dwarves | dwarf | Mahakam clans, Dwarven Speech, smiths and bankers in cities `[fan]` | 1.1% |
-| Gnomes | gnome | Mahakam and Tir Tochair `[fan]` | 0.7% |
-| Halflings | halfling | Assimilated in human settlements `[fan]` | 1.0% |
+| Humans, Southern and Eastern fringe | nilfgaardian, ymlacian, vicovaran, etolian, gemmeran, gesoan, veldan, toussaintois, nazairi, metinnese, magturgan | Names of lands are canon, names of peoples are `[mod]` | ~46% |
+| Elves (Aen Seidhe) | aen_seidhe | Hen Llinge; Dol Blathanna and Kaedwen foothills last free lands (13th c.) `[fan]`; at 1000 they are more widespread | 10.4% |
+| Dwarves | dwarf | Mahakam clans, Dwarven Speech, smiths and bankers in cities `[fan]` | 2.2% |
+| Gnomes | gnome | Mahakam and Tir Tochair `[fan]` | 1.6% |
+| Halflings | halfling | Assimilated in human settlements `[fan]` | 2.3% |
 | Dryads | dryad | Brokilon only `[books]` | 0.1% |
 
 Not modelled in phase 1 (no land on the map): Aen Elle (left through the Sphere), Zerrikanians, Ofiri,
 Zangvebari, sirens, nereids, bruxae and other monsters.
-Non-humans are **6.8%** in total, i.e. one in fifteen. They are higher than in the late period because
-persecution starts only in the 13th century `[fan]`.
+Non-humans are **16.5%** in total (about one in six). Owner decision (27 Dec 2026): at 1000 the Landings are only
+~240 years old, so native peoples are much more numerous than in the late period, humans are fewer and
+some lands are still thinly settled (Velda valley population halved to 184k). Persecution starts only in the
+13th century `[fan]`. Elves are 15 to 18% in Aedirn, Kaedwen, Nilfgaard and Toussaint (Nilfgaard's own roots
+are partly Black Seidhe `[fan]`).
 
 ## 2. Cultures: size and homeland
 
-Population in thousands at 1000 (sum 5,289k). Share = percent of mod total.
+Population in thousands at 1000 (sum 5,278k). Share = percent of mod total.
 
-| Culture | Pop (k) | % | Homeland provinces (area) | Confidence |
+| Culture | Pop (k) | % | Homeland | Confidence |
 |---|---|---|---|---|
-| nilfgaardian | 522 | 9.9 | Nilfgaard, Lower Alba, Rowan, Winneburg | Medium (canon: core is small, `[fan]` mixed with Black Seidhe) |
-| temerian | 509 | 9.6 | Temeria area, Vizima, Maribor, Ellander | Medium |
-| toussaintois | 419 | 7.9 | Gorgon area: Beauclair, Ravello, Glevitzingen, Mount Gorgon | Low (only wine, knights, dukes) |
-| redanian | 376 | 7.1 | Tretogor, Oxenfurt, Knotgrass, Gelibol, Murivel | Medium |
-| cintran | 375 | 7.1 | Cintra, Armush, Attre, Riverdell, Strept, Sodden | Medium |
-| veldan | 330 | 6.2 | Velda valley: Claremont, Ebbing, Lete, Salm | Low |
-| gemmeran | 238 | 4.5 | Gemmera | Low |
-| gesoan | 229 | 4.3 | Geso: Amarillo, Glyswen, Magne Pass, Sarda | Low |
-| vicovaran | 224 | 4.2 | Vicovaro | Low |
-| etolian | 221 | 4.2 | Etolia, Baccala | Low |
-| metinnese | 215 | 4.1 | North and South Metinna | Medium (nomads become traders `[fan]`) |
-| aen_seidhe | 210 | 4.0 | everywhere, 86% in Dol Blathanna | Medium |
-| aedirnian | 201 | 3.8 | Aedirn area (Vengerberg, Hushberg, Asheberg) | Medium |
-| ymlacian | 179 | 3.4 | Ymlac | Low |
-| kaedweni | 170 | 3.2 | Kaedwen | Medium |
-| lyrian | 96 | 1.8 | Lyria, Rivia | Medium (Rivs `[fan]`) |
-| verdenese | 87 | 1.6 | Verden, Bremervoord, Kerack | Low |
-| nazairi | 85 | 1.6 | Nazair | Medium (fan lore on coast vs highland clans) |
-| magturgan | 84 | 1.6 | Mag Turga, Sudduth, Tergano | Low |
-| kovirian | 79 | 1.5 | Kovir, Poviss, Pont Vanis, Narok, Lan Exeter | Medium |
-| maechtish | 76 | 1.4 | Maecht, Thurn, Jealousy | Low |
-| caingornese | 73 | 1.3 | Hengfors League: Caingorn, Creyden, Barefield | Medium |
-| cidarian | 57 | 1.1 | Cidaris | Low |
-| dwarf | 56 | 1.1 | Mahakam, craftsmen in cities | Medium |
-| halfling | 55 | 1.0 | towns and farms everywhere | Low |
-| gnome | 36 | 0.7 | Mahakam, Tir Tochair | Low |
-| novigradian | 27 | 0.5 | Novigrad (city culture, optional) | Low |
-| velenese | 26 | 0.5 | Velen marshes | Low |
-| skelliger | 25 | 0.5 | West and East Skellige (the isles hold few locations) | High on identity, Low on numbers |
-| dryad | 4 | 0.1 | Brokilon | High |
+| aen_seidhe | 547 | 10.4 | everywhere; 86% of Dol Blathanna, 15 to 18% of Aedirn, Kaedwen, Nilfgaard and Toussaint | Medium |
+| temerian | 492 | 9.3 | maribor, vizima, carcano | Medium |
+| nilfgaardian | 463 | 8.8 | winneburg, lower_alba, rowan | Medium |
+| redanian | 383 | 7.3 | knotgrass, tretogor, gelibol | Medium (includes Novigrad) |
+| cintran | 365 | 6.9 | riverdell, cintra, armush | Low |
+| toussaintois | 361 | 6.8 | glevitzingen, beauclair, fiery_mountains_foothills | Low |
+| gesoan | 219 | 4.1 | glyswen, amarillo, sarda | Low |
+| gemmeran | 217 | 4.1 | gemmera, baccala | Low |
+| metinnese | 211 | 4.0 | north_metinna, south_metinna, thurn | Low |
+| vicovaran | 206 | 3.9 | vicovaro, baccala, winneburg | Low |
+| etolian | 196 | 3.7 | etolia, baccala | Low |
+| aedirnian | 177 | 3.3 | vengerberg, upper_aedirn, asheberg | Low |
+| ymlacian | 157 | 3.0 | ymlac | Low |
+| kaedweni | 153 | 2.9 | beaches_fields, gwenllech_lixela, shaerrawedd | Low |
+| veldan | 134 | 2.5 | lete, salm, claremont | Low |
+| halfling | 120 | 2.3 | towns and farms everywhere | Low |
+| dwarf | 114 | 2.2 | Mahakam, craftsmen in cities | Medium |
+| lyrian | 91 | 1.7 | lyria, rivia, sodden | Low |
+| gnome | 83 | 1.6 | Mahakam, Tir Tochair, cities | Low |
+| verdenese | 82 | 1.5 | verden, bremervoord, kerack | Low |
+| nazairi | 79 | 1.5 | nazair, tergano | Low |
+| magturgan | 78 | 1.5 | mag_turga, sudduth, tergano | Low |
+| kovirian | 73 | 1.4 | lan_exeter, narok, poviss | Low |
+| caingornese | 69 | 1.3 | creyden, caingorn, yamurlak | Low |
+| maechtish | 69 | 1.3 | thurn, maecht, jealousy | Low |
+| cidarian | 58 | 1.1 | cidaris, verden, kerack | Low |
+| ebbingian | 28 | 0.5 | ebbing | Low |
+| velenese | 26 | 0.5 | velen | Low |
+| skelliger | 25 | 0.5 | east_skellige, verden, west_skellige | High on identity, Low on numbers |
+| dryad | 5 | 0.1 | Brokilon | High |
 
 Notes:
+- Novigradian was dropped (owner: same people as the northern kingdoms); Novigrad is Redanian.
+- Velda valley is split: `ebbingian` (Ebbing province) and `veldan` (Claremont, Lete, Salm); both thinly settled.
 - Skellige is tiny because its islands are barren with few locations, which matches canon `[fan]`.
 - Dwarves in Mahakam are 82% of the province (only 5k people in Mahakam in total: five locations are
   impassable wasteland and the rest are holds). Most dwarves and gnomes live as craftsmen in human towns.
@@ -84,21 +89,21 @@ Notes:
 
 | Area | Pop (k) | Dominant cultures |
 |---|---|---|
-| nilfgaard | 748 | nilfgaardian 66%, ymlacian 24%, elves 6% |
-| etolian_plain | 735 | gemmeran 32%, etolian 30%, vicovaran 29% |
-| temeria | 589 | temerian 85%, velenese 4% |
-| gorgon (Toussaint region) | 495 | toussaintois 85% |
-| redania | 415 | redanian 86%, novigradian 7% |
-| cintra | 395 | cintran 90% |
-| velda_valley | 346 | veldan 95% |
-| aedirn | 306 | aedirnian 65%, lyrian 23%, elves 9% |
-| yelena | 287 | metinnese 35%, nazairi 30%, magturgan 29% |
-| geso | 240 | gesoan 95% |
-| maecht | 199 | metinnese 57%, maechtish 38% |
-| kaedwen | 185 | kaedweni 91%, elves 6% |
-| coast_kingdoms | 184 | verdenese 47%, cidarian 31%, skelliger 13% |
-| hengfors_league | 82 | caingornese 89% |
-| kovir | 81 | kovirian 93% |
+| nilfgaard_area | 771 | nilfgaardian 57%, ymlacian 20%, aen_seidhe 16% |
+| etolian_plain_area | 758 | gemmeran 29%, vicovaran 26%, etolian 26% |
+| temeria_area | 607 | temerian 80%, aen_seidhe 5%, velenese 4% |
+| gorgon_area | 511 | toussaintois 71%, aen_seidhe 15%, dwarf 4% |
+| redania_area | 427 | redanian 85%, aen_seidhe 7%, dwarf 2% |
+| cintra_area | 407 | cintran 85%, lyrian 6%, aen_seidhe 6% |
+| aedirn_area | 316 | aedirnian 56%, lyrian 21%, aen_seidhe 18% |
+| yelena_area | 296 | metinnese 33%, nazairi 27%, magturgan 26% |
+| geso_area | 247 | gesoan 89%, aen_seidhe 8%, halfling 2% |
+| maecht_area | 205 | metinnese 55%, maechtish 34%, aen_seidhe 7% |
+| kaedwen_area | 191 | kaedweni 79%, aen_seidhe 15%, dwarf 3% |
+| coast_kingdoms_area | 189 | verdenese 43%, cidarian 30%, skelliger 13% |
+| velda_valley_area | 184 | veldan 73%, ebbingian 15%, aen_seidhe 8% |
+| hengfors_league_area | 84 | caingornese 82%, aen_seidhe 8%, kovirian 4% |
+| kovir_area | 84 | kovirian 83%, aen_seidhe 10%, dwarf 3% |
 
 The South has more people than the North because the mod map places the dense, warm Alba and Etolian plains in
 the south, as in doc 16.
@@ -128,33 +133,28 @@ Result for the whole map:
 
 | Religion | Followers (k) | % |
 |---|---|---|
-| Melitele | 2,281 | 43.1 |
-| Local folk gods / pantheon | 1,733 | 32.8 |
-| Kreve | 521 | 9.9 |
-| Great Sun (minor cult) | 292 | 5.5 |
-| Elder faith | 200 | 3.8 |
-| Freya / Skellige gods | 164 | 3.1 |
-| Dwarven | 93 | 1.8 |
-| Brokilon | 4 | 0.1 |
+| melitele | 2092 | 39.6 |
+| folk | 1567 | 29.7 |
+| elder | 520 | 9.9 |
+| kreve | 473 | 9.0 |
+| great_sun | 264 | 5.0 |
+| dwarven | 197 | 3.7 |
+| freya | 161 | 3.1 |
+| brokilon | 5 | 0.1 |
 
 Regional shape: Melitele is strongest in Temeria and Ellander (70% of Temerians); Kreve is strongest among
 Kaedweni, Redanian and Kovirian courts (35 to 40%); Freya in Skellige (90%), Cidaris (40%) and Caingorn (35%);
 the Great Sun is concentrated at 15 to 25% in Nilfgaard and Ymlac.
 
-## 6. Open questions for the owner
+## 6. Owner decisions (27 Dec 2026)
 
-1. **Nilfgaard's faith at 1000.** Great Sun is a minor cult, so I give Nilfgaardians 25% Great Sun,
-   40% Melitele, 35% folk gods. If a source says the Alba valley worshipped something else (or that
-   Melitele was not there), change `REL['nilfgaardian']`.
-2. **Number of southern cultures.** Eleven proposed southern/steppe cultures are invented. Which are
-   distinct enough to keep? A cheap alternative is to merge Etolian, Gemmeran and Vicovaran into
-   one "Etolian-Plain" culture.
-3. **Novigradian** as its own culture (27k, optional) or merge into Redanian?
-4. **Toussaint** has 495k people: is it right that the Gorgon area is one culture, "Toussaintois"?
-5. **Ebbing / Velda valley:** one culture `veldan`, or separate Ebbing, Claremont and Lete?
-6. **Non-human share:** 6.8% is my estimate; if you find hints (pogroms, elf villages) for a different
-   ratio, tell me.
-7. **Slaves:** Nilfgaard slavery is applied later as a pop-type rule (doc 16), not as a culture.
+- Religions as modelled (section 5): kept. Nilfgaard's faith split stays 25% Great Sun / 40% Melitele / 35% folk.
+- The 11 invented southern/steppe cultures stay as they are.
+- Novigradian removed: Novigrad is Redanian.
+- Toussaint is one cultural group (mountain-locked) with a sizeable elven minority (15%).
+- Velda and Ebbing are separate cultures, thinly populated.
+- Year-1000 balance: more native peoples (elves 10.4%), fewer humans.
+- Still open: slaves in Nilfgaard come later as a pop-type rule (doc 16).
 
 ## 7. Next step if approved
 

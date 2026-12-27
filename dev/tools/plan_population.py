@@ -24,7 +24,7 @@ VEG = {'farmland': 1.3, 'grasslands': 1.0, 'woods': 0.6, 'forest': 0.35, 'sparse
 TOPO = {'flatland': 1.0, 'hills': 0.7, 'plateau': 0.8, 'wetlands': 0.5, 'mountains': 0.3}
 # Development of the area around 1000 (judgement, see doc 16 section 3)
 AREA = {'nilfgaard_area': 1.0, 'gorgon_area': 1.3, 'etolian_plain_area': 0.8, 'maecht_area': 1.0,
-        'velda_valley_area': 1.0, 'yelena_area': 0.9, 'geso_area': 0.8, 'cintra_area': 1.0,
+        'velda_valley_area': 0.5, 'yelena_area': 0.9, 'geso_area': 0.8, 'cintra_area': 1.0,
         'coast_kingdoms_area': 0.7, 'temeria_area': 1.1, 'redania_area': 1.0, 'aedirn_area': 0.9,
         'kaedwen_area': 0.6, 'kovir_area': 0.8, 'hengfors_league_area': 0.7}
 
