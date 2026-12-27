@@ -389,7 +389,7 @@ the_continent = {
 					dillmoor
 					ratsburg
 					rivia_steppe_loc
-					rivia_plateau_loc
+					otok_loc
 				}
 			}
 			coast_kingdoms_area = {

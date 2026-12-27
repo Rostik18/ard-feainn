@@ -332,8 +332,7 @@ potato = {
 		upper = 2
 	}
 
-	origin_in_new_world = yes
-	custom_tags = { new_world_goods }
+	# Ard Feainn: potatoes are available from the start (not a New World good); lore: Gemmera
 }
 
 livestock = {

@@ -16,9 +16,9 @@ lyria_steppe_loc,aedirn_area,lyria,flatland,grasslands,,millet,livestock,overrid
 scala,aedirn_area,lyria,flatland,grasslands,,livestock,fruit,override:Lyria: fruit and vegetables
 spalla,aedirn_area,lyria,flatland,grasslands,,iron,horses,override:Lyria: horse breeding
 dillmoor,aedirn_area,rivia,flatland,grasslands,,wheat,wheat,override:Rivia brewing grain
+otok_loc,aedirn_area,rivia,flatland,grasslands,,legumes,iron,"override:Otok (rename pending): industrial centre, foundries"
 ratsburg,aedirn_area,rivia,flatland,grasslands,,millet,livestock,override:Rivia
 rivia,aedirn_area,rivia,flatland,grasslands,,livestock,lumber,"override:Rivia: forests, crossbow stocks and brewing fuel"
-rivia_plateau_loc,aedirn_area,rivia,flatland,grasslands,,legumes,iron,"override:Otok (rename pending): industrial centre, foundries"
 rivia_steppe_loc,aedirn_area,rivia,flatland,grasslands,,wheat,wheat,override:Rivia brewing grain
 berg_aen_dal,aedirn_area,upper_aedirn,flatland,grasslands,,wheat,wheat,rule:flat
 hagge,aedirn_area,upper_aedirn,flatland,grasslands,,millet,millet,rule:flat
@@ -113,7 +113,7 @@ etolia_west_steppe,etolian_plain_area,etolia,flatland,farmland,,olives,olives,ru
 tower_of_the_winds,etolian_plain_area,etolia,flatland,farmland,y,salt,salt,rule:flat+coast
 eiddon_steppe,etolian_plain_area,gemmera,flatland,farmland,,wheat,wheat,rule:flat
 gemmera,etolian_plain_area,gemmera,flatland,farmland,,horses,livestock,override:Gemmera: hard cheeses
-gemmera_fields_loc_01,etolian_plain_area,gemmera,flatland,farmland,,olives,legumes,"override:Gemmera: vegetables (potato in lore, not in this era)"
+gemmera_fields_loc_01,etolian_plain_area,gemmera,flatland,farmland,,olives,potato,"override:Gemmera: potatoes (lore), allowed from day one"
 gemmera_fields_loc_02,etolian_plain_area,gemmera,flatland,farmland,,livestock,livestock,override:Gemmera: cheese
 gemmera_hills_loc,etolian_plain_area,gemmera,flatland,farmland,,wine,iron,override:Gemmera: dwarven forges
 gemmera_mountains_loc,etolian_plain_area,gemmera,flatland,farmland,,wheat,dimeritium,override:Gemmera: only southern dimeritium (Tir Tochair foothills)
@@ -325,7 +325,7 @@ zgraggen,redania_area,oxenfurt,flatland,farmland,,fiber_crops,fiber_crops,rule:f
 denesle,redania_area,tretogor,flatland,farmland,y,fish,fish,rule:flat+coast
 guamez_loc,redania_area,tretogor,flatland,farmland,,wheat,wheat,rule:flat
 roggeven,redania_area,tretogor,flatland,farmland,y,wheat,wheat,rule:flat+coast
-tretogor,redania_area,tretogor,flatland,farmland,,wheat,copper,"override:Tretogor: administrative capital, copper ore nearby"
+tretogor,redania_area,tretogor,flatland,farmland,,wheat,fiber_crops,"override:Tretogor: administrative capital, fibre crops (owner decision 2026-12-27)"
 angren_plateau_loc,temeria_area,angren,flatland,grasslands,,wheat,wheat,rule:flat
 angren_steppe_loc,temeria_area,angren,hills,sparse,,wool,wool,rule:hill
 caed_dhu,temeria_area,angren,flatland,grasslands,,livestock,livestock,rule:flat

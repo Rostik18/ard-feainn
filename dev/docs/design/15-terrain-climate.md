@@ -216,7 +216,7 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 - **asheberg**: asheberg flat/grass/cont; asheberg_gulet_fields flat/grass/cont; gulet flat/grass/cont; asheberg_mountains_loc flat/grass/cont; asheberg_plateau_loc_02 flat/grass/cont
 - **upper aedirn**: berg_aen_dal flat/grass/cont; hagge flat/grass/cont; kaikar flat/grass/cont; upper_aedirn_steppe_loc flat/grass/cont; tiel flat/grass/cont; vergen flat/grass/cont; vergen_tiel_fields flat/grass/cont
 - **dol blathanna**: dan_blathanna hills/forest/cont*; dol_blathanna_mountains_loc hills/forest/cont*; lower_posada flat/forest/cont*; upper_posada hills/forest/cont*
-- **rivia**: dillmoor flat/grass/cont; rivia_steppe_loc flat/grass/cont; rivia_plateau_loc flat/grass/cont; ratsburg flat/grass/cont; rivia flat/grass/cont
+- **rivia**: dillmoor flat/grass/cont; rivia_steppe_loc flat/grass/cont; otok_loc flat/grass/cont; ratsburg flat/grass/cont; rivia flat/grass/cont
 - **hushberg**: gwendeith flat/grass/cont; hoshberg flat/grass/cont; hushberg_steppe_loc flat/grass/cont
 - **lyria**: lyria_steppe_loc flat/grass/cont; lyria flat/grass/cont; scala flat/grass/cont; spalla flat/grass/cont
 
@@ -319,4 +319,4 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 ## Update 2026-12-27: harbours (owner research)
 
 `natural_harbor_suitability` (vanilla default 0.5; Stockholm 0.75) is meant to follow lore. Planned values in `dev/data/harbor_rules.csv`, **not applied**:
-Novigrad 1.0 (best harbour in the game), Baccala 0.9 (largest port of the Nilfgaard region), Pont Vanis 0.9 (ice-free, breakwaters), Lan Exeter 0.85, Cintra 0.85 (river-mouth port), Nilfgaard city 0.25 (poor harbour).
+Novigrad 1.0 (best harbour in the game), Baccala 0.9 (largest port of the Nilfgaard region), Pont Vanis 0.9 (ice-free, breakwaters), Lan Exeter 0.85, Cintra 0.85 (river-mouth port), Kaer Trolde 0.9 (good harbour of Skellige), Nilfgaard city 0.25 (poor harbour).

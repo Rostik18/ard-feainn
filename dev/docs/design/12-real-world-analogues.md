@@ -147,4 +147,4 @@ Rules of thumb `[mod]`:
 
 ## Update 2026-12-27: Rivia and Otok
 
-The owner's lore research names the industrial centre of Aedirn as **Otok** (west of Vengerberg, near the mountains). The location `rivia_plateau_loc` should be renamed `otok` (listed in `dev/data/pending_renames.csv`; apply everywhere when the mod is next changed).
+The owner's lore research names the industrial centre of Aedirn as **Otok** (west of Vengerberg, near the mountains). The location `rivia_plateau_loc` was renamed `otok_loc` in the mod on 2026-12-27.

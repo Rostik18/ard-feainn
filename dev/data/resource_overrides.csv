@@ -39,14 +39,14 @@ targo_cost,fish,Lan Exeter harbour fishing
 lan_exeter,salt,Lan Exeter exports salt and glass
 Talgar_flat,sand,Pont Vanis glass (sand for glassworks)
 talgar,fish,Pont Vanis fishing
-tretogor,copper,"Tretogor: administrative capital, copper ore nearby"
+tretogor,fiber_crops,"Tretogor: administrative capital, fibre crops (owner decision 2026-12-27)"
 novigrad_steppe_loc,wheat,Novigrad hinterland grain for bakeries and breweries
 novigrad_island_loc,fish,"Novigrad island: fish, small pop"
 vizima_loc,wheat,Vizima: mills; the manufactory is a later building
 la_valette,wheat,Kmet farms feeding the capital
 vizima_hills_loc,livestock,Vizima suburbs
 morky_waters,wild_game,Morky Waters marsh
-rivia_plateau_loc,iron,"Otok (rename pending): industrial centre, foundries"
+otok_loc,iron,"Otok (rename pending): industrial centre, foundries"
 rivia,lumber,"Rivia: forests, crossbow stocks and brewing fuel"
 dillmoor,wheat,Rivia brewing grain
 rivia_steppe_loc,wheat,Rivia brewing grain
@@ -110,7 +110,7 @@ baccala_loc,fish,Baccala: largest port of the region
 gemmera_mountains_loc,dimeritium,Gemmera: only southern dimeritium (Tir Tochair foothills)
 gemmera_hills_loc,iron,Gemmera: dwarven forges
 gemmera,livestock,Gemmera: hard cheeses
-gemmera_fields_loc_01,legumes,"Gemmera: vegetables (potato in lore, not in this era)"
+gemmera_fields_loc_01,potato,"Gemmera: potatoes (lore), allowed from day one"
 gemmera_fields_loc_02,livestock,Gemmera: cheese
 etolia_fields_loc,pearls,Gemmera coast pearl fishing (location uncertain)
 hengfors,fur,Hengfors: trade hub of hunters and trappers

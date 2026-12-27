@@ -227,7 +227,7 @@ cizmar = { topography = flatland vegetation = grasslands climate = oceanic relig
 brenna = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 solveiga_gate_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 kerack = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = wheat natural_harbor_suitability = 0.5 }
-rivia_plateau_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
+otok_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = legumes }
 tukaj_hills = { topography = mountain_wasteland vegetation = sparse climate = continental }
 kerack_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 wasteland_0020 = { topography = mountain_wasteland vegetation = sparse climate = continental }

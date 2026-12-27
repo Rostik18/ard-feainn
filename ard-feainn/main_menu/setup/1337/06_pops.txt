@@ -1562,7 +1562,7 @@ locations = {
 	kerack = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.741 }
 	}
-	rivia_plateau_loc = {
+	otok_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.322 }
 	}
 	loc_0523 = {
