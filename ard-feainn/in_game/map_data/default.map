@@ -255,7 +255,7 @@ sea_zones = {
 	sea_0303
 	hengfors_sea
 	yspaden_bay
-	loc_0269
+	kovir_coast_3_bay_loc
 	buina_bay
 	blue_sea_1
 	pontar_delta
@@ -326,7 +326,7 @@ sea_zones = {
 	faroe_sea_2
 	faroe_sea_1
 	mists_sea_brg
-	loc_0509
+	west_skellige_sea_bay_loc
 	faroe_sea_4
 	faroe_sea_5
 	kaer_trolde_harbor_sea_loc
@@ -368,13 +368,13 @@ impassable_mountains = {
 	proviss_dm
 	Greate_kestrel
 	kestrel_three_peaks
-	loc_0254
+	shaerrawedd_forest_loc
 	barefield_mountains_shield
 	east_kestrel_mountains
 	carbon_mt_loc
 	carbon_south_east_loc
-	loc_0471
-	loc_0374
+	velen_hills_loc
+	asheberg_plateau_loc_01
 	brokilon_forest_north_loc
 	east_skellige_rock_island_01
 	south_amell_mountains_loc
@@ -399,7 +399,7 @@ impassable_mountains = {
 	vicovaro_tir_torchain_mounth_loc
 	south_rowan_tir_tochair_mountain_loc
 	north_rowan_tir_tochair_mountain_loc
-	loc_1163
+	winneburg_mountains_loc_01
 	poviss_dragon_mountains_loc
 	malleore_north_dragon_mountains_loc
 	barefield_dragon_mountains_loc

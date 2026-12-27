@@ -466,7 +466,7 @@ The question: do mountains that nobody can cross get their own province, or are 
 
 What we know `[mod]` from the files in the repository:
 - The unit that is blocked is the **location**, not the province. `default.map` has an `impassable_mountains` list of location names, and a `non_ownable` list; both are lists of locations (research doc 04).
-- Location templates have wasteland topographies (`mountain_wasteland`, `hills_wasteland`, ...) and the generated map already puts `wasteland_####` locations **inside** the province definitions next to normal locations (46 cases, e.g. `province_001 = { loc_0001 loc_0017 wasteland_0004 }`).
+- Location templates have wasteland topographies (`mountain_wasteland`, `hills_wasteland`, ...) and the generated map already puts `wasteland_####` locations **inside** the province definitions next to normal locations (46 cases, e.g. `province_001 = { loc_0001 kaedwen_dragon_foothills_mountains_loc_02 wasteland_0004 }`).
 - A province in the game is made of the locations of one `province_definition` that one state owns. A wasteland location nobody can own would then be left out of that province in play. We have not seen this tested in game.
 
 Recommendation (to confirm with a small test, section 9):

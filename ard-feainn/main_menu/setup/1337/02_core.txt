@@ -7,7 +7,7 @@ institution_manager = {
 		}
 		legalism = {
 			active = yes
-			birth_place = loc_0628
+			birth_place = glevitzingen_steppe_loc_03
 		}
 		meritocracy = {
 			active = yes

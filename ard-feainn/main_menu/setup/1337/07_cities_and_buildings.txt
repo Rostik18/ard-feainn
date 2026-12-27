@@ -2,12 +2,12 @@
 locations = {
 	loc_0075 = { rank = town town_setup = german_coastal_town }
 	zavada = { rank = town town_setup = german_town }
-	loc_0559 = { rank = town town_setup = german_town }
+	solveiga_gate_hills_loc = { rank = town town_setup = german_town }
 	loc_0592 = { rank = town town_setup = german_coastal_town }
-	loc_0628 = { rank = town town_setup = german_town }
-	loc_0841 = { rank = town town_setup = german_coastal_town }
+	glevitzingen_steppe_loc_03 = { rank = town town_setup = german_town }
+	north_metinna_hills_loc_01 = { rank = town town_setup = german_coastal_town }
 	dun_dare = { rank = town town_setup = german_coastal_town }
-	loc_1044 = { rank = town town_setup = german_coastal_town }
+	etolia_fields_loc = { rank = town town_setup = german_coastal_town }
 }
 
 building_manager = {

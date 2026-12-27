@@ -66,7 +66,7 @@ the_continent = {
 				kovir_coast_3_province = {
 					sea_0032
 					sea_0033
-					loc_0269
+					kovir_coast_3_bay_loc
 					yspaden_bay
 					pont_vanis_sea_loc_01
 				}
@@ -101,7 +101,7 @@ the_continent = {
 				}
 				yamurlak_province = {
 					yspaden
-					loc_0123
+					yamurlak_barrens_loc
 					luton
 					blaviken
 					jamurlak
@@ -109,7 +109,7 @@ the_continent = {
 				caingorn_province = {
 					hengfors
 					crinfrid
-					loc_0155
+					caingorn_plateau_loc
 				}
 				creyden_province = {
 					Tancarville
@@ -122,15 +122,15 @@ the_continent = {
 			}
 			kaedwen_area = {
 				kaedwen_dragon_foothills_province = {
-					loc_0022
-					loc_0024
-					loc_0128
+					kaedwen_dragon_foothills_plateau_loc
+					kaedwen_dragon_foothills_barrens_loc_01
+					kaedwen_dragon_foothills_barrens_loc_05
 					wattweir
-					loc_0077
-					loc_0065
-					loc_0017
-					loc_0006
-					loc_0051
+					kaedwen_dragon_foothills_barrens_loc_04
+					kaedwen_dragon_foothills_barrens_loc_03
+					kaedwen_dragon_foothills_mountains_loc_02
+					kaedwen_dragon_foothills_mountains_loc_01
+					kaedwen_dragon_foothills_barrens_loc_02
 					Greate_kestrel
 					kaedwen_west_dragon_mountains_loc
 					kaedwen_north_east_dragon_mountains_loc
@@ -139,16 +139,16 @@ the_continent = {
 				ard_carraigh_province = {
 					daevon
 					ard_carraigh
-					loc_0085
+					ard_carraigh_barrens_loc
 					kaer_morhen
 					kaer_morhem_blue_mountains_loc
 				}
 				beaches_fields_province = {
-					loc_0159
+					beaches_fields_hills_loc
 					beeches
-					loc_0298
-					loc_0304
-					loc_0339
+					beaches_fields_steppe_loc_01
+					beaches_fields_steppe_loc_02
+					beaches_fields_steppe_loc_03
 					ravine_of_the_hydra
 					east_kestrel_mountains
 					wasteland_0011
@@ -156,24 +156,24 @@ the_continent = {
 				shaerrawedd_province = {
 					shaerrawedd
 					leyda
-					loc_0283
-					loc_0284
-					loc_0256
-					loc_0254
+					shaerrawedd_steppe_loc_01
+					shaerrawedd_steppe_loc_02
+					shaerrawedd_mountains_loc
+					shaerrawedd_forest_loc
 				}
 				ban_glean_province = {
 					ban_glean
-					loc_0306
+					ban_glean_steppe_loc
 					loc_muinne
 					est_haemlet
 					ban_ard
 					ban_glean_blue_mountains_loc
 				}
 				gwenllech_lixela_province = {
-					loc_0203
-					loc_0099
-					loc_0207
-					loc_0153
+					gwenllech_lixela_steppe_loc_01
+					gwenllech_lixela_barrens_loc_01
+					gwenllech_lixela_steppe_loc_02
+					gwenllech_lixela_barrens_loc_02
 					shaerrawedd_blue_mountains_loc
 				}
 			}
@@ -187,17 +187,17 @@ the_continent = {
 					wasteland_0009
 				}
 				knotgrass_province = {
-					loc_0296
+					knotgrass_mountains_loc
 					baldhorn
-					loc_0349
+					knotgrass_plateau_loc
 					coppertown
 					pindal
 					knotgrass_meadow_loc
 				}
 				drakenborg_province = {
 					drakenborg
-					loc_0294
-					loc_0262
+					drakenborg_hills_loc
+					drakenborg_steppe_loc
 				}
 				tretogor_province = {
 					roggeven
@@ -207,19 +207,19 @@ the_continent = {
 				}
 				novigrad_province = {
 					novigrad_loc
-					loc_0417
+					novigrad_steppe_loc
 					novigrad_island_loc
 				}
 				oxenfurt_province = {
 					oxenfurt_loc
-					loc_0422
+					oxenfurt_steppe_loc
 					foam
 					zgraggen
 					devils_ford
 				}
 				murivel_province = {
 					rinde
-					loc_0387
+					murivel_hills_loc
 					murivel
 					egremont
 				}
@@ -252,7 +252,7 @@ the_continent = {
 					white_orchard
 					morky_waters
 					la_valette
-					loc_0413
+					vizima_hills_loc
 				}
 				ellander_province = {
 					ellander
@@ -268,32 +268,32 @@ the_continent = {
 					anchor
 					dorian
 					thanedd_island
-					loc_0471
+					velen_hills_loc
 				}
 				napeys_province = {
 					napeys
 					petrelsteyn
 					rissberg
-					loc_0470
+					napeys_steppe_loc
 					vorune
 					tukaj_hills
 				}
 				maribor_province = {
 					maribor
 					cleves
-					loc_0475
+					maribor_steppe_loc
 					mortara_loc
 					burdorff
 					carreras
 					zavada
-					loc_0441
+					maribor_hills_loc
 					dorndal
 				}
 				angren_province = {
 					caed_dhu
-					loc_0541
+					angren_steppe_loc
 					dregsdon_east_fields
-					loc_0535
+					angren_plateau_loc
 					dregsdon
 					groundcherry_forest
 				}
@@ -309,7 +309,7 @@ the_continent = {
 					armeria
 					mayena
 					brenna
-					loc_0533
+					armeria_steppe_loc
 					old_bottoms_loc
 				}
 				brugge_province = {
@@ -318,8 +318,8 @@ the_continent = {
 					dillinger
 					kernow
 					burnt_stump
-					loc_0625
-					loc_0527
+					brugge_steppe_loc_02
+					brugge_steppe_loc_01
 				}
 				mahakam_province = {
 					carbon_mt_loc
@@ -342,7 +342,7 @@ the_continent = {
 					hagge
 					vergen
 					vergen_tiel_fields
-					loc_0369
+					upper_aedirn_steppe_loc
 					tiel
 					kaikar
 					berg_aen_dal
@@ -351,13 +351,13 @@ the_continent = {
 				asheberg_province = {
 					asheberg
 					asheberg_gulet_fields
-					loc_0374
-					loc_0414
-					loc_0420
+					asheberg_plateau_loc_01
+					asheberg_mountains_loc
+					asheberg_plateau_loc_02
 					gulet
 				}
 				dol_blathanna_province = {
-					loc_0397
+					dol_blathanna_mountains_loc
 					dan_blathanna
 					upper_posada
 					lower_posada
@@ -368,11 +368,11 @@ the_continent = {
 					vengerberg_loc
 					aldersberg
 					eysenlaan_vengerberg_fields
-					loc_0467
+					vengerberg_hills_loc
 					eysenlaan
 				}
 				hushberg_province = {
-					loc_0463
+					hushberg_steppe_loc
 					gwendeith
 					hoshberg
 					wasteland_0013
@@ -381,15 +381,15 @@ the_continent = {
 					lyria
 					spalla
 					scala
-					loc_0514
+					lyria_steppe_loc
 					liria_blue_mountains_loc
 				}
 				rivia_province = {
 					rivia
 					dillmoor
 					ratsburg
-					loc_0493
-					loc_0522
+					rivia_steppe_loc
+					rivia_plateau_loc
 				}
 			}
 			coast_kingdoms_area = {
@@ -397,7 +397,7 @@ the_continent = {
 					cidaris
 					caelf
 					little_marsh
-					loc_0499
+					cidaris_plateau_loc
 					vartburg
 					kerack
 				}
@@ -410,15 +410,15 @@ the_continent = {
 				kerack_province = {
 					cizmar
 					ansegis
-					loc_0524
-					loc_0539
+					kerack_steppe_loc
+					kerack_mountains_loc
 					tiberghien
 				}
 				verden_province = {
-					loc_0562
-					loc_0549
+					verden_steppe_loc_02
+					verden_steppe_loc_01
 					hamm
-					loc_0591
+					verden_steppe_loc_03
 					rozrog
 					bodrog
 					nastrog
@@ -482,7 +482,7 @@ the_continent = {
 					mists_sea_1
 					mists_sea_brg
 					faroe_sea_1
-					loc_0509
+					west_skellige_sea_bay_loc
 					faroe_sea_4
 					faroe_sea_3
 					faroe_sea_5
@@ -530,40 +530,40 @@ the_continent = {
 				cintra_province = {
 					cintra_islands_loc
 					cintra_loc
-					loc_0735
+					cintra_plateau_loc_02
 					hochebuz
-					loc_0700
-					loc_0677
+					cintra_plateau_loc_01
+					cintra_steppe_loc
 					coldwater
 				}
 				sodden_province = {
-					loc_0672
+					sodden_mountains_loc
 					sodden_steppe
-					loc_0631
+					sodden_steppe_loc
 				}
 				riverdell_province = {
 					kagen
 					kagen_east_forest
 					dankwood_wild
-					loc_0687
+					riverdell_hills_loc_01
 					kiedbrune
-					loc_0713
-					loc_0728
+					riverdell_steppe_loc
+					riverdell_hills_loc_02
 					slopes_amell_mountains_loc
 				}
 				strept_province = {
 					strept_valley
 					ortagor
-					loc_0775
+					strept_steppe_loc
 					tigg
 					stept_south_amell_mountains_loc
 					north_west_amell_mountains_loc
 				}
 				attre_province = {
 					attre
-					loc_0748
+					attre_steppe_loc
 					wasteland_0153
-					loc_0768
+					attre_hills_loc
 				}
 				cintra_coast_1_province = {
 					yaruga_delta_sea_loc
@@ -573,11 +573,11 @@ the_continent = {
 				}
 				armush_province = {
 					wasteland_0149
-					loc_0699
-					loc_0698
-					loc_0720
-					loc_0694
-					loc_0681
+					armush_steppe_loc_04
+					armush_steppe_loc_03
+					armush_plateau_loc
+					armush_steppe_loc_02
+					armush_steppe_loc_01
 					wasteland_0138
 					smallton_loc
 					wasteland_0150
@@ -593,31 +593,31 @@ the_continent = {
 			}
 			yelena_area = {
 				nazair_province = {
-					loc_0802
-					loc_0807
-					loc_0825
-					loc_0819
-					loc_0822
-					loc_0812
+					nazair_hills_loc_01
+					nazair_hills_loc_02
+					nazair_plateau_loc_03
+					nazair_plateau_loc_02
+					nazair_forest_loc
+					nazair_steppe_loc
 					rhys_rhun
-					loc_0796
+					nazair_plateau_loc_01
 				}
 				mag_turga_province = {
 					tor_zirael_loc
 					mag_deira
 					assengard
-					loc_0779
-					loc_0751
+					mag_turga_steppe_loc_02
+					mag_turga_steppe_loc_01
 					neunreuth
 				}
 				north_metinna_province = {
 					metinna
 					metinna_north_hills
-					loc_0834
-					loc_0870
-					loc_0849
-					loc_0841
-					loc_0853
+					north_metinna_mountains_loc_01
+					north_metinna_hills_loc_03
+					north_metinna_hills_loc_02
+					north_metinna_hills_loc_01
+					north_metinna_mountains_loc_02
 				}
 				yelena_coast_1_province = {
 					sea_0160
@@ -633,14 +633,14 @@ the_continent = {
 					curavista_loc
 					sudduth_fields
 					sudduth_fields_east
-					loc_0811
+					sudduth_steppe_loc
 					wasteland_0154
 					martblanc_and_sansmerci_pass
-					loc_0824
+					sudduth_hills_loc
 				}
 				tergano_province = {
 					tergano
-					loc_0808
+					tergano_forest_loc
 					theodula_pass
 					south_amell_mountains_loc
 					wasteland_0152
@@ -650,20 +650,20 @@ the_continent = {
 			gorgon_area = {
 				glevitzingen_province = {
 					glevitzingen
-					loc_0544
-					loc_0628
-					loc_0599
-					loc_0589
-					loc_0680
-					loc_0697
+					glevitzingen_steppe_loc_01
+					glevitzingen_steppe_loc_03
+					glevitzingen_hills_loc_01
+					glevitzingen_steppe_loc_02
+					glevitzingen_hills_loc_02
+					glevitzingen_steppe_loc_04
 					north_tir_tochair_mountains_loc
 				}
 				solveiga_gate_province = {
-					loc_0495
-					loc_0525
-					loc_0518
-					loc_0559
-					loc_0581
+					solveiga_gate_steppe_loc_01
+					solveiga_gate_plateau_loc
+					solveiga_gate_steppe_loc_02
+					solveiga_gate_hills_loc
+					solveiga_gate_steppe_loc_03
 					solveriga_gate_north_loc
 					solveiga_south_blue_mountains_loc
 					solveiga_north_blue_mountains_loc
@@ -674,7 +674,7 @@ the_continent = {
 					gervanted_pass
 					vedette
 					dun_tynne
-					loc_0780
+					mount_gorgon_hills_loc
 					caed_myrkvid_loc
 					vedette_tir_tochair_mountains_loc
 				}
@@ -692,30 +692,30 @@ the_continent = {
 					pomerol_tir_tochair_mountains_loc
 				}
 				tir_tochair_mountains_province = {
-					loc_0858
-					loc_0833
-					loc_0856
-					loc_0842
-					loc_0837
+					tir_tochair_mountains_hills_loc_02
+					tir_tochair_mountains_forest_loc_01
+					tir_tochair_mountains_forest_loc_03
+					tir_tochair_mountains_hills_loc_01
+					tir_tochair_mountains_forest_loc_02
 					tir_tochair_south_mountains_loc_01
 					tir_tochair_sylte_source_loc
 				}
 				fiery_mountains_foothills_province = {
 					solveriga_gate_south_loc
-					loc_0670
-					loc_0704
-					loc_0706
-					loc_0724
-					loc_0767
+					fiery_mountains_foothills_hills_loc
+					fiery_mountains_foothills_steppe_loc_01
+					fiery_mountains_foothills_plateau_loc
+					fiery_mountains_foothills_steppe_loc_02
+					fiery_mountains_foothills_mountains_loc
 					wasteland_0101
 					fiery_mountains_foothills_loc_01
 					fiery_mountains_foothills_loc_02
 				}
 				elskerderg_province = {
-					loc_0795
-					loc_0818
-					loc_0813
-					loc_0835
+					elskerderg_steppe_loc
+					elskerderg_plateau_loc_01
+					elskerderg_forest_loc
+					elskerderg_plateau_loc_02
 					elskerderg_loc_01
 					zerrikania_desert_pass_loc
 					elskerderg_mountains_loc
@@ -725,36 +725,36 @@ the_continent = {
 		the_alba_region = {
 			velda_valley_area = {
 				lete_province = {
-					loc_0896
-					loc_0887
-					loc_0918
-					loc_0905
-					loc_0932
-					loc_0939
+					lete_hills_loc
+					lete_forest_loc_01
+					lete_forest_loc_02
+					lete_mountains_loc
+					lete_fields_loc
+					lete_plateau_loc
 					dun_dare
 					late_highlands_loc
 				}
 				claremont_province = {
-					loc_0901
+					claremont_hills_loc_01
 					fano
 					claremont
 					unicorn
-					loc_0933
-					loc_0951
+					claremont_mountains_loc
+					claremont_hills_loc_02
 					claremont_highlands_loc
 				}
 				ebbing_province = {
 					malhoun
 					ebbing_valley_west
 					ebbing_valley_east
-					loc_0976
+					ebbing_hills_loc
 				}
 				salm_province = {
 					pereplut
 					tonnerre
-					loc_0977
+					salm_fields_loc_01
 					stygga_castle
-					loc_0987
+					salm_fields_loc_02
 					salm
 					stugga_mountains_loc
 					wasteland_0159
@@ -781,28 +781,28 @@ the_continent = {
 				south_metinna_province = {
 					forgeham
 					tegamo
-					loc_0843
-					loc_0892
-					loc_0927
+					south_metinna_plateau_loc
+					south_metinna_forest_loc_02
+					south_metinna_forest_loc_04
 					loredo
-					loc_0911
-					loc_0891
+					south_metinna_forest_loc_03
+					south_metinna_forest_loc_01
 				}
 				jealousy_province = {
 					jealousy
-					loc_0943
+					jealousy_hills_loc
 				}
 				maecht_province = {
 					maecht
-					loc_0953
+					maecht_hills_loc
 					dudno
 				}
 				thurn_province = {
 					thurn
-					loc_0926
-					loc_0936
+					thurn_fields_loc
+					thurn_hills_loc_01
 					rocayne
-					loc_0956
+					thurn_hills_loc_02
 				}
 			}
 			geso_area = {
@@ -810,28 +810,28 @@ the_continent = {
 					amarillo
 					druigh
 					tyffi
-					loc_0908
+					amarillo_forest_loc
 					amarillo_north_hills
 				}
 				sarda_province = {
 					sarda
-					loc_0890
-					loc_0886
+					sarda_plateau_loc
+					sarda_forest_loc
 					new_forge
-					loc_0861
+					sarda_hills_loc
 					sarda_tir_tochair_mountain_loc
 				}
 				glyswen_province = {
 					glyswen
-					loc_0895
-					loc_0872
+					glyswen_forest_loc
+					glyswen_plateau_loc
 					fen_aspra
 					glyswen_north_tir_tochair_mounth_loc
 					glyswen_south_tir_tochair_mounth_loc
 				}
 				magne_pass_province = {
-					loc_0960
-					loc_0958
+					magne_pass_fields_loc
+					magne_pass_mountains_loc
 					magne
 					mt_anur_loc
 					magne_tir_tochair_moutain_range_loc
@@ -840,31 +840,31 @@ the_continent = {
 			etolian_plain_area = {
 				gemmera_province = {
 					gemmera
-					loc_1003
-					loc_1025
+					gemmera_hills_loc
+					gemmera_mountains_loc
 					eiddon_steppe
-					loc_1010
-					loc_0984
+					gemmera_fields_loc_02
+					gemmera_fields_loc_01
 				}
 				etolia_province = {
 					tower_of_the_winds
 					etolia_west_steppe
-					loc_1044
+					etolia_fields_loc
 					daerlan
 					etolia_east_steppe
 				}
 				baccala_province = {
 					baccala_loc
 					eiddon
-					loc_1087
+					baccala_fields_loc
 					karkhiv
 				}
 				vicovaro_province = {
 					vicovaro
-					loc_1081
+					vicovaro_hills_loc
 					darn_dyffra
-					loc_1011
-					loc_0981
+					vicovaro_mountains_loc
+					vicovaro_fields_loc
 					wasteland_0158
 					vicovaro_east_loc
 					vicovaro_tir_torchain_mounth_loc
@@ -886,26 +886,26 @@ the_continent = {
 					nilfgaard
 					castel_graupain
 					tarnhann
-					loc_1094
+					nilfgaard_mountains_loc
 				}
 				winneburg_province = {
 					winnerburg
-					loc_1218
-					loc_1196
-					loc_1214
-					loc_1163
+					winneburg_fields_loc
+					winneburg_mountains_loc_02
+					winneburg_hills_loc
+					winneburg_mountains_loc_01
 				}
 				ymlac_province = {
 					loc_grim
 					darn_ruach
-					loc_1106
+					ymlac_fields_loc
 					ymlac_steppe
 					darn_ymlac
 					liddertal
 				}
 				rowan_province = {
-					loc_1141
-					loc_1080
+					rowan_fields_loc
+					rowan_hills_loc
 					darn_rowan_loc
 					north_rowan_tir_tochair_mountain_loc
 					south_rowan_tir_tochair_mountain_loc
@@ -917,10 +917,10 @@ the_continent = {
 					nilfgaard_sea_loc_01
 				}
 				lower_alba_province = {
-					loc_1116
-					loc_1138
+					lower_alba_mountains_loc
+					lower_alba_fields_loc_01
 					viroleda
-					loc_1155
+					lower_alba_fields_loc_02
 				}
 			}
 		}

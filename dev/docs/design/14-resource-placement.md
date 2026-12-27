@@ -75,9 +75,9 @@ Marked with `*` in section 5. Confidence: Dimeritium, silver, amber, salt, iron:
 | `novigrad_loc` | fish | Novigrad: grain port and harbour |
 | `kaer_morhen` | silver | Kaer Morhen: witcher stronghold |
 | `thanedd_island` | stone | Thanedd Island |
-| `loc_0631` | wine | Sodden vineyards |
+| `sodden_steppe_loc` | wine | Sodden vineyards |
 | `sodden_steppe` | livestock | Sodden steppe is grassland |
-| `loc_0905` | goods_gold | Velda Valley mountain; keeps the gold the generator placed (coinage) |
+| `lete_mountains_loc` | goods_gold | Velda Valley mountain; keeps the gold the generator placed (coinage) |
 
 ---
 
@@ -126,74 +126,74 @@ Format: `location good`. A trailing `*` marks a hand-placed site. The same data,
 
 ### aedirn area
 
-- **asheberg**: asheberg lumber, asheberg_gulet_fields iron, gulet wheat, loc_0414 lead, loc_0420 fur
-- **dol blathanna**: dan_blathanna lumber, loc_0397 stone, lower_posada fruit, upper_posada iron
-- **hushberg**: gwendeith wheat, hoshberg iron, loc_0463 millet
-- **lyria**: loc_0514 wheat, lyria iron, scala millet, spalla lead
-- **rivia**: dillmoor wheat, loc_0493 millet, loc_0522 lumber, ratsburg livestock, rivia legumes
-- **upper aedirn**: berg_aen_dal lumber, hagge wheat, kaikar millet, loc_0369 livestock, tiel legumes, vergen fur, vergen_tiel_fields wild_game
-- **vengerberg**: aldersberg lumber, eysenlaan fur, eysenlaan_vengerberg_fields wheat, loc_0467 wild_game, vengerberg_loc millet
+- **asheberg**: asheberg lumber, asheberg_gulet_fields iron, gulet wheat, asheberg_mountains_loc lead, asheberg_plateau_loc_02 fur
+- **dol blathanna**: dan_blathanna lumber, dol_blathanna_mountains_loc stone, lower_posada fruit, upper_posada iron
+- **hushberg**: gwendeith wheat, hoshberg iron, hushberg_steppe_loc millet
+- **lyria**: lyria_steppe_loc wheat, lyria iron, scala millet, spalla lead
+- **rivia**: dillmoor wheat, rivia_steppe_loc millet, rivia_plateau_loc lumber, ratsburg livestock, rivia legumes
+- **upper aedirn**: berg_aen_dal lumber, hagge wheat, kaikar millet, upper_aedirn_steppe_loc livestock, tiel legumes, vergen fur, vergen_tiel_fields wild_game
+- **vengerberg**: aldersberg lumber, eysenlaan fur, eysenlaan_vengerberg_fields wheat, vengerberg_hills_loc wild_game, vengerberg_loc millet
 
 ### cintra area
 
-- **armush**: loc_0681 wheat, loc_0694 livestock, loc_0698 fruit, loc_0699 wine, loc_0720 lumber, smallton_loc wheat
-- **attre**: attre fish, loc_0748 wheat, loc_0768 wheat
-- **cintra**: cintra_islands_loc fish, cintra_loc wheat, coldwater lumber, hochebuz wild_game, loc_0677 salt, loc_0700 fur, loc_0735 fish
-- **riverdell**: dankwood_wild wheat, kagen livestock, kagen_east_forest fruit, kiedbrune wine, loc_0687 lumber, loc_0713 wheat, loc_0728 wild_game
-- **sodden**: loc_0631 wine*, loc_0672 iron, sodden_steppe livestock*
-- **strept**: loc_0775 wheat, ortagor lumber, strept_valley wild_game, tigg fur
+- **armush**: armush_steppe_loc_01 wheat, armush_steppe_loc_02 livestock, armush_steppe_loc_03 fruit, armush_steppe_loc_04 wine, armush_plateau_loc lumber, smallton_loc wheat
+- **attre**: attre fish, attre_steppe_loc wheat, attre_hills_loc wheat
+- **cintra**: cintra_islands_loc fish, cintra_loc wheat, coldwater lumber, hochebuz wild_game, cintra_steppe_loc salt, cintra_plateau_loc_01 fur, cintra_plateau_loc_02 fish
+- **riverdell**: dankwood_wild wheat, kagen livestock, kagen_east_forest fruit, kiedbrune wine, riverdell_hills_loc_01 lumber, riverdell_steppe_loc wheat, riverdell_hills_loc_02 wild_game
+- **sodden**: sodden_steppe_loc wine*, sodden_mountains_loc iron, sodden_steppe livestock*
+- **strept**: strept_steppe_loc wheat, ortagor lumber, strept_valley wild_game, tigg fur
 
 ### coast kingdoms area
 
 - **bremervoord**: bremervood_loc fish, ravelin salt, roggeveen wheat, vole fish
 - **brokilon**: brokilon_mid_forest_loc lumber, brokilon_west_forest_corridor_loc lumber, col_serrai wild_game, craag_an beeswax, duen_canell medicaments
-- **cidaris**: caelf fish, cidaris salt, kerack wheat, little_marsh fish, loc_0499 lumber, vartburg wheat
+- **cidaris**: caelf fish, cidaris salt, kerack wheat, little_marsh fish, cidaris_plateau_loc lumber, vartburg wheat
 - **east skellige**: an_skellig fish, blandate_loc wool, faroe salt, gedyneith_loc fish, hindersfiall wool, kaer_trolde iron
-- **kerack**: ansegis wheat, cizmar livestock, loc_0524 fish, loc_0539 iron, tiberghien salt
-- **verden**: bodrog fish, hamm iron, loc_0549 wheat, loc_0562 salt, loc_0591 livestock, nastrog wheat, rozrog fish
+- **kerack**: ansegis wheat, cizmar livestock, kerack_steppe_loc fish, kerack_mountains_loc iron, tiberghien salt
+- **verden**: bodrog fish, hamm iron, verden_steppe_loc_01 wheat, verden_steppe_loc_02 salt, verden_steppe_loc_03 livestock, nastrog wheat, rozrog fish
 - **west skellige**: aringbjorn fish, fayrlund_loc wool, fyresdal_loc salt, holmsteins_loc fish, isle_of_mists_loc wool, spikeroog salt, undvik fish
 
 ### etolian plain area
 
-- **baccala**: baccala_loc fish, eiddon salt, karkhiv wheat, loc_1087 horses
-- **etolia**: daerlan wheat, etolia_east_steppe lumber, etolia_west_steppe horses, loc_1044 fish, tower_of_the_winds iron
-- **gemmera**: eiddon_steppe olives, gemmera wine, loc_0984 wheat, loc_1003 wool, loc_1010 horses, loc_1025 iron
-- **vicovaro**: darn_dyffra wheat, loc_0981 horses, loc_1011 iron, loc_1081 olives, vicovaro olives, vicovaro_east_loc livestock
+- **baccala**: baccala_loc fish, eiddon salt, karkhiv wheat, baccala_fields_loc horses
+- **etolia**: daerlan wheat, etolia_east_steppe lumber, etolia_west_steppe horses, etolia_fields_loc fish, tower_of_the_winds iron
+- **gemmera**: eiddon_steppe olives, gemmera wine, gemmera_fields_loc_01 wheat, gemmera_hills_loc wool, gemmera_fields_loc_02 horses, gemmera_mountains_loc iron
+- **vicovaro**: darn_dyffra wheat, vicovaro_fields_loc horses, vicovaro_mountains_loc iron, vicovaro_hills_loc olives, vicovaro olives, vicovaro_east_loc livestock
 
 ### geso area
 
-- **amarillo**: amarillo lumber, amarillo_north_hills wild_game, druigh olives, loc_0908 fruit, tyffi lumber
-- **glyswen**: fen_aspra olives, glyswen wheat, loc_0872 lumber, loc_0895 wild_game
-- **magne pass**: loc_0958 iron, loc_0960 wheat, magne olives
-- **sarda**: loc_0861 lumber, loc_0886 wild_game, loc_0890 fruit, new_forge iron, sarda lumber
+- **amarillo**: amarillo lumber, amarillo_north_hills wild_game, druigh olives, amarillo_forest_loc fruit, tyffi lumber
+- **glyswen**: fen_aspra olives, glyswen wheat, glyswen_plateau_loc lumber, glyswen_forest_loc wild_game
+- **magne pass**: magne_pass_mountains_loc iron, magne_pass_fields_loc wheat, magne olives
+- **sarda**: sarda_hills_loc lumber, sarda_forest_loc wild_game, sarda_plateau_loc fruit, new_forge iron, sarda lumber
 
 ### gorgon area
 
 - **beauclair**: beauclair wine*, corvo wine*, pomerol wine*, toussaint_vineyards wine*
-- **elskerderg**: elskerderg_loc_01 wheat, loc_0795 livestock, loc_0813 lumber, loc_0818 wild_game, loc_0835 fur, zerrikania_desert_pass_loc fruit
-- **fiery mountains foothills**: fiery_mountains_foothills_loc_01 wheat, fiery_mountains_foothills_loc_02 livestock, loc_0670 lumber, loc_0704 fruit, loc_0706 wild_game, loc_0724 legumes, loc_0767 iron, solveriga_gate_south_loc wheat
-- **glevitzingen**: glevitzingen wheat, loc_0544 livestock, loc_0589 fruit, loc_0599 lumber, loc_0628 legumes, loc_0680 wild_game, loc_0697 wheat
-- **mount gorgon**: belhaven wheat, caed_myrkvid_loc livestock, dun_tynne fruit, gervanted_pass legumes, loc_0780 lumber, vedette wheat
+- **elskerderg**: elskerderg_loc_01 wheat, elskerderg_steppe_loc livestock, elskerderg_forest_loc lumber, elskerderg_plateau_loc_01 wild_game, elskerderg_plateau_loc_02 fur, zerrikania_desert_pass_loc fruit
+- **fiery mountains foothills**: fiery_mountains_foothills_loc_01 wheat, fiery_mountains_foothills_loc_02 livestock, fiery_mountains_foothills_hills_loc lumber, fiery_mountains_foothills_steppe_loc_01 fruit, fiery_mountains_foothills_plateau_loc wild_game, fiery_mountains_foothills_steppe_loc_02 legumes, fiery_mountains_foothills_mountains_loc iron, solveriga_gate_south_loc wheat
+- **glevitzingen**: glevitzingen wheat, glevitzingen_steppe_loc_01 livestock, glevitzingen_steppe_loc_02 fruit, glevitzingen_hills_loc_01 lumber, glevitzingen_steppe_loc_03 legumes, glevitzingen_hills_loc_02 wild_game, glevitzingen_steppe_loc_04 wheat
+- **mount gorgon**: belhaven wheat, caed_myrkvid_loc livestock, dun_tynne fruit, gervanted_pass legumes, mount_gorgon_hills_loc lumber, vedette wheat
 - **ravello**: castel_ravello wine*, fox_hollow_loc wine, malheur_pass olives
-- **solveiga gate**: loc_0495 wheat, loc_0518 livestock, loc_0525 lumber, loc_0559 wild_game, loc_0581 fruit, solveriga_gate_north_loc fur
-- **tir tochair mountains**: loc_0833 lumber, loc_0837 fur, loc_0842 lumber, loc_0856 fur, loc_0858 lumber
+- **solveiga gate**: solveiga_gate_steppe_loc_01 wheat, solveiga_gate_steppe_loc_02 livestock, solveiga_gate_plateau_loc lumber, solveiga_gate_hills_loc wild_game, solveiga_gate_steppe_loc_03 fruit, solveriga_gate_north_loc fur
+- **tir tochair mountains**: tir_tochair_mountains_forest_loc_01 lumber, tir_tochair_mountains_forest_loc_02 fur, tir_tochair_mountains_hills_loc_01 lumber, tir_tochair_mountains_forest_loc_03 fur, tir_tochair_mountains_hills_loc_02 lumber
 
 ### hengfors league area
 
 - **barefield**: Barefield_Town millet, Barefield_corridor legumes, Braa_flat livestock, Chiava_flat wheat
-- **caingorn**: crinfrid millet, hengfors iron, loc_0155 livestock
+- **caingorn**: crinfrid millet, hengfors iron, caingorn_plateau_loc livestock
 - **creyden**: Creyden_Brea_Bank millet, Creyden_forest legumes, Creyden_town livestock, Tancarville wheat, creyden_flat millet
 - **malleore**: Creigiau millet, Malleore_Corridor legumes, Malleore_forest livestock, Malleore_town wheat
-- **yamurlak**: blaviken fish, jamurlak livestock, loc_0123 millet, luton salt, yspaden fish
+- **yamurlak**: blaviken fish, jamurlak livestock, yamurlak_barrens_loc millet, luton salt, yspaden fish
 
 ### kaedwen area
 
-- **ard carraigh**: ard_carraigh wool, daevon livestock, kaer_morhen silver*, loc_0085 millet
-- **ban glean**: ban_ard millet, ban_glean lumber, est_haemlet fur, loc_0306 livestock, loc_muinne legumes
-- **beaches fields**: beeches millet, loc_0159 wool, loc_0298 livestock, loc_0304 legumes, loc_0339 wheat, ravine_of_the_hydra fur
-- **gwenllech lixela**: loc_0099 millet, loc_0153 livestock, loc_0203 legumes, loc_0207 wheat
-- **kaedwen dragon foothills**: loc_0006 iron, loc_0017 stone, loc_0022 wool, loc_0024 millet, loc_0051 livestock, loc_0065 legumes, loc_0077 wheat, loc_0128 fur, wattweir millet
-- **shaerrawedd**: leyda millet, loc_0256 iron, loc_0283 livestock, loc_0284 legumes, shaerrawedd wheat
+- **ard carraigh**: ard_carraigh wool, daevon livestock, kaer_morhen silver*, ard_carraigh_barrens_loc millet
+- **ban glean**: ban_ard millet, ban_glean lumber, est_haemlet fur, ban_glean_steppe_loc livestock, loc_muinne legumes
+- **beaches fields**: beeches millet, beaches_fields_hills_loc wool, beaches_fields_steppe_loc_01 livestock, beaches_fields_steppe_loc_02 legumes, beaches_fields_steppe_loc_03 wheat, ravine_of_the_hydra fur
+- **gwenllech lixela**: gwenllech_lixela_barrens_loc_01 millet, gwenllech_lixela_barrens_loc_02 livestock, gwenllech_lixela_steppe_loc_01 legumes, gwenllech_lixela_steppe_loc_02 wheat
+- **kaedwen dragon foothills**: kaedwen_dragon_foothills_mountains_loc_01 iron, kaedwen_dragon_foothills_mountains_loc_02 stone, kaedwen_dragon_foothills_plateau_loc wool, kaedwen_dragon_foothills_barrens_loc_01 millet, kaedwen_dragon_foothills_barrens_loc_02 livestock, kaedwen_dragon_foothills_barrens_loc_03 legumes, kaedwen_dragon_foothills_barrens_loc_04 wheat, kaedwen_dragon_foothills_barrens_loc_05 fur, wattweir millet
+- **shaerrawedd**: leyda millet, shaerrawedd_mountains_loc iron, shaerrawedd_steppe_loc_01 livestock, shaerrawedd_steppe_loc_02 legumes, shaerrawedd wheat
 
 ### kovir area
 
@@ -204,57 +204,57 @@ Format: `location good`. A trailing `*` marks a hand-placed site. The same data,
 
 ### maecht area
 
-- **jealousy**: jealousy wine, loc_0943 livestock
-- **maecht**: dudno wheat, loc_0953 wine, maecht horses
-- **south metinna**: forgeham lumber, loc_0843 wild_game, loc_0891 lumber, loc_0892 wild_game, loc_0911 lumber, loc_0927 wild_game, loredo lumber, tegamo iron
-- **thurn**: loc_0926 wheat, loc_0936 wine, loc_0956 livestock, rocayne horses, thurn lumber
+- **jealousy**: jealousy wine, jealousy_hills_loc livestock
+- **maecht**: dudno wheat, maecht_hills_loc wine, maecht horses
+- **south metinna**: forgeham lumber, south_metinna_plateau_loc wild_game, south_metinna_forest_loc_01 lumber, south_metinna_forest_loc_02 wild_game, south_metinna_forest_loc_03 lumber, south_metinna_forest_loc_04 wild_game, loredo lumber, tegamo iron
+- **thurn**: thurn_fields_loc wheat, thurn_hills_loc_01 wine, thurn_hills_loc_02 livestock, rocayne horses, thurn lumber
 
 ### nilfgaard area
 
-- **lower alba**: loc_1116 marble, loc_1138 wheat, loc_1155 clay, viroleda fiber_crops
-- **nilfgaard**: castel_graupain fish, loc_1094 marble, nilfgaard iron, tarnhann lumber
-- **rowan**: darn_rowan_loc wheat, loc_1080 olives, loc_1141 horses
-- **winneburg**: loc_1196 marble, loc_1214 olives, loc_1218 wheat, winnerburg fish
-- **ymlac**: darn_ruach wheat, darn_ymlac horses, liddertal marble, loc_1106 olives, loc_grim fruit, ymlac_steppe fiber_crops
+- **lower alba**: lower_alba_mountains_loc marble, lower_alba_fields_loc_01 wheat, lower_alba_fields_loc_02 clay, viroleda fiber_crops
+- **nilfgaard**: castel_graupain fish, nilfgaard_mountains_loc marble, nilfgaard iron, tarnhann lumber
+- **rowan**: darn_rowan_loc wheat, rowan_hills_loc olives, rowan_fields_loc horses
+- **winneburg**: winneburg_mountains_loc_02 marble, winneburg_hills_loc olives, winneburg_fields_loc wheat, winnerburg fish
+- **ymlac**: darn_ruach wheat, darn_ymlac horses, liddertal marble, ymlac_fields_loc olives, loc_grim fruit, ymlac_steppe fiber_crops
 
 ### redania area
 
-- **drakenborg**: drakenborg wheat, loc_0262 wheat, loc_0294 lumber
+- **drakenborg**: drakenborg wheat, drakenborg_steppe_loc wheat, drakenborg_hills_loc lumber
 - **gelibol**: buina_valley wheat, esteken_manor wheat, gelibol livestock, mirt lumber, montecalvo fiber_crops
-- **knotgrass**: baldhorn fish, coppertown lumber, knotgrass_meadow_loc wheat, loc_0296 iron, loc_0349 wheat, pindal beeswax
-- **murivel**: egremont wheat, loc_0387 lumber, murivel wheat, rinde beeswax
-- **novigrad**: loc_0417 fish, novigrad_island_loc wheat, novigrad_loc fish*
-- **oxenfurt**: devils_ford lumber, foam beeswax, loc_0422 wheat, oxenfurt_loc medicaments*, zgraggen wild_game
+- **knotgrass**: baldhorn fish, coppertown lumber, knotgrass_meadow_loc wheat, knotgrass_mountains_loc iron, knotgrass_plateau_loc wheat, pindal beeswax
+- **murivel**: egremont wheat, murivel_hills_loc lumber, murivel wheat, rinde beeswax
+- **novigrad**: novigrad_steppe_loc fish, novigrad_island_loc wheat, novigrad_loc fish*
+- **oxenfurt**: devils_ford lumber, foam beeswax, oxenfurt_steppe_loc wheat, oxenfurt_loc medicaments*, zgraggen wild_game
 - **tretogor**: denesle fish, guamez_loc wheat, roggeven wheat, tretogor wheat
 
 ### temeria area
 
-- **angren**: caed_dhu iron, dregsdon lumber, dregsdon_east_fields wild_game, groundcherry_forest fur, loc_0535 lumber, loc_0541 wheat
-- **armeria**: armeria wheat, brenna livestock, loc_0533 legumes, mayena fruit, old_bottoms_loc wheat
-- **brugge**: brugge wheat, burnt_stump livestock, dillinger iron, kernow fish, loc_0527 legumes, loc_0625 fruit, vidort wheat
+- **angren**: caed_dhu iron, dregsdon lumber, dregsdon_east_fields wild_game, groundcherry_forest fur, angren_plateau_loc lumber, angren_steppe_loc wheat
+- **armeria**: armeria wheat, brenna livestock, armeria_steppe_loc legumes, mayena fruit, old_bottoms_loc wheat
+- **brugge**: brugge wheat, burnt_stump livestock, dillinger iron, kernow fish, brugge_steppe_loc_01 legumes, brugge_steppe_loc_02 fruit, vidort wheat
 - **carcano**: carcano iron, pass_of_klamat lumber, razwan wild_game, red_port stone, sodden_hill wheat
 - **ellander**: bondar wheat, ellander livestock, flotsam legumes, houtborg fruit, moen lumber, temple_of_melitele wheat, white_bridge wild_game
 - **mahakam**: carbon_south_west_loc coal*, carreras_eysenlaan_pass_loc stone*, mahakam_mountains_01 iron*, mahakam_mountains_loc_02 goods_gold*
-- **maribor**: burdorff wheat, carreras livestock, cleves legumes, dorndal fruit, loc_0441 lumber, loc_0475 wheat, maribor wild_game, mortara_loc fiber_crops, zavada fur
-- **napeys**: loc_0470 wheat, napeys livestock, petrelsteyn legumes, rissberg fruit, vorune wheat
+- **maribor**: burdorff wheat, carreras livestock, cleves legumes, dorndal fruit, maribor_hills_loc lumber, maribor_steppe_loc wheat, maribor wild_game, mortara_loc fiber_crops, zavada fur
+- **napeys**: napeys_steppe_loc wheat, napeys livestock, petrelsteyn legumes, rissberg fruit, vorune wheat
 - **pontaria**: acorn_bay iron, chippira lumber, crows_perch fish, findetann wheat, tegmond stone, windley livestock
 - **velen**: anchor fish, dorian lumber, gors_velen wheat, thanedd_island stone*
-- **vizima**: la_valette iron, loc_0413 lumber, morky_waters stone, vizima_loc wheat, white_orchard livestock
+- **vizima**: la_valette iron, vizima_hills_loc lumber, morky_waters stone, vizima_loc wheat, white_orchard livestock
 
 ### velda valley area
 
-- **claremont**: claremont wine, claremont_highlands_loc wheat, fano wool, loc_0901 lumber, loc_0933 iron, loc_0951 livestock, unicorn horses
-- **ebbing**: ebbing_valley_east wheat, ebbing_valley_west horses, loc_0976 wine, malhoun livestock
-- **lete**: dun_dare wine, late_highlands_loc wheat, loc_0887 fish, loc_0896 lumber, loc_0905 goods_gold*, loc_0918 wild_game, loc_0932 wheat, loc_0939 salt
-- **salm**: loc_0977 wheat, loc_0987 horses, pereplut fish, salm wheat, stygga_castle wine, tonnerre salt
+- **claremont**: claremont wine, claremont_highlands_loc wheat, fano wool, claremont_hills_loc_01 lumber, claremont_mountains_loc iron, claremont_hills_loc_02 livestock, unicorn horses
+- **ebbing**: ebbing_valley_east wheat, ebbing_valley_west horses, ebbing_hills_loc wine, malhoun livestock
+- **lete**: dun_dare wine, late_highlands_loc wheat, lete_forest_loc_01 fish, lete_hills_loc lumber, lete_mountains_loc goods_gold*, lete_forest_loc_02 wild_game, lete_fields_loc wheat, lete_plateau_loc salt
+- **salm**: salm_fields_loc_01 wheat, salm_fields_loc_02 horses, pereplut fish, salm wheat, stygga_castle wine, tonnerre salt
 
 ### yelena area
 
-- **mag turga**: assengard wheat, loc_0751 livestock, loc_0779 horses, mag_deira lumber, neunreuth fiber_crops, tor_zirael_loc fruit
-- **nazair**: loc_0796 lumber, loc_0802 fish, loc_0807 wild_game, loc_0812 wheat, loc_0819 fur, loc_0822 lumber, loc_0825 wild_game, rhys_rhun fur
-- **north metinna**: loc_0834 iron, loc_0841 fish, loc_0849 lumber, loc_0853 copper, loc_0870 wild_game, metinna fur, metinna_north_hills lumber
-- **sudduth**: curavista_loc wheat, loc_0811 livestock, loc_0824 lumber, martblanc_and_sansmerci_pass wild_game, sudduth_fields iron, sudduth_fields_east fur
-- **tergano**: loc_0808 lumber, tergano wheat, theodula_pass livestock
+- **mag turga**: assengard wheat, mag_turga_steppe_loc_01 livestock, mag_turga_steppe_loc_02 horses, mag_deira lumber, neunreuth fiber_crops, tor_zirael_loc fruit
+- **nazair**: nazair_plateau_loc_01 lumber, nazair_hills_loc_01 fish, nazair_hills_loc_02 wild_game, nazair_steppe_loc wheat, nazair_plateau_loc_02 fur, nazair_forest_loc lumber, nazair_plateau_loc_03 wild_game, rhys_rhun fur
+- **north metinna**: north_metinna_mountains_loc_01 iron, north_metinna_hills_loc_01 fish, north_metinna_hills_loc_02 lumber, north_metinna_mountains_loc_02 copper, north_metinna_hills_loc_03 wild_game, metinna fur, metinna_north_hills lumber
+- **sudduth**: curavista_loc wheat, sudduth_steppe_loc livestock, sudduth_hills_loc lumber, martblanc_and_sansmerci_pass wild_game, sudduth_fields iron, sudduth_fields_east fur
+- **tergano**: tergano_forest_loc lumber, tergano wheat, theodula_pass livestock
 
 ---
 

@@ -131,9 +131,9 @@ Almost all passable land is flat because the owner made the mountains impassable
 | `dan_blathanna` | hills / forest / continental | Dol Blathanna |
 | `lower_posada` | flatland / forest / continental | Dol Blathanna |
 | `upper_posada` | hills / forest / continental | Dol Blathanna |
-| `loc_0397` | hills / forest / continental | Dol Blathanna |
+| `dol_blathanna_mountains_loc` | hills / forest / continental | Dol Blathanna |
 | `little_marsh` | wetlands / grasslands / oceanic | marsh name |
-| `loc_0471` | hills / forest / oceanic | Jay Forest |
+| `velen_hills_loc` | hills / forest / oceanic | Jay Forest |
 
 Locations flagged for review (teal on the reference map, possibly a marsh or lake):
 
@@ -186,8 +186,8 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 - **barefield**: Barefield_Town flat/woods/subpol; Barefield_corridor flat/woods/subpol; Braa_flat flat/woods/subpol; Chiava_flat flat/woods/subpol
 - **malleore**: Creigiau flat/woods/subpol; Malleore_Corridor flat/woods/subpol; Malleore_forest flat/forest/subpol*; Malleore_town flat/woods/subpol
 - **creyden**: Creyden_Brea_Bank flat/woods/cont; Creyden_forest flat/forest/cont*; Creyden_town flat/woods/cont; Tancarville flat/woods/cont; creyden_flat flat/woods/cont
-- **yamurlak**: blaviken flat/woods/subpol; jamurlak flat/woods/subpol; loc_0123 flat/woods/subpol; luton flat/woods/subpol; yspaden flat/woods/subpol
-- **caingorn**: crinfrid flat/woods/cont; hengfors flat/woods/cont; loc_0155 flat/woods/cont
+- **yamurlak**: blaviken flat/woods/subpol; jamurlak flat/woods/subpol; yamurlak_barrens_loc flat/woods/subpol; luton flat/woods/subpol; yspaden flat/woods/subpol
+- **caingorn**: crinfrid flat/woods/cont; hengfors flat/woods/cont; caingorn_plateau_loc flat/woods/cont
 
 ### kovir area
 
@@ -200,115 +200,115 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 
 - **pontaria**: acorn_bay flat/grass/ocean; chippira flat/grass/cont; crows_perch flat/grass/ocean; findetann hills/sparse/cont?; tegmond flat/grass/cont; windley flat/grass/cont
 - **velen**: anchor flat/woods/ocean; dorian flat/woods/ocean; gors_velen flat/woods/ocean; thanedd_island hills/sparse/ocean*
-- **armeria**: armeria flat/grass/cont; brenna flat/grass/cont; loc_0533 flat/grass/cont; mayena flat/grass/cont; old_bottoms_loc flat/grass/cont
+- **armeria**: armeria flat/grass/cont; brenna flat/grass/cont; armeria_steppe_loc flat/grass/cont; mayena flat/grass/cont; old_bottoms_loc flat/grass/cont
 - **ellander**: bondar flat/grass/cont; ellander flat/grass/cont; flotsam flat/grass/cont; houtborg flat/grass/cont; moen flat/grass/cont; temple_of_melitele flat/grass/cont; white_bridge flat/grass/cont
-- **brugge**: brugge flat/grass/cont; burnt_stump flat/grass/cont; dillinger flat/grass/cont; kernow flat/grass/ocean?; loc_0527 flat/grass/cont; loc_0625 flat/grass/cont; vidort flat/grass/cont?
-- **maribor**: burdorff flat/grass/cont; carreras flat/grass/cont; cleves flat/grass/cont; dorndal flat/grass/cont; loc_0441 flat/grass/cont; loc_0475 flat/grass/cont; maribor flat/grass/cont; mortara_loc flat/grass/cont; zavada flat/grass/cont
-- **angren**: caed_dhu flat/grass/cont?; dregsdon flat/grass/cont; dregsdon_east_fields flat/grass/cont; groundcherry_forest flat/forest/cont; loc_0535 flat/grass/cont; loc_0541 hills/sparse/cont
+- **brugge**: brugge flat/grass/cont; burnt_stump flat/grass/cont; dillinger flat/grass/cont; kernow flat/grass/ocean?; brugge_steppe_loc_01 flat/grass/cont; brugge_steppe_loc_02 flat/grass/cont; vidort flat/grass/cont?
+- **maribor**: burdorff flat/grass/cont; carreras flat/grass/cont; cleves flat/grass/cont; dorndal flat/grass/cont; maribor_hills_loc flat/grass/cont; maribor_steppe_loc flat/grass/cont; maribor flat/grass/cont; mortara_loc flat/grass/cont; zavada flat/grass/cont
+- **angren**: caed_dhu flat/grass/cont?; dregsdon flat/grass/cont; dregsdon_east_fields flat/grass/cont; groundcherry_forest flat/forest/cont; angren_plateau_loc flat/grass/cont; angren_steppe_loc hills/sparse/cont
 - **mahakam**: carbon_south_west_loc hills/sparse/cont; carreras_eysenlaan_pass_loc hills/sparse/cont*; mahakam_mountains_01 mtn/sparse/cont*; mahakam_mountains_loc_02 mtn/sparse/cont*
 - **carcano**: carcano flat/grass/cont; pass_of_klamat flat/grass/cont; razwan flat/grass/cont; red_port flat/grass/cont; sodden_hill flat/grass/cont
-- **vizima**: la_valette flat/grass/cont; loc_0413 flat/grass/cont; morky_waters flat/grass/cont; vizima_loc flat/grass/cont; white_orchard flat/grass/cont
-- **napeys**: loc_0470 flat/grass/cont; napeys flat/grass/cont; petrelsteyn flat/grass/cont; rissberg flat/grass/cont; vorune flat/grass/cont
+- **vizima**: la_valette flat/grass/cont; vizima_hills_loc flat/grass/cont; morky_waters flat/grass/cont; vizima_loc flat/grass/cont; white_orchard flat/grass/cont
+- **napeys**: napeys_steppe_loc flat/grass/cont; napeys flat/grass/cont; petrelsteyn flat/grass/cont; rissberg flat/grass/cont; vorune flat/grass/cont
 
 ### aedirn area
 
-- **vengerberg**: aldersberg flat/grass/cont; eysenlaan flat/grass/cont; eysenlaan_vengerberg_fields flat/grass/cont; loc_0467 flat/grass/cont; vengerberg_loc flat/grass/cont
-- **asheberg**: asheberg flat/grass/cont; asheberg_gulet_fields flat/grass/cont; gulet flat/grass/cont; loc_0414 flat/grass/cont; loc_0420 flat/grass/cont
-- **upper aedirn**: berg_aen_dal flat/grass/cont; hagge flat/grass/cont; kaikar flat/grass/cont; loc_0369 flat/grass/cont; tiel flat/grass/cont; vergen flat/grass/cont; vergen_tiel_fields flat/grass/cont
-- **dol blathanna**: dan_blathanna hills/forest/cont*; loc_0397 hills/forest/cont*; lower_posada flat/forest/cont*; upper_posada hills/forest/cont*
-- **rivia**: dillmoor flat/grass/cont; loc_0493 flat/grass/cont; loc_0522 flat/grass/cont; ratsburg flat/grass/cont; rivia flat/grass/cont
-- **hushberg**: gwendeith flat/grass/cont; hoshberg flat/grass/cont; loc_0463 flat/grass/cont
-- **lyria**: loc_0514 flat/grass/cont; lyria flat/grass/cont; scala flat/grass/cont; spalla flat/grass/cont
+- **vengerberg**: aldersberg flat/grass/cont; eysenlaan flat/grass/cont; eysenlaan_vengerberg_fields flat/grass/cont; vengerberg_hills_loc flat/grass/cont; vengerberg_loc flat/grass/cont
+- **asheberg**: asheberg flat/grass/cont; asheberg_gulet_fields flat/grass/cont; gulet flat/grass/cont; asheberg_mountains_loc flat/grass/cont; asheberg_plateau_loc_02 flat/grass/cont
+- **upper aedirn**: berg_aen_dal flat/grass/cont; hagge flat/grass/cont; kaikar flat/grass/cont; upper_aedirn_steppe_loc flat/grass/cont; tiel flat/grass/cont; vergen flat/grass/cont; vergen_tiel_fields flat/grass/cont
+- **dol blathanna**: dan_blathanna hills/forest/cont*; dol_blathanna_mountains_loc hills/forest/cont*; lower_posada flat/forest/cont*; upper_posada hills/forest/cont*
+- **rivia**: dillmoor flat/grass/cont; rivia_steppe_loc flat/grass/cont; rivia_plateau_loc flat/grass/cont; ratsburg flat/grass/cont; rivia flat/grass/cont
+- **hushberg**: gwendeith flat/grass/cont; hoshberg flat/grass/cont; hushberg_steppe_loc flat/grass/cont
+- **lyria**: lyria_steppe_loc flat/grass/cont; lyria flat/grass/cont; scala flat/grass/cont; spalla flat/grass/cont
 
 ### geso area
 
-- **amarillo**: amarillo flat/grass/medit; amarillo_north_hills hills/grass/medit; druigh flat/grass/medit; loc_0908 flat/grass/medit; tyffi flat/grass/medit
-- **glyswen**: fen_aspra flat/grass/medit; glyswen flat/grass/medit; loc_0872 flat/grass/medit; loc_0895 flat/grass/medit
-- **sarda**: loc_0861 flat/grass/medit; loc_0886 flat/grass/medit; loc_0890 flat/grass/medit; new_forge flat/grass/medit; sarda flat/grass/medit
-- **magne pass**: loc_0958 flat/grass/medit; loc_0960 flat/grass/medit; magne flat/grass/medit
+- **amarillo**: amarillo flat/grass/medit; amarillo_north_hills hills/grass/medit; druigh flat/grass/medit; amarillo_forest_loc flat/grass/medit; tyffi flat/grass/medit
+- **glyswen**: fen_aspra flat/grass/medit; glyswen flat/grass/medit; glyswen_plateau_loc flat/grass/medit; glyswen_forest_loc flat/grass/medit
+- **sarda**: sarda_hills_loc flat/grass/medit; sarda_forest_loc flat/grass/medit; sarda_plateau_loc flat/grass/medit; new_forge flat/grass/medit; sarda flat/grass/medit
+- **magne pass**: magne_pass_mountains_loc flat/grass/medit; magne_pass_fields_loc flat/grass/medit; magne flat/grass/medit
 
 ### coast kingdoms area
 
 - **east skellige**: an_skellig hills/sparse/ocean; blandate_loc hills/sparse/ocean; faroe hills/sparse/ocean; gedyneith_loc flat/sparse/ocean; hindersfiall hills/sparse/ocean; kaer_trolde hills/sparse/ocean
-- **kerack**: ansegis flat/grass/ocean; cizmar flat/grass/ocean; loc_0524 flat/grass/ocean; loc_0539 flat/grass/ocean; tiberghien flat/grass/ocean
+- **kerack**: ansegis flat/grass/ocean; cizmar flat/grass/ocean; kerack_steppe_loc flat/grass/ocean; kerack_mountains_loc flat/grass/ocean; tiberghien flat/grass/ocean
 - **west skellige**: aringbjorn hills/sparse/ocean; fayrlund_loc hills/sparse/ocean; fyresdal_loc flat/sparse/ocean; holmsteins_loc hills/sparse/ocean; isle_of_mists_loc hills/sparse/ocean; spikeroog hills/sparse/ocean; undvik hills/sparse/ocean
-- **verden**: bodrog flat/grass/ocean; hamm flat/grass/ocean; loc_0549 flat/grass/ocean; loc_0562 flat/grass/ocean; loc_0591 flat/grass/ocean; nastrog flat/grass/ocean; rozrog flat/grass/ocean
+- **verden**: bodrog flat/grass/ocean; hamm flat/grass/ocean; verden_steppe_loc_01 flat/grass/ocean; verden_steppe_loc_02 flat/grass/ocean; verden_steppe_loc_03 flat/grass/ocean; nastrog flat/grass/ocean; rozrog flat/grass/ocean
 - **bremervoord**: bremervood_loc flat/grass/ocean; ravelin flat/grass/ocean; roggeveen flat/grass/ocean; vole flat/grass/ocean
 - **brokilon**: brokilon_mid_forest_loc flat/forest/ocean*; brokilon_west_forest_corridor_loc flat/forest/ocean*; col_serrai hills/forest/ocean*; craag_an flat/forest/ocean*; duen_canell flat/forest/ocean*
-- **cidaris**: caelf flat/grass/ocean; cidaris flat/grass/ocean; kerack flat/grass/ocean; little_marsh wet/grass/ocean*; loc_0499 flat/grass/ocean; vartburg flat/grass/ocean
+- **cidaris**: caelf flat/grass/ocean; cidaris flat/grass/ocean; kerack flat/grass/ocean; little_marsh wet/grass/ocean*; cidaris_plateau_loc flat/grass/ocean; vartburg flat/grass/ocean
 
 ### kaedwen area
 
-- **ard carraigh**: ard_carraigh flat/sparse/subpol; daevon flat/sparse/subpol; kaer_morhen flat/sparse/subpol; loc_0085 flat/sparse/subpol
-- **ban glean**: ban_ard flat/grass/cont; ban_glean flat/grass/cont; est_haemlet flat/grass/cont; loc_0306 flat/grass/cont; loc_muinne flat/grass/cont
-- **beaches fields**: beeches flat/grass/cont; loc_0159 flat/grass/cont; loc_0298 flat/grass/cont; loc_0304 flat/grass/cont; loc_0339 flat/grass/cont; ravine_of_the_hydra flat/grass/cont
-- **shaerrawedd**: leyda flat/grass/cont; loc_0256 flat/grass/cont; loc_0283 flat/grass/cont; loc_0284 flat/grass/cont; shaerrawedd flat/grass/cont
-- **kaedwen dragon foothills**: loc_0006 flat/sparse/subpol; loc_0017 flat/sparse/subpol; loc_0022 flat/sparse/subpol; loc_0024 flat/sparse/subpol; loc_0051 flat/sparse/subpol; loc_0065 flat/sparse/subpol; loc_0077 flat/sparse/subpol; loc_0128 flat/sparse/subpol; wattweir flat/sparse/subpol
-- **gwenllech lixela**: loc_0099 flat/grass/cont; loc_0153 flat/grass/cont; loc_0203 flat/grass/cont; loc_0207 flat/grass/cont
+- **ard carraigh**: ard_carraigh flat/sparse/subpol; daevon flat/sparse/subpol; kaer_morhen flat/sparse/subpol; ard_carraigh_barrens_loc flat/sparse/subpol
+- **ban glean**: ban_ard flat/grass/cont; ban_glean flat/grass/cont; est_haemlet flat/grass/cont; ban_glean_steppe_loc flat/grass/cont; loc_muinne flat/grass/cont
+- **beaches fields**: beeches flat/grass/cont; beaches_fields_hills_loc flat/grass/cont; beaches_fields_steppe_loc_01 flat/grass/cont; beaches_fields_steppe_loc_02 flat/grass/cont; beaches_fields_steppe_loc_03 flat/grass/cont; ravine_of_the_hydra flat/grass/cont
+- **shaerrawedd**: leyda flat/grass/cont; shaerrawedd_mountains_loc flat/grass/cont; shaerrawedd_steppe_loc_01 flat/grass/cont; shaerrawedd_steppe_loc_02 flat/grass/cont; shaerrawedd flat/grass/cont
+- **kaedwen dragon foothills**: kaedwen_dragon_foothills_mountains_loc_01 flat/sparse/subpol; kaedwen_dragon_foothills_mountains_loc_02 flat/sparse/subpol; kaedwen_dragon_foothills_plateau_loc flat/sparse/subpol; kaedwen_dragon_foothills_barrens_loc_01 flat/sparse/subpol; kaedwen_dragon_foothills_barrens_loc_02 flat/sparse/subpol; kaedwen_dragon_foothills_barrens_loc_03 flat/sparse/subpol; kaedwen_dragon_foothills_barrens_loc_04 flat/sparse/subpol; kaedwen_dragon_foothills_barrens_loc_05 flat/sparse/subpol; wattweir flat/sparse/subpol
+- **gwenllech lixela**: gwenllech_lixela_barrens_loc_01 flat/grass/cont; gwenllech_lixela_barrens_loc_02 flat/grass/cont; gwenllech_lixela_steppe_loc_01 flat/grass/cont; gwenllech_lixela_steppe_loc_02 flat/grass/cont
 
 ### yelena area
 
-- **mag turga**: assengard flat/grass/cont; loc_0751 flat/grass/cont; loc_0779 flat/grass/cont; mag_deira flat/grass/cont; neunreuth flat/grass/cont; tor_zirael_loc flat/grass/cont
-- **sudduth**: curavista_loc flat/grass/cont; loc_0811 flat/grass/cont; loc_0824 flat/grass/cont; martblanc_and_sansmerci_pass hills/sparse/cont; sudduth_fields flat/grass/cont; sudduth_fields_east flat/grass/cont
-- **nazair**: loc_0796 flat/grass/cont; loc_0802 flat/grass/ocean; loc_0807 flat/grass/cont; loc_0812 flat/grass/cont; loc_0819 flat/grass/cont; loc_0822 flat/grass/cont; loc_0825 flat/grass/cont; rhys_rhun flat/grass/cont
-- **tergano**: loc_0808 flat/grass/cont; tergano flat/grass/cont; theodula_pass hills/sparse/cont
-- **north metinna**: loc_0834 flat/grass/cold-semi-arid; loc_0841 flat/grass/ocean; loc_0849 flat/grass/cold-semi-arid; loc_0853 flat/grass/ocean; loc_0870 flat/grass/cold-semi-arid; metinna flat/grass/cold-semi-arid; metinna_north_hills hills/grass/cold-semi-arid
+- **mag turga**: assengard flat/grass/cont; mag_turga_steppe_loc_01 flat/grass/cont; mag_turga_steppe_loc_02 flat/grass/cont; mag_deira flat/grass/cont; neunreuth flat/grass/cont; tor_zirael_loc flat/grass/cont
+- **sudduth**: curavista_loc flat/grass/cont; sudduth_steppe_loc flat/grass/cont; sudduth_hills_loc flat/grass/cont; martblanc_and_sansmerci_pass hills/sparse/cont; sudduth_fields flat/grass/cont; sudduth_fields_east flat/grass/cont
+- **nazair**: nazair_plateau_loc_01 flat/grass/cont; nazair_hills_loc_01 flat/grass/ocean; nazair_hills_loc_02 flat/grass/cont; nazair_steppe_loc flat/grass/cont; nazair_plateau_loc_02 flat/grass/cont; nazair_forest_loc flat/grass/cont; nazair_plateau_loc_03 flat/grass/cont; rhys_rhun flat/grass/cont
+- **tergano**: tergano_forest_loc flat/grass/cont; tergano flat/grass/cont; theodula_pass hills/sparse/cont
+- **north metinna**: north_metinna_mountains_loc_01 flat/grass/cold-semi-arid; north_metinna_hills_loc_01 flat/grass/ocean; north_metinna_hills_loc_02 flat/grass/cold-semi-arid; north_metinna_mountains_loc_02 flat/grass/ocean; north_metinna_hills_loc_03 flat/grass/cold-semi-arid; metinna flat/grass/cold-semi-arid; metinna_north_hills hills/grass/cold-semi-arid
 
 ### cintra area
 
-- **attre**: attre flat/grass/ocean; loc_0748 flat/grass/ocean; loc_0768 flat/grass/ocean
-- **cintra**: cintra_islands_loc flat/grass/ocean; cintra_loc flat/grass/ocean; coldwater flat/grass/ocean; hochebuz flat/grass/ocean; loc_0677 flat/grass/ocean; loc_0700 flat/grass/ocean; loc_0735 flat/grass/ocean
-- **riverdell**: dankwood_wild flat/forest/ocean; kagen flat/grass/ocean; kagen_east_forest flat/forest/ocean; kiedbrune flat/grass/ocean; loc_0687 flat/grass/ocean; loc_0713 flat/grass/ocean; loc_0728 flat/grass/ocean
-- **sodden**: loc_0631 flat/grass/ocean; loc_0672 flat/grass/ocean; sodden_steppe flat/grass/ocean
-- **armush**: loc_0681 flat/grass/ocean; loc_0694 flat/grass/ocean; loc_0698 flat/grass/ocean; loc_0699 flat/grass/ocean; loc_0720 flat/grass/ocean; smallton_loc flat/grass/ocean
-- **strept**: loc_0775 flat/grass/ocean; ortagor flat/grass/ocean; strept_valley flat/grass/ocean; tigg flat/grass/ocean
+- **attre**: attre flat/grass/ocean; attre_steppe_loc flat/grass/ocean; attre_hills_loc flat/grass/ocean
+- **cintra**: cintra_islands_loc flat/grass/ocean; cintra_loc flat/grass/ocean; coldwater flat/grass/ocean; hochebuz flat/grass/ocean; cintra_steppe_loc flat/grass/ocean; cintra_plateau_loc_01 flat/grass/ocean; cintra_plateau_loc_02 flat/grass/ocean
+- **riverdell**: dankwood_wild flat/forest/ocean; kagen flat/grass/ocean; kagen_east_forest flat/forest/ocean; kiedbrune flat/grass/ocean; riverdell_hills_loc_01 flat/grass/ocean; riverdell_steppe_loc flat/grass/ocean; riverdell_hills_loc_02 flat/grass/ocean
+- **sodden**: sodden_steppe_loc flat/grass/ocean; sodden_mountains_loc flat/grass/ocean; sodden_steppe flat/grass/ocean
+- **armush**: armush_steppe_loc_01 flat/grass/ocean; armush_steppe_loc_02 flat/grass/ocean; armush_steppe_loc_03 flat/grass/ocean; armush_steppe_loc_04 flat/grass/ocean; armush_plateau_loc flat/grass/ocean; smallton_loc flat/grass/ocean
+- **strept**: strept_steppe_loc flat/grass/ocean; ortagor flat/grass/ocean; strept_valley flat/grass/ocean; tigg flat/grass/ocean
 
 ### etolian plain area
 
-- **baccala**: baccala_loc flat/farm/medit; eiddon flat/farm/medit; karkhiv flat/farm/medit; loc_1087 flat/farm/medit
-- **etolia**: daerlan flat/farm/medit; etolia_east_steppe flat/farm/medit; etolia_west_steppe flat/farm/medit; loc_1044 flat/farm/medit; tower_of_the_winds flat/farm/medit
-- **vicovaro**: darn_dyffra flat/farm/medit; loc_0981 flat/farm/medit; loc_1011 flat/farm/medit; loc_1081 flat/farm/medit; vicovaro flat/farm/medit; vicovaro_east_loc flat/farm/medit
-- **gemmera**: eiddon_steppe flat/farm/medit; gemmera flat/farm/medit; loc_0984 flat/farm/medit; loc_1003 flat/farm/medit; loc_1010 flat/farm/medit; loc_1025 flat/farm/medit
+- **baccala**: baccala_loc flat/farm/medit; eiddon flat/farm/medit; karkhiv flat/farm/medit; baccala_fields_loc flat/farm/medit
+- **etolia**: daerlan flat/farm/medit; etolia_east_steppe flat/farm/medit; etolia_west_steppe flat/farm/medit; etolia_fields_loc flat/farm/medit; tower_of_the_winds flat/farm/medit
+- **vicovaro**: darn_dyffra flat/farm/medit; vicovaro_fields_loc flat/farm/medit; vicovaro_mountains_loc flat/farm/medit; vicovaro_hills_loc flat/farm/medit; vicovaro flat/farm/medit; vicovaro_east_loc flat/farm/medit
+- **gemmera**: eiddon_steppe flat/farm/medit; gemmera flat/farm/medit; gemmera_fields_loc_01 flat/farm/medit; gemmera_hills_loc flat/farm/medit; gemmera_fields_loc_02 flat/farm/medit; gemmera_mountains_loc flat/farm/medit
 
 ### redania area
 
-- **knotgrass**: baldhorn flat/farm/ocean; coppertown flat/farm/cont; knotgrass_meadow_loc flat/farm/cont; loc_0296 flat/farm/ocean; loc_0349 flat/farm/ocean; pindal flat/farm/cont
+- **knotgrass**: baldhorn flat/farm/ocean; coppertown flat/farm/cont; knotgrass_meadow_loc flat/farm/cont; knotgrass_mountains_loc flat/farm/ocean; knotgrass_plateau_loc flat/farm/ocean; pindal flat/farm/cont
 - **gelibol**: buina_valley flat/farm/cont; esteken_manor flat/farm/cont; gelibol flat/farm/cont; mirt flat/farm/cont; montecalvo flat/farm/cont
 - **tretogor**: denesle flat/farm/ocean; guamez_loc flat/farm/cont; roggeven flat/farm/ocean; tretogor flat/farm/cont
-- **oxenfurt**: devils_ford flat/farm/cont; foam flat/farm/cont; loc_0422 flat/farm/cont; oxenfurt_loc flat/farm/ocean; zgraggen flat/farm/cont
-- **drakenborg**: drakenborg flat/farm/cont; loc_0262 flat/farm/cont; loc_0294 flat/farm/cont
-- **murivel**: egremont flat/farm/cont; loc_0387 flat/farm/cont; murivel flat/farm/cont; rinde flat/farm/cont
-- **novigrad**: loc_0417 flat/farm/ocean; novigrad_island_loc flat/farm/ocean; novigrad_loc flat/farm/ocean
+- **oxenfurt**: devils_ford flat/farm/cont; foam flat/farm/cont; oxenfurt_steppe_loc flat/farm/cont; oxenfurt_loc flat/farm/ocean; zgraggen flat/farm/cont
+- **drakenborg**: drakenborg flat/farm/cont; drakenborg_steppe_loc flat/farm/cont; drakenborg_hills_loc flat/farm/cont
+- **murivel**: egremont flat/farm/cont; murivel_hills_loc flat/farm/cont; murivel flat/farm/cont; rinde flat/farm/cont
+- **novigrad**: novigrad_steppe_loc flat/farm/ocean; novigrad_island_loc flat/farm/ocean; novigrad_loc flat/farm/ocean
 
 ### gorgon area
 
 - **beauclair**: beauclair flat/farm/medit; corvo flat/farm/medit; pomerol flat/farm/medit; toussaint_vineyards flat/farm/medit
-- **mount gorgon**: belhaven flat/woods/cont; caed_myrkvid_loc flat/woods/cont; dun_tynne flat/woods/cont; gervanted_pass hills/sparse/cont; loc_0780 flat/woods/cont; vedette flat/woods/cont
+- **mount gorgon**: belhaven flat/woods/cont; caed_myrkvid_loc flat/woods/cont; dun_tynne flat/woods/cont; gervanted_pass hills/sparse/cont; mount_gorgon_hills_loc flat/woods/cont; vedette flat/woods/cont
 - **ravello**: castel_ravello flat/farm/medit; fox_hollow_loc flat/farm/medit; malheur_pass hills/sparse/medit
-- **elskerderg**: elskerderg_loc_01 flat/woods/cont; loc_0795 flat/woods/cont; loc_0813 flat/woods/cont; loc_0818 flat/woods/cont; loc_0835 flat/woods/cont; zerrikania_desert_pass_loc flat/sparse/arid*
-- **fiery mountains foothills**: fiery_mountains_foothills_loc_01 flat/grass/cont*; fiery_mountains_foothills_loc_02 flat/grass/cont*; loc_0670 flat/woods/cont; loc_0704 flat/woods/cont; loc_0706 flat/woods/cont; loc_0724 flat/woods/cont; loc_0767 flat/woods/cont; solveriga_gate_south_loc flat/woods/cont
-- **glevitzingen**: glevitzingen flat/woods/cont; loc_0544 flat/woods/cont; loc_0589 flat/woods/cont; loc_0599 flat/woods/cont; loc_0628 flat/woods/cont; loc_0680 flat/woods/cont; loc_0697 flat/woods/cont
-- **solveiga gate**: loc_0495 flat/woods/cont; loc_0518 flat/woods/cont; loc_0525 flat/woods/cont; loc_0559 flat/woods/cont; loc_0581 flat/woods/cont; solveriga_gate_north_loc flat/woods/cont
-- **tir tochair mountains**: loc_0833 flat/woods/cont; loc_0837 flat/woods/cont; loc_0842 flat/woods/cont; loc_0856 flat/woods/cont; loc_0858 flat/woods/cont
+- **elskerderg**: elskerderg_loc_01 flat/woods/cont; elskerderg_steppe_loc flat/woods/cont; elskerderg_forest_loc flat/woods/cont; elskerderg_plateau_loc_01 flat/woods/cont; elskerderg_plateau_loc_02 flat/woods/cont; zerrikania_desert_pass_loc flat/sparse/arid*
+- **fiery mountains foothills**: fiery_mountains_foothills_loc_01 flat/grass/cont*; fiery_mountains_foothills_loc_02 flat/grass/cont*; fiery_mountains_foothills_hills_loc flat/woods/cont; fiery_mountains_foothills_steppe_loc_01 flat/woods/cont; fiery_mountains_foothills_plateau_loc flat/woods/cont; fiery_mountains_foothills_steppe_loc_02 flat/woods/cont; fiery_mountains_foothills_mountains_loc flat/woods/cont; solveriga_gate_south_loc flat/woods/cont
+- **glevitzingen**: glevitzingen flat/woods/cont; glevitzingen_steppe_loc_01 flat/woods/cont; glevitzingen_steppe_loc_02 flat/woods/cont; glevitzingen_hills_loc_01 flat/woods/cont; glevitzingen_steppe_loc_03 flat/woods/cont; glevitzingen_hills_loc_02 flat/woods/cont; glevitzingen_steppe_loc_04 flat/woods/cont
+- **solveiga gate**: solveiga_gate_steppe_loc_01 flat/woods/cont; solveiga_gate_steppe_loc_02 flat/woods/cont; solveiga_gate_plateau_loc flat/woods/cont; solveiga_gate_hills_loc flat/woods/cont; solveiga_gate_steppe_loc_03 flat/woods/cont; solveriga_gate_north_loc flat/woods/cont
+- **tir tochair mountains**: tir_tochair_mountains_forest_loc_01 flat/woods/cont; tir_tochair_mountains_forest_loc_02 flat/woods/cont; tir_tochair_mountains_hills_loc_01 flat/woods/cont; tir_tochair_mountains_forest_loc_03 flat/woods/cont; tir_tochair_mountains_hills_loc_02 flat/woods/cont
 
 ### nilfgaard area
 
-- **nilfgaard**: castel_graupain flat/farm/medit; loc_1094 flat/farm/medit; nilfgaard flat/farm/medit; tarnhann flat/farm/medit
-- **rowan**: darn_rowan_loc flat/farm/medit; loc_1080 flat/farm/medit; loc_1141 flat/farm/medit
-- **ymlac**: darn_ruach flat/farm/medit; darn_ymlac flat/farm/medit; liddertal flat/farm/medit; loc_1106 flat/farm/medit; loc_grim flat/farm/medit; ymlac_steppe flat/farm/medit
-- **lower alba**: loc_1116 flat/farm/subtrop; loc_1138 flat/farm/subtrop; loc_1155 flat/farm/subtrop; viroleda flat/farm/subtrop
-- **winneburg**: loc_1196 flat/farm/medit; loc_1214 flat/farm/medit; loc_1218 flat/farm/medit; winnerburg flat/farm/medit
+- **nilfgaard**: castel_graupain flat/farm/medit; nilfgaard_mountains_loc flat/farm/medit; nilfgaard flat/farm/medit; tarnhann flat/farm/medit
+- **rowan**: darn_rowan_loc flat/farm/medit; rowan_hills_loc flat/farm/medit; rowan_fields_loc flat/farm/medit
+- **ymlac**: darn_ruach flat/farm/medit; darn_ymlac flat/farm/medit; liddertal flat/farm/medit; ymlac_fields_loc flat/farm/medit; loc_grim flat/farm/medit; ymlac_steppe flat/farm/medit
+- **lower alba**: lower_alba_mountains_loc flat/farm/subtrop; lower_alba_fields_loc_01 flat/farm/subtrop; lower_alba_fields_loc_02 flat/farm/subtrop; viroleda flat/farm/subtrop
+- **winneburg**: winneburg_mountains_loc_02 flat/farm/medit; winneburg_hills_loc flat/farm/medit; winneburg_fields_loc flat/farm/medit; winnerburg flat/farm/medit
 
 ### velda valley area
 
-- **claremont**: claremont flat/grass/cont; claremont_highlands_loc hills/grass/cont; fano flat/grass/cont; loc_0901 flat/grass/cont; loc_0933 flat/grass/cont; loc_0951 flat/grass/cont; unicorn flat/grass/cont
-- **lete**: dun_dare flat/grass/cont; late_highlands_loc hills/grass/cont; loc_0887 flat/grass/ocean; loc_0896 flat/grass/cont; loc_0905 flat/grass/ocean; loc_0918 flat/grass/cont; loc_0932 flat/grass/ocean; loc_0939 flat/grass/ocean
-- **ebbing**: ebbing_valley_east flat/grass/cont; ebbing_valley_west flat/grass/cont; loc_0976 flat/grass/cont; malhoun flat/grass/cont
-- **salm**: loc_0977 flat/grass/cont; loc_0987 flat/grass/cont; pereplut flat/grass/ocean; salm flat/grass/ocean; stygga_castle flat/grass/cont; tonnerre flat/grass/ocean
+- **claremont**: claremont flat/grass/cont; claremont_highlands_loc hills/grass/cont; fano flat/grass/cont; claremont_hills_loc_01 flat/grass/cont; claremont_mountains_loc flat/grass/cont; claremont_hills_loc_02 flat/grass/cont; unicorn flat/grass/cont
+- **lete**: dun_dare flat/grass/cont; late_highlands_loc hills/grass/cont; lete_forest_loc_01 flat/grass/ocean; lete_hills_loc flat/grass/cont; lete_mountains_loc flat/grass/ocean; lete_forest_loc_02 flat/grass/cont; lete_fields_loc flat/grass/ocean; lete_plateau_loc flat/grass/ocean
+- **ebbing**: ebbing_valley_east flat/grass/cont; ebbing_valley_west flat/grass/cont; ebbing_hills_loc flat/grass/cont; malhoun flat/grass/cont
+- **salm**: salm_fields_loc_01 flat/grass/cont; salm_fields_loc_02 flat/grass/cont; pereplut flat/grass/ocean; salm flat/grass/ocean; stygga_castle flat/grass/cont; tonnerre flat/grass/ocean
 
 ### maecht area
 
-- **maecht**: dudno flat/grass/cont; loc_0953 flat/grass/cont; maecht flat/grass/cont
-- **south metinna**: forgeham flat/grass/cold-semi-arid; loc_0843 flat/grass/cold-semi-arid; loc_0891 flat/grass/cold-semi-arid; loc_0892 flat/grass/cold-semi-arid; loc_0911 flat/grass/cold-semi-arid; loc_0927 flat/grass/cold-semi-arid; loredo flat/grass/cold-semi-arid; tegamo flat/grass/cold-semi-arid
-- **jealousy**: jealousy flat/grass/cont; loc_0943 flat/grass/cont
-- **thurn**: loc_0926 flat/grass/cont; loc_0936 flat/grass/cont; loc_0956 flat/grass/cont; rocayne flat/grass/cont; thurn flat/grass/cont
+- **maecht**: dudno flat/grass/cont; maecht_hills_loc flat/grass/cont; maecht flat/grass/cont
+- **south metinna**: forgeham flat/grass/cold-semi-arid; south_metinna_plateau_loc flat/grass/cold-semi-arid; south_metinna_forest_loc_01 flat/grass/cold-semi-arid; south_metinna_forest_loc_02 flat/grass/cold-semi-arid; south_metinna_forest_loc_03 flat/grass/cold-semi-arid; south_metinna_forest_loc_04 flat/grass/cold-semi-arid; loredo flat/grass/cold-semi-arid; tegamo flat/grass/cold-semi-arid
+- **jealousy**: jealousy flat/grass/cont; jealousy_hills_loc flat/grass/cont
+- **thurn**: thurn_fields_loc flat/grass/cont; thurn_hills_loc_01 flat/grass/cont; thurn_hills_loc_02 flat/grass/cont; rocayne flat/grass/cont; thurn flat/grass/cont
