@@ -42,7 +42,6 @@ sea_0019 = { topography = ocean climate = oceanic }
 sea_0021 = { topography = ocean climate = continental }
 sea_0022 = { topography = coastal_ocean climate = continental }
 esteken_manor = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-loc_0187 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0023 = { topography = coastal_ocean climate = continental }
 sea_0024 = { topography = coastal_ocean climate = continental }
 jamurlak = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = lumber }
@@ -69,7 +68,6 @@ drakenborg_steppe_loc = { topography = flatland vegetation = farmland climate = 
 kovir_coast_3_bay_loc = { topography = coastal_ocean climate = continental }
 beeches = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
 sea_0035 = { topography = ocean climate = continental }
-loc_0276 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 shaerrawedd_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = livestock }
 shaerrawedd_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
 est_haemlet = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = silver }
@@ -124,7 +122,6 @@ upper_posada = { topography = hills vegetation = forest climate = continental re
 temple_of_melitele = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = medicaments }
 murivel_hills_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
 asheberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
-loc_0395 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
 dol_blathanna_mountains_loc = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = fruit }
 devils_ford = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 wasteland_0012 = { topography = mountain_wasteland vegetation = sparse climate = continental }
@@ -545,7 +542,6 @@ sea_0228 = { topography = ocean climate = tropical }
 sea_0229 = { topography = ocean climate = tropical }
 salm = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = wheat }
 sea_0230 = { topography = ocean climate = oceanic }
-loc_1002 = { topography = hills vegetation = farmland climate = tropical religion = catholic culture = custom_culture raw_material = coal }
 sea_0231 = { topography = ocean climate = tropical }
 sea_0232 = { topography = coastal_ocean climate = tropical }
 gemmera_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = iron }
