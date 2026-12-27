@@ -155,3 +155,15 @@ Draft assignment by region `[mod]` Low (to be edited by the map owner):
 - [Mahakam (Witcher wiki)](https://witcher-games.fandom.com/wiki/Mahakam)
 - [Overview, state of the world (fables.gg)](https://fables.gg/worlds/witcher-qf0w02e2rjwh/lore/state-of-the-world)
 - [Kovir, the richest land of the Continent (PPE, in Polish)](https://www.ppe.pl/publicystyka/371600/wyruszamy-do-koviru-najbogatszej-krainy-kontynentu-ktora-w-wiedzminie-4-moze-skrasc-kazde-serce.html)
+
+
+---
+
+## Update 2026-12-27 (owner research)
+
+- **Dimeritium has a fourth site in Gemmera** (Tir Tochair foothills): the only southern source, and the stated reason for Emperor Fergus var Emreis conquering Gemmera in 1226. In the year 1000 Gemmera is not yet Nilfgaardian, so the first Nilfgaardian dimeritium comes with that conquest. `[books/fan]` Medium.
+- **Kovir mines over 80% of the Continent's gold**, plus silver, iron and dimeritium; glass and salt are its traditional monopolies. Gold is therefore placed in Kovir (3 locations) and removed from Mahakam and Lete. Kovir has no timber.
+- Potatoes: the lore names them in Gemmera; the game good `potato` is a later (New World) crop, so legumes stand in.
+- Mandrake is written as `medicaments` for now (Vicovaro, Ymlac).
+- New goods planned: `fisstech` (industrial good made in special buildings, a geopolitical weapon like opium; icon exists). Design to follow.
+- Details and placements: doc 14, section 6.

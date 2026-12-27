@@ -141,3 +141,10 @@ Rules of thumb `[mod]`:
 - [The Witcher creator says the series was never directly based on Slavic mythology (GamesRadar)](https://www.gamesradar.com/the-witcher-creator-says-the-series-was-never-directly-based-on-slavic-mythology)
 - [Oxenfurt Academy (Witcher wiki)](https://witcher.fandom.com/wiki/Oxenfurt_Academy)
 - [The Witcher, "Wild Mass Guessing" (TV Tropes)](https://www.tvtropes.org/pmwiki/pmwiki.php/WMG/TheWitcher). Forum speculation only; no author confirmation.
+
+
+---
+
+## Update 2026-12-27: Rivia and Otok
+
+The owner's lore research names the industrial centre of Aedirn as **Otok** (west of Vengerberg, near the mountains). The location `rivia_plateau_loc` should be renamed `otok` (listed in `dev/data/pending_renames.csv`; apply everywhere when the mod is next changed).

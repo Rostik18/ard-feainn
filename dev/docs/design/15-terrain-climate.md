@@ -312,3 +312,11 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 - **south metinna**: forgeham flat/grass/cold-semi-arid; south_metinna_plateau_loc flat/grass/cold-semi-arid; south_metinna_forest_loc_01 flat/grass/cold-semi-arid; south_metinna_forest_loc_02 flat/grass/cold-semi-arid; south_metinna_forest_loc_03 flat/grass/cold-semi-arid; south_metinna_forest_loc_04 flat/grass/cold-semi-arid; loredo flat/grass/cold-semi-arid; tegamo flat/grass/cold-semi-arid
 - **jealousy**: jealousy flat/grass/cont; jealousy_hills_loc flat/grass/cont
 - **thurn**: thurn_fields_loc flat/grass/cont; thurn_hills_loc_01 flat/grass/cont; thurn_hills_loc_02 flat/grass/cont; rocayne flat/grass/cont; thurn flat/grass/cont
+
+
+---
+
+## Update 2026-12-27: harbours (owner research)
+
+`natural_harbor_suitability` (vanilla default 0.5; Stockholm 0.75) is meant to follow lore. Planned values in `dev/data/harbor_rules.csv`, **not applied**:
+Novigrad 1.0 (best harbour in the game), Baccala 0.9 (largest port of the Nilfgaard region), Pont Vanis 0.9 (ice-free, breakwaters), Lan Exeter 0.85, Cintra 0.85 (river-mouth port), Nilfgaard city 0.25 (poor harbour).

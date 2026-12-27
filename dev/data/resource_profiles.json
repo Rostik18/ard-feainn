@@ -38,15 +38,13 @@
    "wool"
   ],
   "flat": [
-   "legumes",
    "livestock",
-   "fiber_crops",
-   "wheat"
+   "fish",
+   "salt"
   ],
   "wood": [
-   "lumber",
-   "fur",
-   "wild_game"
+   "fish",
+   "salt"
   ],
   "coast": [
    "fish",
@@ -79,16 +77,15 @@
    "lead"
   ],
   "flat": [
-   "millet",
-   "legumes",
-   "livestock",
-   "wheat"
+   "lumber",
+   "fur",
+   "wool",
+   "wild_game"
   ],
   "wood": [
    "lumber",
    "fur",
-   "wild_game",
-   "beeswax"
+   "wild_game"
   ],
   "coast": [
    "fish",
@@ -109,11 +106,11 @@
    "lead"
   ],
   "flat": [
-   "millet",
+   "lumber",
+   "fur",
+   "wild_game",
    "livestock",
-   "legumes",
-   "wheat",
-   "fur"
+   "millet"
   ],
   "wood": [
    "lumber",
@@ -312,10 +309,6 @@
    "iron",
    "stone"
   ],
-  "ore": [
-   "iron",
-   "stone"
-  ],
   "ore_every": 4
  },
  "east_skellige": {
@@ -338,10 +331,6 @@
    "salt"
   ],
   "mtn": [
-   "iron",
-   "stone"
-  ],
-  "ore": [
    "iron",
    "stone"
   ],
@@ -512,9 +501,7 @@
    "marble"
   ],
   "ore": [
-   "iron",
-   "stone",
-   "marble"
+   "stone"
   ],
   "ore_every": 3
  },
@@ -588,13 +575,12 @@
   ],
   "flat": [
    "wheat",
-   "horses",
-   "livestock",
-   "wine"
+   "lumber",
+   "fish",
+   "livestock"
   ],
   "wood": [
-   "lumber",
-   "wild_game"
+   "lumber"
   ],
   "coast": [
    "fish",
@@ -738,10 +724,6 @@
   "ore_every": 3
  },
  "vengerberg": {
-  "ore": [
-   "iron",
-   "stone"
-  ],
   "ore_every": 4
  },
  "fiery_mountains_foothills": {
@@ -795,12 +777,21 @@
   "ore_every": 3
  },
  "north_metinna": {
-  "ore": [
-   "iron",
-   "stone",
-   "copper"
+  "ore_every": 3,
+  "flat": [
+   "wine",
+   "horses",
+   "livestock"
   ],
-  "ore_every": 3
+  "hill": [
+   "wine",
+   "horses",
+   "livestock"
+  ],
+  "wood": [
+   "lumber",
+   "wild_game"
+  ]
  },
  "nazair": {
   "ore": [
@@ -810,25 +801,28 @@
   "ore_every": 4
  },
  "caingorn": {
+  "ore_every": 2,
   "ore": [
-   "iron",
    "stone"
-  ],
-  "ore_every": 2
+  ]
  },
  "malleore": {
-  "ore": [
-   "iron",
-   "tin"
+  "flat": [
+   "lumber",
+   "fur"
   ],
-  "ore_every": 3
+  "wood": [
+   "lumber"
+  ],
+  "hill": [
+   "lumber"
+  ]
  },
  "creyden": {
+  "ore_every": 3,
   "ore": [
-   "iron",
    "stone"
-  ],
-  "ore_every": 3
+  ]
  },
  "carcano": {
   "ore": [
@@ -859,10 +853,6 @@
   "ore_every": 4
  },
  "lyria": {
-  "ore": [
-   "iron",
-   "stone"
-  ],
   "ore_every": 4
  },
  "hushberg": {

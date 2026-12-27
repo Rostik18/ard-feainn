@@ -264,3 +264,46 @@ Format: `location good`. A trailing `*` marks a hand-placed site. The same data,
 2. Fix topography and climate in the templates, then re-run `plan_resources.py`.
 3. Run `apply_resources.py`, check the game log for `raw_material` errors, and test the map mode that shows goods.
 4. Add the `dimeritium` good (doc 13, section 3.2) **before** applying, because templates that name an unknown good are an error.
+
+
+---
+
+## 6. Permanent lore rules (owner research, 2026-12-27)
+
+These rules outrank the terrain rules and the profile pools. They are written into `resource_overrides.csv` and
+`resource_profiles.json`; `resource_plan.csv` is regenerated from them. **The mod files are not changed yet**; the plan is
+applied later from verified documents. Rule: *lore accuracy has priority over everything else.* Source of every line below: the
+owner's research (Witcher wiki and game material), confidence Medium unless noted.
+
+| Region | Rule | Placement in the plan |
+|---|---|---|
+| Kovir (all) | More than 80% of the Continent's gold, plus silver, iron, dimeritium; glass and salt are traditional export monopolies; **no timber** (Pont Vanis imports it from Malleore) | gold: `Rakverelin`, `velhad_source`, `Velhad_north`; silver: `inis_porhoet`, `Exeter_field`; iron: `narok_flat`, `velhad_valley`; dimeritium: `toina_source`; salt: `lan_exeter`, `Pont_Vanis`; sand (glass): `Talgar_flat`; no lumber anywhere |
+| Poviss | amber, salt, dimeritium | `aedd_gynvael` amber, `proviss_flat` salt, `tridam`, `aedd_neck` dimeritium |
+| Hengfors League | logging, mining of stone, furs, sheep, transit trade | Malleore province is the timber source (`Creigiau` is the main exporter to Kovir); `hengfors` furs (trade hub of trappers); Barefield sheep (wool); stone in Caingorn and Creyden |
+| Kaedwen | wood is the main resource; hunting, tanning and fur are main exports; Ard Carraigh is a military-administrative capital, not an industrial one | lumber, fur and wild game dominate the flat and forest pools |
+| Redania | Tretogor is an administrative capital; industry is copper only; Coppertown has a large dwarf mining community; copper is the main raw export | `tretogor` and `coppertown` copper |
+| Novigrad | largest city of the Continent, best harbour; hinterland grain for Nilfgaard-style bakeries and breweries | `novigrad_loc` fish, `novigrad_steppe_loc` wheat, `novigrad_island_loc` fish (small pop); harbour 1.0 |
+| Oxenfurt | university town, weak industry | `oxenfurt_loc` medicaments |
+| Thanedd Island | fruit; population tiny so output stays small; political weight later through buildings | `thanedd_island` fruit |
+| Temeria, Vizima | the Vizima Manufactory (merchant quarter) makes plate armour and weapons for the Order of the Flaming Rose and the court; kmets and mills feed the capital | raw: wheat, livestock; **manufactory is a building to add later** (weaponry, armour production method) |
+| Aedirn, Rivia | smithing, arms, crossbows, brewing. **Otok** (the province's industrial centre, west of the capital near the mountains) has foundries | `rivia_plateau_loc` iron (to be renamed `otok`, see `pending_renames.csv`), `rivia` lumber, brewing grain nearby |
+| Aedirn, Lyria | warm mild valleys: fruit, vegetables, meat, wine, horse breeding | `lyria` wine, `scala` fruit, `spalla` horses, `lyria_steppe_loc` livestock |
+| Aedirn, Vengerberg | rich crafts city: weaving, wool processing, dye works, malt houses and distilleries | `vengerberg_loc` dyes, wool nearby, malt grain at `eysenlaan_vengerberg_fields` |
+| Skellige | silver on Ard Skellige, hard to mine; fishing and pearl diving highly developed; cattle and sheep; almost no farming | `blandate_loc` silver, `faroe`, `fayrlund_loc`, `undvik` pearls, `fyresdal_loc` wool (sheep), the rest fish; **no grain, legumes or fruit on the islands** |
+| Cintra | capital at the mouth of the Yaruga, one of the main ports, main market of the neighbouring kingdoms; leading fishing and fish export; fertile Yaruga valley | `cintra_loc`, `cintra_islands_loc` fish, valley locations wheat; harbour 0.85 |
+| Toussaint (`mount_gorgon`, `beauclair`, `ravello`) | volcanic soils: wine; old mines in the Amell mountains turned into wine cellars in the mid 12th century; slate quarry at Ardaizo still works; olives and sheep | wine, olives, wool, stone (`malheur_pass`, `gervanted_pass`); iron is not placed |
+| North Metinna | wine, horse and cattle breeding, trade | wine, horses, livestock |
+| Maecht, Magne Pass | dwarf-influenced smithing (the dwarves retreated deeper into Tir Tochair after the Nilfgaardian conquest); eastern Maecht lives from forestry, river fishing (silver fish on the arms) and farming | iron: `maecht_hills_loc`, `magne_pass_mountains_loc`, `magne`; lumber and fish pools |
+| Vicovaro | mandrake grown on warm hills near the source of the Alba (written as `medicaments` for now); medical academy (founded by Emperor Jan Calveit) and a magic academy | `vicovaro`, `vicovaro_hills_loc`, `vicovaro_east_loc` medicaments |
+| Ymlac | duchy is a leading mandrake producer; economy rests on this specialised farming | 4 of 6 locations medicaments |
+| Nilfgaard province | large manufactories (cheaper and better than the northern guilds), slave labour; **the city has a poor harbour**; Baccala is the largest port of the region (great harbour) | `nilfgaard` fiber_crops, `baccala_loc` fish; harbour: nilfgaard 0.25, baccala 0.9 |
+| Gemmera | **the only southern source of dimeritium**, in the Tir Tochair foothills (Emperor Fergus var Emreis conquered it in 1226 for this); dwarven forges; potatoes and hard cheeses; pearl fishing on the coast (uncertain, `etolia_fields_loc` or Salm) | `gemmera_mountains_loc` dimeritium, `gemmera_hills_loc` iron, cheese (livestock); pearls at `etolia_fields_loc` `[mod]` Low. Potatoes are legumes here (no potato in this era) |
+| Lan Exeter | export port for Kovir goods (glass, salt, metals), elite jewellery houses | `lan_exeter` salt; jewellery is a produced good for later |
+| Pont Vanis | strong port with breakwaters, ice-free, neutral; trades freely; glass and salt; imports timber from Malleore | `Pont_Vanis` salt, `Talgar_flat` sand; harbour 0.9 |
+
+Notes:
+- Gold moved: Kovir has 3 gold locations; Mahakam and Lete no longer hold gold. `mahakam_mountains_loc_02` is iron.
+- Dimeritium is now in four places: Kovir (`toina_source`), Poviss (`tridam`, `aedd_neck`) and Gemmera (`gemmera_mountains_loc`). See doc 13.
+- Harbour values are in `dev/data/harbor_rules.csv` (`natural_harbor_suitability`, vanilla default 0.5, Stockholm 0.75); not applied.
+- Locations that need renames are in `dev/data/pending_renames.csv`.
+- Result of the regenerated plan: wheat 91, livestock 46, fish 43, lumber 35, iron 25, fruit 23, wine 19, medicaments 11, gold 3, dimeritium 4.

@@ -1,446 +1,446 @@
 location,area,province,topography,vegetation,coastal,current,proposed,reason
 asheberg,aedirn_area,asheberg,flatland,grasslands,,wheat,wheat,rule:flat
-asheberg_gulet_fields,aedirn_area,asheberg,flatland,grasslands,,salt,millet,rule:flat
-asheberg_mountains_loc,aedirn_area,asheberg,flatland,grasslands,,marble,iron,rule:ore
-asheberg_plateau_loc_02,aedirn_area,asheberg,flatland,grasslands,,wild_game,legumes,rule:flat
-gulet,aedirn_area,asheberg,flatland,grasslands,,wool,wheat,rule:flat
-dan_blathanna,aedirn_area,dol_blathanna,hills,forest,,stone,fruit,override:Dol Blathanna: elven orchards and meadows
-dol_blathanna_mountains_loc,aedirn_area,dol_blathanna,hills,forest,,wild_game,fruit,rule:wood
-lower_posada,aedirn_area,dol_blathanna,flatland,forest,,wheat,medicaments,rule:wood
-upper_posada,aedirn_area,dol_blathanna,hills,forest,,beeswax,wild_game,rule:wood
-gwendeith,aedirn_area,hushberg,flatland,grasslands,,millet,wheat,rule:flat
-hoshberg,aedirn_area,hushberg,flatland,grasslands,,wine,millet,rule:flat
-hushberg_steppe_loc,aedirn_area,hushberg,flatland,grasslands,,wild_game,iron,rule:ore
-lyria,aedirn_area,lyria,flatland,grasslands,,fur,wheat,rule:flat
-lyria_steppe_loc,aedirn_area,lyria,flatland,grasslands,,wild_game,millet,rule:flat
-scala,aedirn_area,lyria,flatland,grasslands,,maize,livestock,rule:flat
-spalla,aedirn_area,lyria,flatland,grasslands,,iron,iron,rule:ore
-dillmoor,aedirn_area,rivia,flatland,grasslands,,,wheat,rule:flat
-ratsburg,aedirn_area,rivia,flatland,grasslands,,fiber_crops,millet,rule:flat
-rivia,aedirn_area,rivia,flatland,grasslands,,,livestock,rule:flat
-rivia_plateau_loc,aedirn_area,rivia,flatland,grasslands,,fur,legumes,rule:flat
-rivia_steppe_loc,aedirn_area,rivia,flatland,grasslands,,coal,wheat,rule:flat
-berg_aen_dal,aedirn_area,upper_aedirn,flatland,grasslands,,maize,wheat,rule:flat
-hagge,aedirn_area,upper_aedirn,flatland,grasslands,,iron,millet,rule:flat
-kaikar,aedirn_area,upper_aedirn,flatland,grasslands,,wool,livestock,rule:flat
-tiel,aedirn_area,upper_aedirn,flatland,grasslands,,beeswax,legumes,rule:flat
-upper_aedirn_steppe_loc,aedirn_area,upper_aedirn,flatland,grasslands,,fiber_crops,wheat,rule:flat
-vergen,aedirn_area,upper_aedirn,flatland,grasslands,,fur,millet,rule:flat
-vergen_tiel_fields,aedirn_area,upper_aedirn,flatland,grasslands,,fiber_crops,livestock,rule:flat
-aldersberg,aedirn_area,vengerberg,flatland,grasslands,,fruit,wheat,rule:flat
-eysenlaan,aedirn_area,vengerberg,flatland,grasslands,,lumber,millet,rule:flat
-eysenlaan_vengerberg_fields,aedirn_area,vengerberg,flatland,grasslands,,millet,livestock,rule:flat
-vengerberg_hills_loc,aedirn_area,vengerberg,flatland,grasslands,,copper,iron,rule:ore
-vengerberg_loc,aedirn_area,vengerberg,flatland,grasslands,,,wheat,rule:flat
+asheberg_gulet_fields,aedirn_area,asheberg,flatland,grasslands,,millet,millet,rule:flat
+asheberg_mountains_loc,aedirn_area,asheberg,flatland,grasslands,,iron,iron,rule:ore
+asheberg_plateau_loc_02,aedirn_area,asheberg,flatland,grasslands,,legumes,legumes,rule:flat
+gulet,aedirn_area,asheberg,flatland,grasslands,,wheat,wheat,rule:flat
+dan_blathanna,aedirn_area,dol_blathanna,hills,forest,,fruit,fruit,override:Dol Blathanna: elven orchards and meadows
+dol_blathanna_mountains_loc,aedirn_area,dol_blathanna,hills,forest,,fruit,fruit,rule:wood
+lower_posada,aedirn_area,dol_blathanna,flatland,forest,,medicaments,medicaments,rule:wood
+upper_posada,aedirn_area,dol_blathanna,hills,forest,,wild_game,wild_game,rule:wood
+gwendeith,aedirn_area,hushberg,flatland,grasslands,,wheat,wheat,rule:flat
+hoshberg,aedirn_area,hushberg,flatland,grasslands,,millet,millet,rule:flat
+hushberg_steppe_loc,aedirn_area,hushberg,flatland,grasslands,,iron,iron,rule:ore
+lyria,aedirn_area,lyria,flatland,grasslands,,wheat,wine,"override:Lyria: warm mild valleys, wine"
+lyria_steppe_loc,aedirn_area,lyria,flatland,grasslands,,millet,livestock,override:Lyria: meat
+scala,aedirn_area,lyria,flatland,grasslands,,livestock,fruit,override:Lyria: fruit and vegetables
+spalla,aedirn_area,lyria,flatland,grasslands,,iron,horses,override:Lyria: horse breeding
+dillmoor,aedirn_area,rivia,flatland,grasslands,,wheat,wheat,override:Rivia brewing grain
+ratsburg,aedirn_area,rivia,flatland,grasslands,,millet,livestock,override:Rivia
+rivia,aedirn_area,rivia,flatland,grasslands,,livestock,lumber,"override:Rivia: forests, crossbow stocks and brewing fuel"
+rivia_plateau_loc,aedirn_area,rivia,flatland,grasslands,,legumes,iron,"override:Otok (rename pending): industrial centre, foundries"
+rivia_steppe_loc,aedirn_area,rivia,flatland,grasslands,,wheat,wheat,override:Rivia brewing grain
+berg_aen_dal,aedirn_area,upper_aedirn,flatland,grasslands,,wheat,wheat,rule:flat
+hagge,aedirn_area,upper_aedirn,flatland,grasslands,,millet,millet,rule:flat
+kaikar,aedirn_area,upper_aedirn,flatland,grasslands,,livestock,livestock,rule:flat
+tiel,aedirn_area,upper_aedirn,flatland,grasslands,,legumes,legumes,rule:flat
+upper_aedirn_steppe_loc,aedirn_area,upper_aedirn,flatland,grasslands,,wheat,wheat,rule:flat
+vergen,aedirn_area,upper_aedirn,flatland,grasslands,,millet,millet,rule:flat
+vergen_tiel_fields,aedirn_area,upper_aedirn,flatland,grasslands,,livestock,livestock,rule:flat
+aldersberg,aedirn_area,vengerberg,flatland,grasslands,,wheat,wool,override:Vengerberg: textiles
+eysenlaan,aedirn_area,vengerberg,flatland,grasslands,,millet,millet,rule:flat
+eysenlaan_vengerberg_fields,aedirn_area,vengerberg,flatland,grasslands,,livestock,wheat,override:Vengerberg: malt for breweries and distilleries
+vengerberg_hills_loc,aedirn_area,vengerberg,flatland,grasslands,,iron,wool,override:Vengerberg: wool for weaving
+vengerberg_loc,aedirn_area,vengerberg,flatland,grasslands,,wheat,dyes,override:Vengerberg: dye works
 armush_plateau_loc,cintra_area,armush,flatland,grasslands,,wheat,wheat,rule:flat
-armush_steppe_loc_01,cintra_area,armush,flatland,grasslands,,tin,livestock,rule:flat
-armush_steppe_loc_02,cintra_area,armush,flatland,grasslands,,wild_game,fruit,rule:flat
-armush_steppe_loc_03,cintra_area,armush,flatland,grasslands,,legumes,wine,rule:flat
+armush_steppe_loc_01,cintra_area,armush,flatland,grasslands,,livestock,livestock,rule:flat
+armush_steppe_loc_02,cintra_area,armush,flatland,grasslands,,fruit,fruit,rule:flat
+armush_steppe_loc_03,cintra_area,armush,flatland,grasslands,,wine,wine,rule:flat
 armush_steppe_loc_04,cintra_area,armush,flatland,grasslands,,wheat,wheat,rule:flat
-smallton_loc,cintra_area,armush,flatland,grasslands,,,livestock,rule:flat
-attre,cintra_area,attre,flatland,grasslands,y,tin,fish,rule:flat+coast
-attre_hills_loc,cintra_area,attre,flatland,grasslands,y,fruit,wheat,rule:flat+coast
+smallton_loc,cintra_area,armush,flatland,grasslands,,livestock,livestock,rule:flat
+attre,cintra_area,attre,flatland,grasslands,y,fish,fish,rule:flat+coast
+attre_hills_loc,cintra_area,attre,flatland,grasslands,y,wheat,wheat,rule:flat+coast
 attre_steppe_loc,cintra_area,attre,flatland,grasslands,,wheat,wheat,rule:flat
-cintra_islands_loc,cintra_area,cintra,flatland,grasslands,y,,fish,rule:flat+coast
-cintra_loc,cintra_area,cintra,flatland,grasslands,y,,wheat,rule:flat+coast
-cintra_plateau_loc_01,cintra_area,cintra,flatland,grasslands,,lumber,wheat,rule:flat
-cintra_plateau_loc_02,cintra_area,cintra,flatland,grasslands,y,olives,salt,rule:flat+coast
-cintra_steppe_loc,cintra_area,cintra,flatland,grasslands,y,wheat,fish,rule:flat+coast
-coldwater,cintra_area,cintra,flatland,grasslands,,beeswax,livestock,rule:flat
-hochebuz,cintra_area,cintra,flatland,grasslands,,lumber,fruit,rule:flat
-dankwood_wild,cintra_area,riverdell,flatland,forest,,horses,lumber,rule:wood
-kagen,cintra_area,riverdell,flatland,grasslands,,wild_game,wheat,rule:flat
-kagen_east_forest,cintra_area,riverdell,flatland,forest,,wheat,wild_game,rule:wood
-kiedbrune,cintra_area,riverdell,flatland,grasslands,,olives,livestock,rule:flat
+cintra_islands_loc,cintra_area,cintra,flatland,grasslands,y,fish,fish,override:Cintra fishing
+cintra_loc,cintra_area,cintra,flatland,grasslands,y,wheat,fish,"override:Cintra: river-mouth port, fish export"
+cintra_plateau_loc_01,cintra_area,cintra,flatland,grasslands,,wheat,wheat,override:Yaruga valley
+cintra_plateau_loc_02,cintra_area,cintra,flatland,grasslands,y,salt,livestock,override:Cintra
+cintra_steppe_loc,cintra_area,cintra,flatland,grasslands,y,fish,wheat,override:Yaruga valley
+coldwater,cintra_area,cintra,flatland,grasslands,,livestock,wheat,override:Yaruga valley
+hochebuz,cintra_area,cintra,flatland,grasslands,,fruit,wheat,override:Yaruga valley
+dankwood_wild,cintra_area,riverdell,flatland,forest,,lumber,lumber,rule:wood
+kagen,cintra_area,riverdell,flatland,grasslands,,wheat,wheat,rule:flat
+kagen_east_forest,cintra_area,riverdell,flatland,forest,,wild_game,wild_game,rule:wood
+kiedbrune,cintra_area,riverdell,flatland,grasslands,,livestock,livestock,rule:flat
 riverdell_hills_loc_01,cintra_area,riverdell,flatland,grasslands,,fruit,fruit,rule:flat
 riverdell_hills_loc_02,cintra_area,riverdell,flatland,grasslands,,wine,wine,rule:flat
 riverdell_steppe_loc,cintra_area,riverdell,flatland,grasslands,,wheat,wheat,rule:flat
-sodden_mountains_loc,cintra_area,sodden,flatland,grasslands,,tin,wine,rule:flat
-sodden_steppe,cintra_area,sodden,flatland,grasslands,,lumber,livestock,override:Sodden steppe is grassland
-sodden_steppe_loc,cintra_area,sodden,flatland,grasslands,,millet,wine,override:Sodden vineyards
-ortagor,cintra_area,strept,flatland,grasslands,,legumes,wheat,rule:flat
-strept_steppe_loc,cintra_area,strept,flatland,grasslands,,olives,livestock,rule:flat
-strept_valley,cintra_area,strept,flatland,grasslands,,olives,fruit,rule:flat
-tigg,cintra_area,strept,flatland,grasslands,,lumber,iron,rule:ore
-bremervood_loc,coast_kingdoms_area,bremervoord,flatland,grasslands,y,,fish,rule:flat+coast
-ravelin,coast_kingdoms_area,bremervoord,flatland,grasslands,y,horses,salt,rule:flat+coast
-roggeveen,coast_kingdoms_area,bremervoord,flatland,grasslands,y,wild_game,wheat,rule:flat+coast
-vole,coast_kingdoms_area,bremervoord,flatland,grasslands,y,wheat,fish,rule:flat+coast
-brokilon_mid_forest_loc,coast_kingdoms_area,brokilon,flatland,forest,,wine,lumber,rule:wood
-brokilon_west_forest_corridor_loc,coast_kingdoms_area,brokilon,flatland,forest,,livestock,wild_game,rule:wood
-col_serrai,coast_kingdoms_area,brokilon,hills,forest,,fur,beeswax,rule:wood
-craag_an,coast_kingdoms_area,brokilon,flatland,forest,,wool,medicaments,rule:wood
-duen_canell,coast_kingdoms_area,brokilon,flatland,forest,,fiber_crops,fur,rule:wood
-caelf,coast_kingdoms_area,cidaris,flatland,grasslands,y,wheat,fish,rule:flat+coast
-cidaris,coast_kingdoms_area,cidaris,flatland,grasslands,y,fish,salt,rule:flat+coast
-cidaris_plateau_loc,coast_kingdoms_area,cidaris,flatland,grasslands,,lumber,wheat,rule:flat
-kerack,coast_kingdoms_area,cidaris,flatland,grasslands,y,wine,wheat,rule:flat+coast
-little_marsh,coast_kingdoms_area,cidaris,wetlands,grasslands,y,wool,fish,rule:flat+coast
-vartburg,coast_kingdoms_area,cidaris,flatland,grasslands,,coal,livestock,rule:flat
-an_skellig,coast_kingdoms_area,east_skellige,hills,sparse,y,iron,fish,rule:hill+coast
-blandate_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,,wool,rule:hill+coast
-faroe,coast_kingdoms_area,east_skellige,hills,sparse,y,wool,salt,rule:hill+coast
-gedyneith_loc,coast_kingdoms_area,east_skellige,flatland,sparse,y,,iron,rule:ore
-hindersfiall,coast_kingdoms_area,east_skellige,hills,sparse,y,maize,wool,rule:hill+coast
-kaer_trolde,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige: Kaer Trolde fishing
-ansegis,coast_kingdoms_area,kerack,flatland,grasslands,,millet,wheat,rule:flat
-cizmar,coast_kingdoms_area,kerack,flatland,grasslands,,wine,livestock,rule:flat
-kerack_mountains_loc,coast_kingdoms_area,kerack,flatland,grasslands,,tin,fish,rule:flat
-kerack_steppe_loc,coast_kingdoms_area,kerack,flatland,grasslands,y,wheat,fish,rule:flat+coast
-tiberghien,coast_kingdoms_area,kerack,flatland,grasslands,y,wheat,salt,rule:flat+coast
-bodrog,coast_kingdoms_area,verden,flatland,grasslands,y,wild_game,fish,rule:flat+coast
-hamm,coast_kingdoms_area,verden,flatland,grasslands,y,legumes,salt,rule:flat+coast
-nastrog,coast_kingdoms_area,verden,flatland,grasslands,y,wool,wheat,rule:flat+coast
-rozrog,coast_kingdoms_area,verden,flatland,grasslands,y,wheat,fish,rule:flat+coast
-verden_steppe_loc_01,coast_kingdoms_area,verden,flatland,grasslands,,livestock,wheat,rule:flat
-verden_steppe_loc_02,coast_kingdoms_area,verden,flatland,grasslands,y,millet,fish,rule:flat+coast
-verden_steppe_loc_03,coast_kingdoms_area,verden,flatland,grasslands,,wine,livestock,rule:flat
-aringbjorn,coast_kingdoms_area,west_skellige,hills,sparse,y,wool,fish,rule:hill+coast
-fayrlund_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,,wool,rule:hill+coast
-fyresdal_loc,coast_kingdoms_area,west_skellige,flatland,sparse,y,,salt,rule:flat+coast
-holmsteins_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,,iron,rule:ore
-isle_of_mists_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,,wool,rule:hill+coast
-spikeroog,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,salt,rule:hill+coast
-undvik,coast_kingdoms_area,west_skellige,hills,sparse,y,wild_game,fish,rule:hill+coast
-baccala_fields_loc,etolian_plain_area,baccala,flatland,farmland,,maize,wheat,rule:flat
-baccala_loc,etolian_plain_area,baccala,flatland,farmland,y,,fish,rule:flat+coast
-eiddon,etolian_plain_area,baccala,flatland,farmland,y,livestock,salt,rule:flat+coast
-karkhiv,etolian_plain_area,baccala,flatland,farmland,,livestock,horses,rule:flat
-daerlan,etolian_plain_area,etolia,flatland,farmland,,rice,wheat,rule:flat
-etolia_east_steppe,etolian_plain_area,etolia,flatland,farmland,,lumber,horses,rule:flat
-etolia_fields_loc,etolian_plain_area,etolia,flatland,farmland,y,dyes,fish,rule:flat+coast
-etolia_west_steppe,etolian_plain_area,etolia,flatland,farmland,,rice,olives,rule:flat
-tower_of_the_winds,etolian_plain_area,etolia,flatland,farmland,y,lead,salt,rule:flat+coast
-eiddon_steppe,etolian_plain_area,gemmera,flatland,farmland,,dyes,wheat,rule:flat
-gemmera,etolian_plain_area,gemmera,flatland,farmland,,legumes,horses,rule:flat
-gemmera_fields_loc_01,etolian_plain_area,gemmera,flatland,farmland,,maize,olives,rule:flat
-gemmera_fields_loc_02,etolian_plain_area,gemmera,flatland,farmland,,livestock,livestock,rule:flat
-gemmera_hills_loc,etolian_plain_area,gemmera,flatland,farmland,,maize,wine,rule:flat
-gemmera_mountains_loc,etolian_plain_area,gemmera,flatland,farmland,,marble,wheat,rule:flat
-darn_dyffra,etolian_plain_area,vicovaro,flatland,farmland,,fiber_crops,wheat,rule:flat
-vicovaro,etolian_plain_area,vicovaro,flatland,farmland,,rice,horses,rule:flat
-vicovaro_east_loc,etolian_plain_area,vicovaro,flatland,farmland,,,olives,rule:flat
-vicovaro_fields_loc,etolian_plain_area,vicovaro,flatland,farmland,,livestock,livestock,rule:flat
-vicovaro_hills_loc,etolian_plain_area,vicovaro,flatland,farmland,,goods_gold,wine,rule:flat
-vicovaro_mountains_loc,etolian_plain_area,vicovaro,flatland,farmland,,incense,wheat,rule:flat
-amarillo,geso_area,amarillo,flatland,grasslands,,wool,wheat,rule:flat
-amarillo_forest_loc,geso_area,amarillo,flatland,grasslands,,lumber,olives,rule:flat
-amarillo_north_hills,geso_area,amarillo,hills,grasslands,,rice,marble,rule:ore
-druigh,geso_area,amarillo,flatland,grasslands,,copper,wine,rule:flat
-tyffi,geso_area,amarillo,flatland,grasslands,,wild_game,fruit,rule:flat
-fen_aspra,geso_area,glyswen,flatland,grasslands,,millet,wheat,rule:flat
-glyswen,geso_area,glyswen,flatland,grasslands,,fiber_crops,olives,rule:flat
-glyswen_forest_loc,geso_area,glyswen,flatland,grasslands,,fiber_crops,wine,rule:flat
-glyswen_plateau_loc,geso_area,glyswen,flatland,grasslands,,legumes,fruit,rule:flat
-magne,geso_area,magne_pass,flatland,grasslands,,rice,wheat,rule:flat
-magne_pass_fields_loc,geso_area,magne_pass,flatland,grasslands,,sugar,iron,rule:ore
-magne_pass_mountains_loc,geso_area,magne_pass,flatland,grasslands,,camels,wine,rule:flat
-new_forge,geso_area,sarda,flatland,grasslands,,fiber_crops,iron,override:Geso: New Forge ironworks
-sarda,geso_area,sarda,flatland,grasslands,,lumber,olives,rule:flat
-sarda_forest_loc,geso_area,sarda,flatland,grasslands,,rice,iron,rule:ore
-sarda_hills_loc,geso_area,sarda,flatland,grasslands,,iron,fruit,rule:flat
-sarda_plateau_loc,geso_area,sarda,flatland,grasslands,,lumber,horses,rule:flat
-beauclair,gorgon_area,beauclair,flatland,farmland,,fiber_crops,wine,override:Toussaint capital
-corvo,gorgon_area,beauclair,flatland,farmland,,legumes,wine,override:Toussaint
-pomerol,gorgon_area,beauclair,flatland,farmland,,camels,wine,override:Toussaint (real Pomerol is a wine region)
-toussaint_vineyards,gorgon_area,beauclair,flatland,farmland,,fiber_crops,wine,override:Toussaint wine
-elskerderg_forest_loc,gorgon_area,elskerderg,flatland,woods,,fruit,lumber,rule:wood
-elskerderg_loc_01,gorgon_area,elskerderg,flatland,woods,,,wild_game,rule:wood
-elskerderg_plateau_loc_01,gorgon_area,elskerderg,flatland,woods,,lumber,fur,rule:wood
-elskerderg_plateau_loc_02,gorgon_area,elskerderg,flatland,woods,,iron,lumber,rule:wood
-elskerderg_steppe_loc,gorgon_area,elskerderg,flatland,woods,,wheat,wild_game,rule:wood
-zerrikania_desert_pass_loc,gorgon_area,elskerderg,flatland,sparse,,,incense,override:Zerrikania: spices and incense of the desert
-fiery_mountains_foothills_hills_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,horses,lumber,rule:wood
-fiery_mountains_foothills_loc_01,gorgon_area,fiery_mountains_foothills,flatland,grasslands,,,wheat,rule:flat
-fiery_mountains_foothills_loc_02,gorgon_area,fiery_mountains_foothills,flatland,grasslands,,,iron,rule:ore
-fiery_mountains_foothills_mountains_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,camels,wild_game,rule:wood
-fiery_mountains_foothills_plateau_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,wheat,fur,rule:wood
-fiery_mountains_foothills_steppe_loc_01,gorgon_area,fiery_mountains_foothills,flatland,woods,,horses,stone,rule:ore
+sodden_mountains_loc,cintra_area,sodden,flatland,grasslands,,wine,wine,rule:flat
+sodden_steppe,cintra_area,sodden,flatland,grasslands,,livestock,livestock,override:Sodden steppe is grassland
+sodden_steppe_loc,cintra_area,sodden,flatland,grasslands,,wine,wine,override:Sodden vineyards
+ortagor,cintra_area,strept,flatland,grasslands,,wheat,wheat,rule:flat
+strept_steppe_loc,cintra_area,strept,flatland,grasslands,,livestock,livestock,rule:flat
+strept_valley,cintra_area,strept,flatland,grasslands,,fruit,fruit,rule:flat
+tigg,cintra_area,strept,flatland,grasslands,,iron,iron,rule:ore
+bremervood_loc,coast_kingdoms_area,bremervoord,flatland,grasslands,y,fish,fish,rule:flat+coast
+ravelin,coast_kingdoms_area,bremervoord,flatland,grasslands,y,salt,salt,rule:flat+coast
+roggeveen,coast_kingdoms_area,bremervoord,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+vole,coast_kingdoms_area,bremervoord,flatland,grasslands,y,fish,fish,rule:flat+coast
+brokilon_mid_forest_loc,coast_kingdoms_area,brokilon,flatland,forest,,lumber,lumber,rule:wood
+brokilon_west_forest_corridor_loc,coast_kingdoms_area,brokilon,flatland,forest,,wild_game,wild_game,rule:wood
+col_serrai,coast_kingdoms_area,brokilon,hills,forest,,beeswax,beeswax,rule:wood
+craag_an,coast_kingdoms_area,brokilon,flatland,forest,,medicaments,medicaments,rule:wood
+duen_canell,coast_kingdoms_area,brokilon,flatland,forest,,fur,fur,rule:wood
+caelf,coast_kingdoms_area,cidaris,flatland,grasslands,y,fish,fish,rule:flat+coast
+cidaris,coast_kingdoms_area,cidaris,flatland,grasslands,y,salt,salt,rule:flat+coast
+cidaris_plateau_loc,coast_kingdoms_area,cidaris,flatland,grasslands,,wheat,wheat,rule:flat
+kerack,coast_kingdoms_area,cidaris,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+little_marsh,coast_kingdoms_area,cidaris,wetlands,grasslands,y,fish,fish,rule:flat+coast
+vartburg,coast_kingdoms_area,cidaris,flatland,grasslands,,livestock,livestock,rule:flat
+an_skellig,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
+blandate_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,wool,silver,"override:Ard Skellige silver, hard to mine"
+faroe,coast_kingdoms_area,east_skellige,hills,sparse,y,salt,pearls,override:Skellige pearl fishing
+gedyneith_loc,coast_kingdoms_area,east_skellige,flatland,sparse,y,iron,fish,override:Skellige fishing
+hindersfiall,coast_kingdoms_area,east_skellige,hills,sparse,y,wool,fish,override:Skellige fishing
+kaer_trolde,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
+ansegis,coast_kingdoms_area,kerack,flatland,grasslands,,wheat,wheat,rule:flat
+cizmar,coast_kingdoms_area,kerack,flatland,grasslands,,livestock,livestock,rule:flat
+kerack_mountains_loc,coast_kingdoms_area,kerack,flatland,grasslands,,fish,fish,rule:flat
+kerack_steppe_loc,coast_kingdoms_area,kerack,flatland,grasslands,y,fish,fish,rule:flat+coast
+tiberghien,coast_kingdoms_area,kerack,flatland,grasslands,y,salt,salt,rule:flat+coast
+bodrog,coast_kingdoms_area,verden,flatland,grasslands,y,fish,fish,rule:flat+coast
+hamm,coast_kingdoms_area,verden,flatland,grasslands,y,salt,salt,rule:flat+coast
+nastrog,coast_kingdoms_area,verden,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+rozrog,coast_kingdoms_area,verden,flatland,grasslands,y,fish,fish,rule:flat+coast
+verden_steppe_loc_01,coast_kingdoms_area,verden,flatland,grasslands,,wheat,wheat,rule:flat
+verden_steppe_loc_02,coast_kingdoms_area,verden,flatland,grasslands,y,fish,fish,rule:flat+coast
+verden_steppe_loc_03,coast_kingdoms_area,verden,flatland,grasslands,,livestock,livestock,rule:flat
+aringbjorn,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
+fayrlund_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,wool,pearls,override:Skellige pearl fishing
+fyresdal_loc,coast_kingdoms_area,west_skellige,flatland,sparse,y,salt,wool,override:Skellige sheep (Witcher 3)
+holmsteins_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,iron,fish,override:Skellige fishing
+isle_of_mists_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,wool,fish,override:Skellige fishing
+spikeroog,coast_kingdoms_area,west_skellige,hills,sparse,y,salt,fish,override:Skellige fishing
+undvik,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,pearls,override:Skellige pearl fishing
+baccala_fields_loc,etolian_plain_area,baccala,flatland,farmland,,wheat,wheat,rule:flat
+baccala_loc,etolian_plain_area,baccala,flatland,farmland,y,fish,fish,override:Baccala: largest port of the region
+eiddon,etolian_plain_area,baccala,flatland,farmland,y,salt,salt,rule:flat+coast
+karkhiv,etolian_plain_area,baccala,flatland,farmland,,horses,horses,rule:flat
+daerlan,etolian_plain_area,etolia,flatland,farmland,,wheat,wheat,rule:flat
+etolia_east_steppe,etolian_plain_area,etolia,flatland,farmland,,horses,horses,rule:flat
+etolia_fields_loc,etolian_plain_area,etolia,flatland,farmland,y,fish,pearls,override:Gemmera coast pearl fishing (location uncertain)
+etolia_west_steppe,etolian_plain_area,etolia,flatland,farmland,,olives,olives,rule:flat
+tower_of_the_winds,etolian_plain_area,etolia,flatland,farmland,y,salt,salt,rule:flat+coast
+eiddon_steppe,etolian_plain_area,gemmera,flatland,farmland,,wheat,wheat,rule:flat
+gemmera,etolian_plain_area,gemmera,flatland,farmland,,horses,livestock,override:Gemmera: hard cheeses
+gemmera_fields_loc_01,etolian_plain_area,gemmera,flatland,farmland,,olives,legumes,"override:Gemmera: vegetables (potato in lore, not in this era)"
+gemmera_fields_loc_02,etolian_plain_area,gemmera,flatland,farmland,,livestock,livestock,override:Gemmera: cheese
+gemmera_hills_loc,etolian_plain_area,gemmera,flatland,farmland,,wine,iron,override:Gemmera: dwarven forges
+gemmera_mountains_loc,etolian_plain_area,gemmera,flatland,farmland,,wheat,dimeritium,override:Gemmera: only southern dimeritium (Tir Tochair foothills)
+darn_dyffra,etolian_plain_area,vicovaro,flatland,farmland,,wheat,wine,override:Vicovaro
+vicovaro,etolian_plain_area,vicovaro,flatland,farmland,,horses,medicaments,"override:Vicovaro: mandrake, medical academy"
+vicovaro_east_loc,etolian_plain_area,vicovaro,flatland,farmland,,olives,medicaments,override:Vicovaro: mandrake
+vicovaro_fields_loc,etolian_plain_area,vicovaro,flatland,farmland,,livestock,wheat,override:Vicovaro
+vicovaro_hills_loc,etolian_plain_area,vicovaro,flatland,farmland,,wine,medicaments,override:Vicovaro: mandrake on warm hills
+vicovaro_mountains_loc,etolian_plain_area,vicovaro,flatland,farmland,,wheat,stone,override:Vicovaro foothills
+amarillo,geso_area,amarillo,flatland,grasslands,,wheat,wheat,rule:flat
+amarillo_forest_loc,geso_area,amarillo,flatland,grasslands,,olives,olives,rule:flat
+amarillo_north_hills,geso_area,amarillo,hills,grasslands,,marble,marble,rule:ore
+druigh,geso_area,amarillo,flatland,grasslands,,wine,wine,rule:flat
+tyffi,geso_area,amarillo,flatland,grasslands,,fruit,fruit,rule:flat
+fen_aspra,geso_area,glyswen,flatland,grasslands,,wheat,wheat,rule:flat
+glyswen,geso_area,glyswen,flatland,grasslands,,olives,olives,rule:flat
+glyswen_forest_loc,geso_area,glyswen,flatland,grasslands,,wine,wine,rule:flat
+glyswen_plateau_loc,geso_area,glyswen,flatland,grasslands,,fruit,fruit,rule:flat
+magne,geso_area,magne_pass,flatland,grasslands,,wheat,iron,override:Magne Pass
+magne_pass_fields_loc,geso_area,magne_pass,flatland,grasslands,,iron,wheat,override:Magne Pass
+magne_pass_mountains_loc,geso_area,magne_pass,flatland,grasslands,,wine,iron,override:Magne Pass: dwarven smithing
+new_forge,geso_area,sarda,flatland,grasslands,,iron,iron,override:Geso: New Forge ironworks
+sarda,geso_area,sarda,flatland,grasslands,,olives,olives,rule:flat
+sarda_forest_loc,geso_area,sarda,flatland,grasslands,,iron,iron,rule:ore
+sarda_hills_loc,geso_area,sarda,flatland,grasslands,,fruit,fruit,rule:flat
+sarda_plateau_loc,geso_area,sarda,flatland,grasslands,,horses,horses,rule:flat
+beauclair,gorgon_area,beauclair,flatland,farmland,,wine,wine,override:Toussaint capital
+corvo,gorgon_area,beauclair,flatland,farmland,,wine,olives,override:Toussaint olives
+pomerol,gorgon_area,beauclair,flatland,farmland,,wine,wine,override:Toussaint (real Pomerol is a wine region)
+toussaint_vineyards,gorgon_area,beauclair,flatland,farmland,,wine,wine,override:Toussaint wine
+elskerderg_forest_loc,gorgon_area,elskerderg,flatland,woods,,lumber,lumber,rule:wood
+elskerderg_loc_01,gorgon_area,elskerderg,flatland,woods,,wild_game,wild_game,rule:wood
+elskerderg_plateau_loc_01,gorgon_area,elskerderg,flatland,woods,,fur,fur,rule:wood
+elskerderg_plateau_loc_02,gorgon_area,elskerderg,flatland,woods,,lumber,lumber,rule:wood
+elskerderg_steppe_loc,gorgon_area,elskerderg,flatland,woods,,wild_game,wild_game,rule:wood
+zerrikania_desert_pass_loc,gorgon_area,elskerderg,flatland,sparse,,incense,incense,override:Zerrikania: spices and incense of the desert
+fiery_mountains_foothills_hills_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,lumber,lumber,rule:wood
+fiery_mountains_foothills_loc_01,gorgon_area,fiery_mountains_foothills,flatland,grasslands,,wheat,wheat,rule:flat
+fiery_mountains_foothills_loc_02,gorgon_area,fiery_mountains_foothills,flatland,grasslands,,iron,iron,rule:ore
+fiery_mountains_foothills_mountains_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,wild_game,wild_game,rule:wood
+fiery_mountains_foothills_plateau_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,fur,fur,rule:wood
+fiery_mountains_foothills_steppe_loc_01,gorgon_area,fiery_mountains_foothills,flatland,woods,,stone,stone,rule:ore
 fiery_mountains_foothills_steppe_loc_02,gorgon_area,fiery_mountains_foothills,flatland,woods,,wild_game,wild_game,rule:wood
-solveriga_gate_south_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,marble,fur,rule:wood
-glevitzingen,gorgon_area,glevitzingen,flatland,woods,,,lumber,rule:wood
-glevitzingen_hills_loc_01,gorgon_area,glevitzingen,flatland,woods,,stone,wild_game,rule:wood
-glevitzingen_hills_loc_02,gorgon_area,glevitzingen,flatland,woods,,wool,fur,rule:wood
-glevitzingen_steppe_loc_01,gorgon_area,glevitzingen,flatland,woods,,wheat,lumber,rule:wood
-glevitzingen_steppe_loc_02,gorgon_area,glevitzingen,flatland,woods,,wheat,wild_game,rule:wood
-glevitzingen_steppe_loc_03,gorgon_area,glevitzingen,flatland,woods,,wheat,fur,rule:wood
-glevitzingen_steppe_loc_04,gorgon_area,glevitzingen,flatland,woods,,wine,lumber,rule:wood
-belhaven,gorgon_area,mount_gorgon,flatland,woods,,wheat,lumber,rule:wood
-caed_myrkvid_loc,gorgon_area,mount_gorgon,flatland,woods,,,wild_game,rule:wood
-dun_tynne,gorgon_area,mount_gorgon,flatland,woods,,wheat,iron,rule:ore
-gervanted_pass,gorgon_area,mount_gorgon,hills,sparse,,horses,iron,rule:hill
-mount_gorgon_hills_loc,gorgon_area,mount_gorgon,flatland,woods,,marble,lumber,rule:wood
-vedette,gorgon_area,mount_gorgon,flatland,woods,,sugar,stone,rule:ore
-castel_ravello,gorgon_area,ravello,flatland,farmland,,iron,wine,override:Toussaint
-fox_hollow_loc,gorgon_area,ravello,flatland,farmland,,,olives,rule:flat
-malheur_pass,gorgon_area,ravello,hills,sparse,,wine,wine,rule:hill
-solveiga_gate_hills_loc,gorgon_area,solveiga_gate,flatland,woods,,horses,lumber,rule:wood
-solveiga_gate_plateau_loc,gorgon_area,solveiga_gate,flatland,woods,,wool,wild_game,rule:wood
-solveiga_gate_steppe_loc_01,gorgon_area,solveiga_gate,flatland,woods,,wool,iron,rule:ore
-solveiga_gate_steppe_loc_02,gorgon_area,solveiga_gate,flatland,woods,,fiber_crops,lumber,rule:wood
+solveriga_gate_south_loc,gorgon_area,fiery_mountains_foothills,flatland,woods,,fur,fur,rule:wood
+glevitzingen,gorgon_area,glevitzingen,flatland,woods,,lumber,lumber,rule:wood
+glevitzingen_hills_loc_01,gorgon_area,glevitzingen,flatland,woods,,wild_game,wild_game,rule:wood
+glevitzingen_hills_loc_02,gorgon_area,glevitzingen,flatland,woods,,fur,fur,rule:wood
+glevitzingen_steppe_loc_01,gorgon_area,glevitzingen,flatland,woods,,lumber,lumber,rule:wood
+glevitzingen_steppe_loc_02,gorgon_area,glevitzingen,flatland,woods,,wild_game,wild_game,rule:wood
+glevitzingen_steppe_loc_03,gorgon_area,glevitzingen,flatland,woods,,fur,fur,rule:wood
+glevitzingen_steppe_loc_04,gorgon_area,glevitzingen,flatland,woods,,lumber,lumber,rule:wood
+belhaven,gorgon_area,mount_gorgon,flatland,woods,,lumber,wine,override:Toussaint
+caed_myrkvid_loc,gorgon_area,mount_gorgon,flatland,woods,,wild_game,wild_game,rule:wood
+dun_tynne,gorgon_area,mount_gorgon,flatland,woods,,iron,wine,override:Toussaint
+gervanted_pass,gorgon_area,mount_gorgon,hills,sparse,,iron,stone,override:Toussaint quarries
+mount_gorgon_hills_loc,gorgon_area,mount_gorgon,flatland,woods,,lumber,wool,override:Toussaint sheep
+vedette,gorgon_area,mount_gorgon,flatland,woods,,stone,olives,override:Toussaint olives
+castel_ravello,gorgon_area,ravello,flatland,farmland,,wine,wine,override:Toussaint
+fox_hollow_loc,gorgon_area,ravello,flatland,farmland,,olives,olives,override:Toussaint olives
+malheur_pass,gorgon_area,ravello,hills,sparse,,wine,stone,override:Ardaizo quarry: slate
+solveiga_gate_hills_loc,gorgon_area,solveiga_gate,flatland,woods,,lumber,lumber,rule:wood
+solveiga_gate_plateau_loc,gorgon_area,solveiga_gate,flatland,woods,,wild_game,wild_game,rule:wood
+solveiga_gate_steppe_loc_01,gorgon_area,solveiga_gate,flatland,woods,,iron,iron,rule:ore
+solveiga_gate_steppe_loc_02,gorgon_area,solveiga_gate,flatland,woods,,lumber,lumber,rule:wood
 solveiga_gate_steppe_loc_03,gorgon_area,solveiga_gate,flatland,woods,,wild_game,wild_game,rule:wood
-solveriga_gate_north_loc,gorgon_area,solveiga_gate,flatland,woods,,beeswax,stone,rule:ore
-tir_tochair_mountains_forest_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,rice,lumber,rule:wood
-tir_tochair_mountains_forest_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,millet,iron,rule:ore
+solveriga_gate_north_loc,gorgon_area,solveiga_gate,flatland,woods,,stone,stone,rule:ore
+tir_tochair_mountains_forest_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
+tir_tochair_mountains_forest_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,iron,iron,rule:ore
 tir_tochair_mountains_forest_loc_03,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
-tir_tochair_mountains_hills_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,maize,silver,rule:ore
-tir_tochair_mountains_hills_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,beeswax,lumber,rule:wood
-Barefield_Town,hengfors_league_area,barefield,flatland,woods,,,lumber,rule:wood
-Barefield_corridor,hengfors_league_area,barefield,flatland,woods,,,fur,rule:wood
-Braa_flat,hengfors_league_area,barefield,flatland,woods,,,wild_game,rule:wood
-Chiava_flat,hengfors_league_area,barefield,flatland,woods,,,beeswax,rule:wood
-caingorn_plateau_loc,hengfors_league_area,caingorn,flatland,woods,,stone,lumber,rule:wood
-crinfrid,hengfors_league_area,caingorn,flatland,woods,,fur,iron,rule:ore
-hengfors,hengfors_league_area,caingorn,flatland,woods,,camels,iron,override:Hengfors: mining town of the League
-Creyden_Brea_Bank,hengfors_league_area,creyden,flatland,woods,,,lumber,rule:wood
-Creyden_forest,hengfors_league_area,creyden,flatland,forest,,,fur,rule:wood
-Creyden_town,hengfors_league_area,creyden,flatland,woods,,,iron,rule:ore
-Tancarville,hengfors_league_area,creyden,flatland,woods,,,beeswax,rule:wood
-creyden_flat,hengfors_league_area,creyden,flatland,woods,,,lumber,rule:wood
-Creigiau,hengfors_league_area,malleore,flatland,woods,,,lumber,rule:wood
-Malleore_Corridor,hengfors_league_area,malleore,flatland,woods,,,fur,rule:wood
-Malleore_forest,hengfors_league_area,malleore,flatland,forest,,,iron,rule:ore
-Malleore_town,hengfors_league_area,malleore,flatland,woods,,,beeswax,rule:wood
+tir_tochair_mountains_hills_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,silver,silver,rule:ore
+tir_tochair_mountains_hills_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
+Barefield_Town,hengfors_league_area,barefield,flatland,woods,,lumber,wool,override:Barefield: sheep
+Barefield_corridor,hengfors_league_area,barefield,flatland,woods,,fur,livestock,override:Barefield: mutton and dairy
+Braa_flat,hengfors_league_area,barefield,flatland,woods,,wild_game,wool,override:Barefield: sheep
+Chiava_flat,hengfors_league_area,barefield,flatland,woods,,beeswax,wool,override:Barefield: sheep
+caingorn_plateau_loc,hengfors_league_area,caingorn,flatland,woods,,lumber,lumber,rule:wood
+crinfrid,hengfors_league_area,caingorn,flatland,woods,,iron,stone,rule:ore
+hengfors,hengfors_league_area,caingorn,flatland,woods,,iron,fur,override:Hengfors: trade hub of hunters and trappers
+Creyden_Brea_Bank,hengfors_league_area,creyden,flatland,woods,,lumber,lumber,rule:wood
+Creyden_forest,hengfors_league_area,creyden,flatland,forest,,fur,fur,rule:wood
+Creyden_town,hengfors_league_area,creyden,flatland,woods,,iron,stone,rule:ore
+Tancarville,hengfors_league_area,creyden,flatland,woods,,beeswax,lumber,rule:wood
+creyden_flat,hengfors_league_area,creyden,flatland,woods,,lumber,fur,rule:wood
+Creigiau,hengfors_league_area,malleore,flatland,woods,,lumber,lumber,override:Creigiau: main timber exporter to Kovir
+Malleore_Corridor,hengfors_league_area,malleore,flatland,woods,,fur,lumber,override:Malleore forests
+Malleore_forest,hengfors_league_area,malleore,flatland,forest,,iron,lumber,override:Malleore forests
+Malleore_town,hengfors_league_area,malleore,flatland,woods,,beeswax,lumber,rule:wood
 blaviken,hengfors_league_area,yamurlak,flatland,woods,y,fish,fish,rule:wood+coast
-jamurlak,hengfors_league_area,yamurlak,flatland,woods,,fur,lumber,rule:wood
-luton,hengfors_league_area,yamurlak,flatland,woods,y,legumes,salt,rule:wood+coast
-yamurlak_barrens_loc,hengfors_league_area,yamurlak,flatland,woods,,clay,fur,rule:wood
-yspaden,hengfors_league_area,yamurlak,flatland,woods,y,legumes,fish,rule:wood+coast
-ard_carraigh,kaedwen_area,ard_carraigh,flatland,sparse,,fur,millet,rule:flat
-ard_carraigh_barrens_loc,kaedwen_area,ard_carraigh,flatland,sparse,,salt,livestock,rule:flat
-daevon,kaedwen_area,ard_carraigh,flatland,sparse,,salt,iron,rule:ore
-kaer_morhen,kaedwen_area,ard_carraigh,flatland,sparse,,lead,silver,override:Kaer Morhen: witcher stronghold
-ban_ard,kaedwen_area,ban_glean,flatland,grasslands,,,millet,rule:flat
-ban_glean,kaedwen_area,ban_glean,flatland,grasslands,,wool,livestock,rule:flat
-ban_glean_steppe_loc,kaedwen_area,ban_glean,flatland,grasslands,,wild_game,legumes,rule:flat
-est_haemlet,kaedwen_area,ban_glean,flatland,grasslands,,stone,wheat,rule:flat
-loc_muinne,kaedwen_area,ban_glean,flatland,grasslands,,wheat,fur,rule:flat
-beaches_fields_hills_loc,kaedwen_area,beaches_fields,flatland,grasslands,,fur,millet,rule:flat
-beaches_fields_steppe_loc_01,kaedwen_area,beaches_fields,flatland,grasslands,,clay,livestock,rule:flat
-beaches_fields_steppe_loc_02,kaedwen_area,beaches_fields,flatland,grasslands,,maize,legumes,rule:flat
-beaches_fields_steppe_loc_03,kaedwen_area,beaches_fields,flatland,grasslands,,wheat,wheat,rule:flat
-beeches,kaedwen_area,beaches_fields,flatland,grasslands,,maize,fur,rule:flat
-ravine_of_the_hydra,kaedwen_area,beaches_fields,flatland,grasslands,,,millet,rule:flat
-gwenllech_lixela_barrens_loc_01,kaedwen_area,gwenllech_lixela,flatland,grasslands,,wild_game,millet,rule:flat
-gwenllech_lixela_barrens_loc_02,kaedwen_area,gwenllech_lixela,flatland,grasslands,,fur,livestock,rule:flat
-gwenllech_lixela_steppe_loc_01,kaedwen_area,gwenllech_lixela,flatland,grasslands,,wild_game,legumes,rule:flat
-gwenllech_lixela_steppe_loc_02,kaedwen_area,gwenllech_lixela,flatland,grasslands,,wheat,wheat,rule:flat
-kaedwen_dragon_foothills_barrens_loc_01,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,salt,millet,rule:flat
-kaedwen_dragon_foothills_barrens_loc_02,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,fur,iron,rule:ore
-kaedwen_dragon_foothills_barrens_loc_03,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,marble,legumes,rule:flat
-kaedwen_dragon_foothills_barrens_loc_04,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,wild_game,lead,rule:ore
-kaedwen_dragon_foothills_barrens_loc_05,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,wild_game,fur,rule:flat
+jamurlak,hengfors_league_area,yamurlak,flatland,woods,,lumber,lumber,rule:wood
+luton,hengfors_league_area,yamurlak,flatland,woods,y,salt,salt,rule:wood+coast
+yamurlak_barrens_loc,hengfors_league_area,yamurlak,flatland,woods,,fur,fur,rule:wood
+yspaden,hengfors_league_area,yamurlak,flatland,woods,y,fish,fish,rule:wood+coast
+ard_carraigh,kaedwen_area,ard_carraigh,flatland,sparse,,millet,lumber,rule:flat
+ard_carraigh_barrens_loc,kaedwen_area,ard_carraigh,flatland,sparse,,livestock,fur,rule:flat
+daevon,kaedwen_area,ard_carraigh,flatland,sparse,,iron,iron,rule:ore
+kaer_morhen,kaedwen_area,ard_carraigh,flatland,sparse,,silver,silver,override:Kaer Morhen: witcher stronghold
+ban_ard,kaedwen_area,ban_glean,flatland,grasslands,,millet,lumber,rule:flat
+ban_glean,kaedwen_area,ban_glean,flatland,grasslands,,livestock,fur,rule:flat
+ban_glean_steppe_loc,kaedwen_area,ban_glean,flatland,grasslands,,legumes,wild_game,rule:flat
+est_haemlet,kaedwen_area,ban_glean,flatland,grasslands,,wheat,livestock,rule:flat
+loc_muinne,kaedwen_area,ban_glean,flatland,grasslands,,fur,millet,rule:flat
+beaches_fields_hills_loc,kaedwen_area,beaches_fields,flatland,grasslands,,millet,lumber,rule:flat
+beaches_fields_steppe_loc_01,kaedwen_area,beaches_fields,flatland,grasslands,,livestock,fur,rule:flat
+beaches_fields_steppe_loc_02,kaedwen_area,beaches_fields,flatland,grasslands,,legumes,wild_game,rule:flat
+beaches_fields_steppe_loc_03,kaedwen_area,beaches_fields,flatland,grasslands,,wheat,livestock,rule:flat
+beeches,kaedwen_area,beaches_fields,flatland,grasslands,,fur,millet,rule:flat
+ravine_of_the_hydra,kaedwen_area,beaches_fields,flatland,grasslands,,millet,lumber,rule:flat
+gwenllech_lixela_barrens_loc_01,kaedwen_area,gwenllech_lixela,flatland,grasslands,,millet,lumber,rule:flat
+gwenllech_lixela_barrens_loc_02,kaedwen_area,gwenllech_lixela,flatland,grasslands,,livestock,fur,rule:flat
+gwenllech_lixela_steppe_loc_01,kaedwen_area,gwenllech_lixela,flatland,grasslands,,legumes,wild_game,rule:flat
+gwenllech_lixela_steppe_loc_02,kaedwen_area,gwenllech_lixela,flatland,grasslands,,wheat,livestock,rule:flat
+kaedwen_dragon_foothills_barrens_loc_01,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,millet,lumber,rule:flat
+kaedwen_dragon_foothills_barrens_loc_02,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,iron,iron,rule:ore
+kaedwen_dragon_foothills_barrens_loc_03,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,legumes,wild_game,rule:flat
+kaedwen_dragon_foothills_barrens_loc_04,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,lead,lead,rule:ore
+kaedwen_dragon_foothills_barrens_loc_05,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,fur,millet,rule:flat
 kaedwen_dragon_foothills_mountains_loc_01,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,stone,stone,rule:ore
-kaedwen_dragon_foothills_mountains_loc_02,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,stone,livestock,rule:flat
-kaedwen_dragon_foothills_plateau_loc,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,wild_game,copper,rule:ore
-wattweir,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,fur,wheat,rule:flat
-leyda,kaedwen_area,shaerrawedd,flatland,grasslands,,wheat,millet,rule:flat
-shaerrawedd,kaedwen_area,shaerrawedd,flatland,grasslands,,beeswax,livestock,rule:flat
+kaedwen_dragon_foothills_mountains_loc_02,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,livestock,fur,rule:flat
+kaedwen_dragon_foothills_plateau_loc,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,copper,copper,rule:ore
+wattweir,kaedwen_area,kaedwen_dragon_foothills,flatland,sparse,,wheat,livestock,rule:flat
+leyda,kaedwen_area,shaerrawedd,flatland,grasslands,,millet,lumber,rule:flat
+shaerrawedd,kaedwen_area,shaerrawedd,flatland,grasslands,,livestock,fur,rule:flat
 shaerrawedd_mountains_loc,kaedwen_area,shaerrawedd,flatland,grasslands,,iron,iron,rule:ore
-shaerrawedd_steppe_loc_01,kaedwen_area,shaerrawedd,flatland,grasslands,,wool,wheat,rule:flat
-shaerrawedd_steppe_loc_02,kaedwen_area,shaerrawedd,flatland,grasslands,,maize,fur,rule:flat
-Exeter_field,kovir_area,lan_exeter,flatland,woods,,,lumber,rule:wood
-Velhad_north,kovir_area,lan_exeter,flatland,woods,,,silver,override:Kovir silver
-lan_exeter,kovir_area,lan_exeter,flatland,woods,y,,fish,rule:wood+coast
-targo_cost,kovir_area,lan_exeter,flatland,woods,,,wild_game,rule:wood
-velhad_source,kovir_area,lan_exeter,hills,woods,,,dimeritium,override:Kovir mountain foothills; Lan Exeter province
-velhad_valley,kovir_area,lan_exeter,flatland,grasslands,,,legumes,rule:flat
-Rakverelin,kovir_area,narok,flatland,woods,,,silver,override:Kovir silver (Tir Tochair valley story)
-inis_porhoet,kovir_area,narok,flatland,woods,y,,silver,override:Kovir silver
-narok_flat,kovir_area,narok,flatland,woods,y,,tin,override:northern dwarven tin and iron before the silver find
-narok_west_coast,kovir_area,narok,flatland,woods,y,,fish,rule:wood+coast
-toina_source,kovir_area,narok,hills,woods,,,dimeritium,override:Kovir mountain foothills; placeholder until Kovir mountains are repainted passable
-Pont_Vanis,kovir_area,pont_vanis,flatland,woods,y,,salt,override:Port Vanis salt market
-Talgar_flat,kovir_area,pont_vanis,flatland,woods,y,,salt,rule:wood+coast
-talgar,kovir_area,pont_vanis,flatland,woods,y,,fish,rule:wood+coast
-aedd_gynvael,kovir_area,poviss,flatland,woods,,,amber,override:Poviss amber
-aedd_neck,kovir_area,poviss,flatland,woods,,,dimeritium,override:Poviss
-proviss_flat,kovir_area,poviss,flatland,woods,y,,salt,override:Poviss brine
-tridam,kovir_area,poviss,flatland,woods,y,,dimeritium,override:Poviss
-jealousy,maecht_area,jealousy,flatland,grasslands,,livestock,wheat,rule:flat
-jealousy_hills_loc,maecht_area,jealousy,flatland,grasslands,,millet,horses,rule:flat
-dudno,maecht_area,maecht,flatland,grasslands,,fruit,wheat,rule:flat
-maecht,maecht_area,maecht,flatland,grasslands,,livestock,horses,rule:flat
-maecht_hills_loc,maecht_area,maecht,flatland,grasslands,,silver,livestock,rule:flat
+shaerrawedd_steppe_loc_01,kaedwen_area,shaerrawedd,flatland,grasslands,,wheat,livestock,rule:flat
+shaerrawedd_steppe_loc_02,kaedwen_area,shaerrawedd,flatland,grasslands,,fur,millet,rule:flat
+Exeter_field,kovir_area,lan_exeter,flatland,woods,,lumber,silver,override:Kovir silver
+Velhad_north,kovir_area,lan_exeter,flatland,woods,,silver,goods_gold,override:Kovir gold
+lan_exeter,kovir_area,lan_exeter,flatland,woods,y,fish,salt,override:Lan Exeter exports salt and glass
+targo_cost,kovir_area,lan_exeter,flatland,woods,,wild_game,fish,override:Lan Exeter harbour fishing
+velhad_source,kovir_area,lan_exeter,hills,woods,,dimeritium,goods_gold,"override:Kovir gold, Lan Exeter hinterland"
+velhad_valley,kovir_area,lan_exeter,flatland,grasslands,,legumes,iron,override:Kovir iron
+Rakverelin,kovir_area,narok,flatland,woods,,silver,goods_gold,override:Kovir: over 80% of the Continent gold
+inis_porhoet,kovir_area,narok,flatland,woods,y,silver,silver,override:Kovir silver
+narok_flat,kovir_area,narok,flatland,woods,y,tin,iron,override:Kovir iron
+narok_west_coast,kovir_area,narok,flatland,woods,y,fish,fish,rule:wood+coast
+toina_source,kovir_area,narok,hills,woods,,dimeritium,dimeritium,override:Kovir dimeritium
+Pont_Vanis,kovir_area,pont_vanis,flatland,woods,y,salt,salt,"override:Pont Vanis: salt, traditional Kovir monopoly"
+Talgar_flat,kovir_area,pont_vanis,flatland,woods,y,salt,sand,override:Pont Vanis glass (sand for glassworks)
+talgar,kovir_area,pont_vanis,flatland,woods,y,fish,fish,override:Pont Vanis fishing
+aedd_gynvael,kovir_area,poviss,flatland,woods,,amber,amber,override:Poviss amber
+aedd_neck,kovir_area,poviss,flatland,woods,,dimeritium,dimeritium,override:Poviss
+proviss_flat,kovir_area,poviss,flatland,woods,y,salt,salt,override:Poviss brine
+tridam,kovir_area,poviss,flatland,woods,y,dimeritium,dimeritium,override:Poviss
+jealousy,maecht_area,jealousy,flatland,grasslands,,wheat,wheat,rule:flat
+jealousy_hills_loc,maecht_area,jealousy,flatland,grasslands,,horses,lumber,rule:flat
+dudno,maecht_area,maecht,flatland,grasslands,,wheat,fish,override:Maecht: river fishing (silver fish on the arms)
+maecht,maecht_area,maecht,flatland,grasslands,,horses,wheat,override:Maecht
+maecht_hills_loc,maecht_area,maecht,flatland,grasslands,,livestock,iron,override:Maecht: dwarven smithing near Tir Tochair
 forgeham,maecht_area,south_metinna,flatland,grasslands,,wheat,wheat,rule:flat
-loredo,maecht_area,south_metinna,flatland,grasslands,,beeswax,horses,rule:flat
-south_metinna_forest_loc_01,maecht_area,south_metinna,flatland,grasslands,,lumber,livestock,rule:flat
-south_metinna_forest_loc_02,maecht_area,south_metinna,flatland,grasslands,,wheat,wine,rule:flat
-south_metinna_forest_loc_03,maecht_area,south_metinna,flatland,grasslands,,cotton,wheat,rule:flat
-south_metinna_forest_loc_04,maecht_area,south_metinna,flatland,grasslands,,beeswax,horses,rule:flat
-south_metinna_plateau_loc,maecht_area,south_metinna,flatland,grasslands,,iron,livestock,rule:flat
-tegamo,maecht_area,south_metinna,flatland,grasslands,,wild_game,wine,rule:flat
-rocayne,maecht_area,thurn,flatland,grasslands,,livestock,wheat,rule:flat
-thurn,maecht_area,thurn,flatland,grasslands,,wheat,horses,rule:flat
-thurn_fields_loc,maecht_area,thurn,flatland,grasslands,,maize,livestock,rule:flat
-thurn_hills_loc_01,maecht_area,thurn,flatland,grasslands,,copper,wine,rule:flat
-thurn_hills_loc_02,maecht_area,thurn,flatland,grasslands,,millet,wheat,rule:flat
-lower_alba_fields_loc_01,nilfgaard_area,lower_alba,flatland,farmland,,rice,wheat,rule:flat
-lower_alba_fields_loc_02,nilfgaard_area,lower_alba,flatland,farmland,,fruit,clay,rule:flat
-lower_alba_mountains_loc,nilfgaard_area,lower_alba,flatland,farmland,,wild_game,fiber_crops,rule:flat
-viroleda,nilfgaard_area,lower_alba,flatland,farmland,,rice,horses,rule:flat
-castel_graupain,nilfgaard_area,nilfgaard,flatland,farmland,y,beeswax,fish,rule:flat+coast
-nilfgaard,nilfgaard_area,nilfgaard,flatland,farmland,y,copper,salt,rule:flat+coast
-nilfgaard_mountains_loc,nilfgaard_area,nilfgaard,flatland,farmland,,legumes,wheat,rule:flat
-tarnhann,nilfgaard_area,nilfgaard,flatland,farmland,,lumber,marble,rule:ore
-darn_rowan_loc,nilfgaard_area,rowan,flatland,farmland,,,wheat,rule:flat
-rowan_fields_loc,nilfgaard_area,rowan,flatland,farmland,,maize,horses,rule:flat
-rowan_hills_loc,nilfgaard_area,rowan,flatland,farmland,,iron,olives,rule:flat
-winneburg_fields_loc,nilfgaard_area,winneburg,flatland,farmland,,maize,wheat,rule:flat
-winneburg_hills_loc,nilfgaard_area,winneburg,flatland,farmland,,fruit,horses,rule:flat
-winneburg_mountains_loc_02,nilfgaard_area,winneburg,flatland,farmland,,goods_gold,olives,rule:flat
-winnerburg,nilfgaard_area,winneburg,flatland,farmland,y,rice,fish,rule:flat+coast
-darn_ruach,nilfgaard_area,ymlac,flatland,farmland,,copper,wheat,rule:flat
-darn_ymlac,nilfgaard_area,ymlac,flatland,farmland,,rice,horses,rule:flat
-liddertal,nilfgaard_area,ymlac,flatland,farmland,,wild_game,olives,rule:flat
-loc_grim,nilfgaard_area,ymlac,flatland,farmland,,livestock,fruit,rule:flat
-ymlac_fields_loc,nilfgaard_area,ymlac,flatland,farmland,,millet,fiber_crops,rule:flat
-ymlac_steppe,nilfgaard_area,ymlac,flatland,farmland,,rice,wine,rule:flat
-drakenborg,redania_area,drakenborg,flatland,farmland,,fruit,wheat,rule:flat
-drakenborg_hills_loc,redania_area,drakenborg,flatland,farmland,,wool,wheat,rule:flat
-drakenborg_steppe_loc,redania_area,drakenborg,flatland,farmland,,wool,livestock,rule:flat
-buina_valley,redania_area,gelibol,flatland,farmland,,fur,wheat,rule:flat
-esteken_manor,redania_area,gelibol,flatland,farmland,,wild_game,wheat,rule:flat
-gelibol,redania_area,gelibol,flatland,farmland,,legumes,livestock,rule:flat
-mirt,redania_area,gelibol,flatland,farmland,,lumber,fiber_crops,rule:flat
-montecalvo,redania_area,gelibol,flatland,farmland,,maize,beeswax,rule:flat
-baldhorn,redania_area,knotgrass,flatland,farmland,y,legumes,fish,rule:flat+coast
-coppertown,redania_area,knotgrass,flatland,farmland,,wild_game,copper,override:Redania: Coppertown is named for its copper
-knotgrass_meadow_loc,redania_area,knotgrass,flatland,farmland,,,copper,rule:ore
-knotgrass_mountains_loc,redania_area,knotgrass,flatland,farmland,y,copper,wheat,rule:flat+coast
-knotgrass_plateau_loc,redania_area,knotgrass,flatland,farmland,y,lumber,salt,rule:flat+coast
-pindal,redania_area,knotgrass,flatland,farmland,,millet,stone,rule:ore
-egremont,redania_area,murivel,flatland,farmland,,wool,wheat,rule:flat
-murivel,redania_area,murivel,flatland,farmland,,clay,wheat,rule:flat
-murivel_hills_loc,redania_area,murivel,flatland,farmland,,silver,livestock,rule:flat
-rinde,redania_area,murivel,flatland,farmland,,wild_game,fiber_crops,rule:flat
-novigrad_island_loc,redania_area,novigrad,flatland,farmland,y,,fish,rule:flat+coast
-novigrad_loc,redania_area,novigrad,flatland,farmland,y,,fish,override:Novigrad: grain port and harbour
-novigrad_steppe_loc,redania_area,novigrad,flatland,farmland,y,wine,salt,rule:flat+coast
-devils_ford,redania_area,oxenfurt,flatland,farmland,,tin,wheat,rule:flat
-foam,redania_area,oxenfurt,flatland,farmland,,wool,wheat,rule:flat
-oxenfurt_loc,redania_area,oxenfurt,flatland,farmland,y,,medicaments,override:Oxenfurt Academy: Medicine and Herbology
-oxenfurt_steppe_loc,redania_area,oxenfurt,flatland,farmland,,maize,livestock,rule:flat
-zgraggen,redania_area,oxenfurt,flatland,farmland,,lumber,fiber_crops,rule:flat
-denesle,redania_area,tretogor,flatland,farmland,y,wheat,fish,rule:flat+coast
-guamez_loc,redania_area,tretogor,flatland,farmland,,,wheat,rule:flat
-roggeven,redania_area,tretogor,flatland,farmland,y,legumes,wheat,rule:flat+coast
-tretogor,redania_area,tretogor,flatland,farmland,,maize,wheat,rule:flat
-angren_plateau_loc,temeria_area,angren,flatland,grasslands,,fur,wheat,rule:flat
-angren_steppe_loc,temeria_area,angren,hills,sparse,,millet,wool,rule:hill
-caed_dhu,temeria_area,angren,flatland,grasslands,,tin,livestock,rule:flat
-dregsdon,temeria_area,angren,flatland,grasslands,,lumber,legumes,rule:flat
-dregsdon_east_fields,temeria_area,angren,flatland,grasslands,,beeswax,fruit,rule:flat
+loredo,maecht_area,south_metinna,flatland,grasslands,,horses,lumber,rule:flat
+south_metinna_forest_loc_01,maecht_area,south_metinna,flatland,grasslands,,livestock,fish,rule:flat
+south_metinna_forest_loc_02,maecht_area,south_metinna,flatland,grasslands,,wine,livestock,rule:flat
+south_metinna_forest_loc_03,maecht_area,south_metinna,flatland,grasslands,,wheat,wheat,rule:flat
+south_metinna_forest_loc_04,maecht_area,south_metinna,flatland,grasslands,,horses,lumber,rule:flat
+south_metinna_plateau_loc,maecht_area,south_metinna,flatland,grasslands,,livestock,fish,rule:flat
+tegamo,maecht_area,south_metinna,flatland,grasslands,,wine,livestock,rule:flat
+rocayne,maecht_area,thurn,flatland,grasslands,,wheat,wheat,rule:flat
+thurn,maecht_area,thurn,flatland,grasslands,,horses,lumber,rule:flat
+thurn_fields_loc,maecht_area,thurn,flatland,grasslands,,livestock,fish,rule:flat
+thurn_hills_loc_01,maecht_area,thurn,flatland,grasslands,,wine,livestock,rule:flat
+thurn_hills_loc_02,maecht_area,thurn,flatland,grasslands,,wheat,wheat,rule:flat
+lower_alba_fields_loc_01,nilfgaard_area,lower_alba,flatland,farmland,,wheat,wheat,rule:flat
+lower_alba_fields_loc_02,nilfgaard_area,lower_alba,flatland,farmland,,clay,clay,rule:flat
+lower_alba_mountains_loc,nilfgaard_area,lower_alba,flatland,farmland,,fiber_crops,fiber_crops,rule:flat
+viroleda,nilfgaard_area,lower_alba,flatland,farmland,,horses,horses,rule:flat
+castel_graupain,nilfgaard_area,nilfgaard,flatland,farmland,y,fish,fish,override:Nilfgaard coast
+nilfgaard,nilfgaard_area,nilfgaard,flatland,farmland,y,salt,fiber_crops,override:Nilfgaard: large manufactories (textiles); slave labour is a later pop rule
+nilfgaard_mountains_loc,nilfgaard_area,nilfgaard,flatland,farmland,,wheat,wheat,rule:flat
+tarnhann,nilfgaard_area,nilfgaard,flatland,farmland,,marble,wheat,override:Nilfgaard
+darn_rowan_loc,nilfgaard_area,rowan,flatland,farmland,,wheat,wheat,rule:flat
+rowan_fields_loc,nilfgaard_area,rowan,flatland,farmland,,horses,horses,rule:flat
+rowan_hills_loc,nilfgaard_area,rowan,flatland,farmland,,olives,olives,rule:flat
+winneburg_fields_loc,nilfgaard_area,winneburg,flatland,farmland,,wheat,wheat,rule:flat
+winneburg_hills_loc,nilfgaard_area,winneburg,flatland,farmland,,horses,horses,rule:flat
+winneburg_mountains_loc_02,nilfgaard_area,winneburg,flatland,farmland,,olives,olives,rule:flat
+winnerburg,nilfgaard_area,winneburg,flatland,farmland,y,fish,fish,rule:flat+coast
+darn_ruach,nilfgaard_area,ymlac,flatland,farmland,,wheat,medicaments,override:Ymlac: mandrake
+darn_ymlac,nilfgaard_area,ymlac,flatland,farmland,,horses,medicaments,override:Ymlac: mandrake
+liddertal,nilfgaard_area,ymlac,flatland,farmland,,olives,medicaments,override:Ymlac: mandrake
+loc_grim,nilfgaard_area,ymlac,flatland,farmland,,fruit,wheat,override:Ymlac
+ymlac_fields_loc,nilfgaard_area,ymlac,flatland,farmland,,fiber_crops,medicaments,override:Ymlac: mandrake
+ymlac_steppe,nilfgaard_area,ymlac,flatland,farmland,,wine,horses,override:Ymlac steppe
+drakenborg,redania_area,drakenborg,flatland,farmland,,wheat,wheat,rule:flat
+drakenborg_hills_loc,redania_area,drakenborg,flatland,farmland,,wheat,wheat,rule:flat
+drakenborg_steppe_loc,redania_area,drakenborg,flatland,farmland,,livestock,livestock,rule:flat
+buina_valley,redania_area,gelibol,flatland,farmland,,wheat,wheat,rule:flat
+esteken_manor,redania_area,gelibol,flatland,farmland,,wheat,wheat,rule:flat
+gelibol,redania_area,gelibol,flatland,farmland,,livestock,livestock,rule:flat
+mirt,redania_area,gelibol,flatland,farmland,,fiber_crops,fiber_crops,rule:flat
+montecalvo,redania_area,gelibol,flatland,farmland,,beeswax,beeswax,rule:flat
+baldhorn,redania_area,knotgrass,flatland,farmland,y,fish,fish,rule:flat+coast
+coppertown,redania_area,knotgrass,flatland,farmland,,copper,copper,override:Redania: Coppertown is named for its copper
+knotgrass_meadow_loc,redania_area,knotgrass,flatland,farmland,,copper,copper,rule:ore
+knotgrass_mountains_loc,redania_area,knotgrass,flatland,farmland,y,wheat,wheat,rule:flat+coast
+knotgrass_plateau_loc,redania_area,knotgrass,flatland,farmland,y,salt,salt,rule:flat+coast
+pindal,redania_area,knotgrass,flatland,farmland,,stone,stone,rule:ore
+egremont,redania_area,murivel,flatland,farmland,,wheat,wheat,rule:flat
+murivel,redania_area,murivel,flatland,farmland,,wheat,wheat,rule:flat
+murivel_hills_loc,redania_area,murivel,flatland,farmland,,livestock,livestock,rule:flat
+rinde,redania_area,murivel,flatland,farmland,,fiber_crops,fiber_crops,rule:flat
+novigrad_island_loc,redania_area,novigrad,flatland,farmland,y,fish,fish,"override:Novigrad island: fish, small pop"
+novigrad_loc,redania_area,novigrad,flatland,farmland,y,fish,fish,"override:Novigrad: largest city, best harbour"
+novigrad_steppe_loc,redania_area,novigrad,flatland,farmland,y,salt,wheat,override:Novigrad hinterland grain for bakeries and breweries
+devils_ford,redania_area,oxenfurt,flatland,farmland,,wheat,wheat,rule:flat
+foam,redania_area,oxenfurt,flatland,farmland,,wheat,wheat,rule:flat
+oxenfurt_loc,redania_area,oxenfurt,flatland,farmland,y,medicaments,medicaments,override:Oxenfurt Academy: Medicine and Herbology
+oxenfurt_steppe_loc,redania_area,oxenfurt,flatland,farmland,,livestock,livestock,rule:flat
+zgraggen,redania_area,oxenfurt,flatland,farmland,,fiber_crops,fiber_crops,rule:flat
+denesle,redania_area,tretogor,flatland,farmland,y,fish,fish,rule:flat+coast
+guamez_loc,redania_area,tretogor,flatland,farmland,,wheat,wheat,rule:flat
+roggeven,redania_area,tretogor,flatland,farmland,y,wheat,wheat,rule:flat+coast
+tretogor,redania_area,tretogor,flatland,farmland,,wheat,copper,"override:Tretogor: administrative capital, copper ore nearby"
+angren_plateau_loc,temeria_area,angren,flatland,grasslands,,wheat,wheat,rule:flat
+angren_steppe_loc,temeria_area,angren,hills,sparse,,wool,wool,rule:hill
+caed_dhu,temeria_area,angren,flatland,grasslands,,livestock,livestock,rule:flat
+dregsdon,temeria_area,angren,flatland,grasslands,,legumes,legumes,rule:flat
+dregsdon_east_fields,temeria_area,angren,flatland,grasslands,,fruit,fruit,rule:flat
 groundcherry_forest,temeria_area,angren,flatland,forest,,lumber,lumber,rule:wood
 armeria,temeria_area,armeria,flatland,grasslands,,wheat,wheat,rule:flat
-armeria_steppe_loc,temeria_area,armeria,flatland,grasslands,,wheat,livestock,rule:flat
-brenna,temeria_area,armeria,flatland,grasslands,,millet,legumes,rule:flat
-mayena,temeria_area,armeria,flatland,grasslands,,wine,fruit,rule:flat
-old_bottoms_loc,temeria_area,armeria,flatland,grasslands,,,wheat,rule:flat
-brugge,temeria_area,brugge,flatland,grasslands,,legumes,wheat,rule:flat
-brugge_steppe_loc_01,temeria_area,brugge,flatland,grasslands,,beeswax,livestock,rule:flat
-brugge_steppe_loc_02,temeria_area,brugge,flatland,grasslands,,wheat,legumes,rule:flat
-burnt_stump,temeria_area,brugge,flatland,grasslands,,wheat,fruit,rule:flat
-dillinger,temeria_area,brugge,flatland,grasslands,,marble,wheat,rule:flat
-kernow,temeria_area,brugge,flatland,grasslands,y,millet,fish,rule:flat+coast
-vidort,temeria_area,brugge,flatland,grasslands,,wheat,fiber_crops,rule:flat
-carcano,temeria_area,carcano,flatland,grasslands,,wine,wheat,rule:flat
-pass_of_klamat,temeria_area,carcano,flatland,grasslands,,lumber,livestock,rule:flat
-razwan,temeria_area,carcano,flatland,grasslands,,wheat,iron,rule:ore
-red_port,temeria_area,carcano,flatland,grasslands,,lead,fruit,rule:flat
-sodden_hill,temeria_area,carcano,flatland,grasslands,,wine,wheat,rule:flat
-bondar,temeria_area,ellander,flatland,grasslands,,fiber_crops,wheat,rule:flat
-ellander,temeria_area,ellander,flatland,grasslands,,,livestock,rule:flat
-flotsam,temeria_area,ellander,flatland,grasslands,,millet,legumes,rule:flat
-houtborg,temeria_area,ellander,flatland,grasslands,,wheat,fruit,rule:flat
-moen,temeria_area,ellander,flatland,grasslands,,horses,wheat,rule:flat
-temple_of_melitele,temeria_area,ellander,flatland,grasslands,,livestock,medicaments,override:Temple of Melitele: herbs and healing
-white_bridge,temeria_area,ellander,flatland,grasslands,,fur,wheat,rule:flat
-carbon_south_west_loc,temeria_area,mahakam,hills,sparse,,,coal,override:Mount Carbon coal
-carreras_eysenlaan_pass_loc,temeria_area,mahakam,hills,sparse,,,iron,override:Mahakam pass: iron of the dwarven mountains
-mahakam_mountains_01,temeria_area,mahakam,mountains,sparse,,,iron,override:Mahakam iron and steel
-mahakam_mountains_loc_02,temeria_area,mahakam,mountains,sparse,,,goods_gold,override:Mahakam gold (the game needs some gold for coinage)
-burdorff,temeria_area,maribor,flatland,grasslands,,wool,wheat,rule:flat
-carreras,temeria_area,maribor,flatland,grasslands,,fiber_crops,livestock,rule:flat
-cleves,temeria_area,maribor,flatland,grasslands,,wheat,legumes,rule:flat
-dorndal,temeria_area,maribor,flatland,grasslands,,wine,fruit,rule:flat
+armeria_steppe_loc,temeria_area,armeria,flatland,grasslands,,livestock,livestock,rule:flat
+brenna,temeria_area,armeria,flatland,grasslands,,legumes,legumes,rule:flat
+mayena,temeria_area,armeria,flatland,grasslands,,fruit,fruit,rule:flat
+old_bottoms_loc,temeria_area,armeria,flatland,grasslands,,wheat,wheat,rule:flat
+brugge,temeria_area,brugge,flatland,grasslands,,wheat,wheat,rule:flat
+brugge_steppe_loc_01,temeria_area,brugge,flatland,grasslands,,livestock,livestock,rule:flat
+brugge_steppe_loc_02,temeria_area,brugge,flatland,grasslands,,legumes,legumes,rule:flat
+burnt_stump,temeria_area,brugge,flatland,grasslands,,fruit,fruit,rule:flat
+dillinger,temeria_area,brugge,flatland,grasslands,,wheat,wheat,rule:flat
+kernow,temeria_area,brugge,flatland,grasslands,y,fish,fish,rule:flat+coast
+vidort,temeria_area,brugge,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
+carcano,temeria_area,carcano,flatland,grasslands,,wheat,wheat,rule:flat
+pass_of_klamat,temeria_area,carcano,flatland,grasslands,,livestock,livestock,rule:flat
+razwan,temeria_area,carcano,flatland,grasslands,,iron,iron,rule:ore
+red_port,temeria_area,carcano,flatland,grasslands,,fruit,fruit,rule:flat
+sodden_hill,temeria_area,carcano,flatland,grasslands,,wheat,wheat,rule:flat
+bondar,temeria_area,ellander,flatland,grasslands,,wheat,wheat,rule:flat
+ellander,temeria_area,ellander,flatland,grasslands,,livestock,livestock,rule:flat
+flotsam,temeria_area,ellander,flatland,grasslands,,legumes,legumes,rule:flat
+houtborg,temeria_area,ellander,flatland,grasslands,,fruit,fruit,rule:flat
+moen,temeria_area,ellander,flatland,grasslands,,wheat,wheat,rule:flat
+temple_of_melitele,temeria_area,ellander,flatland,grasslands,,medicaments,medicaments,override:Temple of Melitele: herbs and healing
+white_bridge,temeria_area,ellander,flatland,grasslands,,wheat,wheat,rule:flat
+carbon_south_west_loc,temeria_area,mahakam,hills,sparse,,coal,coal,override:Mount Carbon coal
+carreras_eysenlaan_pass_loc,temeria_area,mahakam,hills,sparse,,iron,iron,override:Mahakam pass: iron of the dwarven mountains
+mahakam_mountains_01,temeria_area,mahakam,mountains,sparse,,iron,iron,override:Mahakam iron and steel
+mahakam_mountains_loc_02,temeria_area,mahakam,mountains,sparse,,goods_gold,iron,override:Mahakam iron and steel (gold is mainly Kovir)
+burdorff,temeria_area,maribor,flatland,grasslands,,wheat,wheat,rule:flat
+carreras,temeria_area,maribor,flatland,grasslands,,livestock,livestock,rule:flat
+cleves,temeria_area,maribor,flatland,grasslands,,legumes,legumes,rule:flat
+dorndal,temeria_area,maribor,flatland,grasslands,,fruit,fruit,rule:flat
 maribor,temeria_area,maribor,flatland,grasslands,,wheat,wheat,rule:flat
-maribor_hills_loc,temeria_area,maribor,flatland,grasslands,,fur,fiber_crops,rule:flat
+maribor_hills_loc,temeria_area,maribor,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
 maribor_steppe_loc,temeria_area,maribor,flatland,grasslands,,wheat,wheat,rule:flat
-mortara_loc,temeria_area,maribor,flatland,grasslands,,,livestock,rule:flat
-zavada,temeria_area,maribor,flatland,grasslands,,wine,legumes,rule:flat
-napeys,temeria_area,napeys,flatland,grasslands,,fruit,wheat,rule:flat
-napeys_steppe_loc,temeria_area,napeys,flatland,grasslands,,wheat,livestock,rule:flat
-petrelsteyn,temeria_area,napeys,flatland,grasslands,,livestock,legumes,rule:flat
-rissberg,temeria_area,napeys,flatland,grasslands,,clay,fruit,rule:flat
-vorune,temeria_area,napeys,flatland,grasslands,,livestock,wheat,rule:flat
-acorn_bay,temeria_area,pontaria,flatland,grasslands,y,wild_game,fish,rule:flat+coast
-chippira,temeria_area,pontaria,flatland,grasslands,,lumber,wheat,rule:flat
-crows_perch,temeria_area,pontaria,flatland,grasslands,y,iron,wheat,rule:flat+coast
-findetann,temeria_area,pontaria,hills,sparse,,legumes,wool,rule:hill
-tegmond,temeria_area,pontaria,flatland,grasslands,,iron,livestock,rule:flat
-windley,temeria_area,pontaria,flatland,grasslands,,fiber_crops,legumes,rule:flat
-anchor,temeria_area,velen,flatland,woods,y,wool,fish,rule:wood+coast
+mortara_loc,temeria_area,maribor,flatland,grasslands,,livestock,livestock,rule:flat
+zavada,temeria_area,maribor,flatland,grasslands,,legumes,legumes,rule:flat
+napeys,temeria_area,napeys,flatland,grasslands,,wheat,wheat,rule:flat
+napeys_steppe_loc,temeria_area,napeys,flatland,grasslands,,livestock,livestock,rule:flat
+petrelsteyn,temeria_area,napeys,flatland,grasslands,,legumes,legumes,rule:flat
+rissberg,temeria_area,napeys,flatland,grasslands,,fruit,fruit,rule:flat
+vorune,temeria_area,napeys,flatland,grasslands,,wheat,wheat,rule:flat
+acorn_bay,temeria_area,pontaria,flatland,grasslands,y,fish,fish,rule:flat+coast
+chippira,temeria_area,pontaria,flatland,grasslands,,wheat,wheat,rule:flat
+crows_perch,temeria_area,pontaria,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+findetann,temeria_area,pontaria,hills,sparse,,wool,wool,rule:hill
+tegmond,temeria_area,pontaria,flatland,grasslands,,livestock,livestock,rule:flat
+windley,temeria_area,pontaria,flatland,grasslands,,legumes,legumes,rule:flat
+anchor,temeria_area,velen,flatland,woods,y,fish,fish,rule:wood+coast
 dorian,temeria_area,velen,flatland,woods,,lumber,lumber,rule:wood
-gors_velen,temeria_area,velen,flatland,woods,y,fish,wheat,rule:wood+coast
-thanedd_island,temeria_area,velen,hills,sparse,y,silver,stone,override:Thanedd Island
-la_valette,temeria_area,vizima,flatland,grasslands,,copper,wheat,rule:flat
-morky_waters,temeria_area,vizima,flatland,grasslands,,wild_game,livestock,rule:flat
-vizima_hills_loc,temeria_area,vizima,flatland,grasslands,,lumber,legumes,rule:flat
-vizima_loc,temeria_area,vizima,flatland,grasslands,,,fruit,rule:flat
-white_orchard,temeria_area,vizima,flatland,grasslands,,livestock,fruit,override:White Orchard
-claremont,velda_valley_area,claremont,flatland,grasslands,,gems,wheat,rule:flat
-claremont_highlands_loc,velda_valley_area,claremont,hills,grasslands,,,wine,rule:hill
-claremont_hills_loc_01,velda_valley_area,claremont,flatland,grasslands,,copper,iron,rule:ore
+gors_velen,temeria_area,velen,flatland,woods,y,wheat,wheat,rule:wood+coast
+thanedd_island,temeria_area,velen,hills,sparse,y,stone,fruit,"override:Thanedd Island: fruit, tiny pop; political role via buildings later"
+la_valette,temeria_area,vizima,flatland,grasslands,,wheat,wheat,override:Kmet farms feeding the capital
+morky_waters,temeria_area,vizima,flatland,grasslands,,livestock,wild_game,override:Morky Waters marsh
+vizima_hills_loc,temeria_area,vizima,flatland,grasslands,,legumes,livestock,override:Vizima suburbs
+vizima_loc,temeria_area,vizima,flatland,grasslands,,fruit,wheat,override:Vizima: mills; the manufactory is a later building
+white_orchard,temeria_area,vizima,flatland,grasslands,,fruit,fruit,override:White Orchard
+claremont,velda_valley_area,claremont,flatland,grasslands,,wheat,wheat,rule:flat
+claremont_highlands_loc,velda_valley_area,claremont,hills,grasslands,,wine,wine,rule:hill
+claremont_hills_loc_01,velda_valley_area,claremont,flatland,grasslands,,iron,iron,rule:ore
 claremont_hills_loc_02,velda_valley_area,claremont,flatland,grasslands,,livestock,livestock,rule:flat
-claremont_mountains_loc,velda_valley_area,claremont,flatland,grasslands,,copper,fruit,rule:flat
-fano,velda_valley_area,claremont,flatland,grasslands,,livestock,stone,rule:ore
-unicorn,velda_valley_area,claremont,flatland,grasslands,,rice,wheat,rule:flat
-ebbing_hills_loc,velda_valley_area,ebbing,flatland,grasslands,,livestock,wheat,rule:flat
-ebbing_valley_east,velda_valley_area,ebbing,flatland,grasslands,,livestock,horses,rule:flat
-ebbing_valley_west,velda_valley_area,ebbing,flatland,grasslands,,rice,livestock,rule:flat
-malhoun,velda_valley_area,ebbing,flatland,grasslands,,cotton,fruit,rule:flat
-dun_dare,velda_valley_area,lete,flatland,grasslands,,fish,wheat,rule:flat
-late_highlands_loc,velda_valley_area,lete,hills,grasslands,,,wine,rule:hill
-lete_fields_loc,velda_valley_area,lete,flatland,grasslands,y,fish,iron,rule:ore
+claremont_mountains_loc,velda_valley_area,claremont,flatland,grasslands,,fruit,fruit,rule:flat
+fano,velda_valley_area,claremont,flatland,grasslands,,stone,stone,rule:ore
+unicorn,velda_valley_area,claremont,flatland,grasslands,,wheat,wheat,rule:flat
+ebbing_hills_loc,velda_valley_area,ebbing,flatland,grasslands,,wheat,wheat,rule:flat
+ebbing_valley_east,velda_valley_area,ebbing,flatland,grasslands,,horses,horses,rule:flat
+ebbing_valley_west,velda_valley_area,ebbing,flatland,grasslands,,livestock,livestock,rule:flat
+malhoun,velda_valley_area,ebbing,flatland,grasslands,,fruit,fruit,rule:flat
+dun_dare,velda_valley_area,lete,flatland,grasslands,,wheat,wheat,rule:flat
+late_highlands_loc,velda_valley_area,lete,hills,grasslands,,wine,wine,rule:hill
+lete_fields_loc,velda_valley_area,lete,flatland,grasslands,y,iron,iron,rule:ore
 lete_forest_loc_01,velda_valley_area,lete,flatland,grasslands,y,wheat,wheat,rule:flat+coast
-lete_forest_loc_02,velda_valley_area,lete,flatland,grasslands,,wheat,horses,rule:flat
-lete_hills_loc,velda_valley_area,lete,flatland,grasslands,,maize,marble,rule:ore
-lete_mountains_loc,velda_valley_area,lete,flatland,grasslands,y,goods_gold,goods_gold,override:Velda Valley mountain; keeps the gold the generator placed (coinage)
-lete_plateau_loc,velda_valley_area,lete,flatland,grasslands,y,lumber,fish,rule:flat+coast
-pereplut,velda_valley_area,salm,flatland,grasslands,y,fruit,fish,rule:flat+coast
-salm,velda_valley_area,salm,flatland,grasslands,y,goods_gold,wheat,rule:flat+coast
-salm_fields_loc_01,velda_valley_area,salm,flatland,grasslands,,rice,wheat,rule:flat
-salm_fields_loc_02,velda_valley_area,salm,flatland,grasslands,,millet,horses,rule:flat
-stygga_castle,velda_valley_area,salm,flatland,grasslands,,millet,livestock,rule:flat
-tonnerre,velda_valley_area,salm,flatland,grasslands,y,fiber_crops,salt,rule:flat+coast
-assengard,yelena_area,mag_turga,flatland,grasslands,,livestock,wheat,rule:flat
-mag_deira,yelena_area,mag_turga,flatland,grasslands,,wild_game,livestock,rule:flat
-mag_turga_steppe_loc_01,yelena_area,mag_turga,flatland,grasslands,,sugar,horses,rule:flat
-mag_turga_steppe_loc_02,yelena_area,mag_turga,flatland,grasslands,,maize,fiber_crops,rule:flat
-neunreuth,yelena_area,mag_turga,flatland,grasslands,,cotton,fruit,rule:flat
-tor_zirael_loc,yelena_area,mag_turga,flatland,grasslands,,,wheat,rule:flat
-nazair_forest_loc,yelena_area,nazair,flatland,grasslands,,maize,wheat,rule:flat
-nazair_hills_loc_01,yelena_area,nazair,flatland,grasslands,y,lead,fish,rule:flat+coast
-nazair_hills_loc_02,yelena_area,nazair,flatland,grasslands,,iron,livestock,rule:flat
-nazair_plateau_loc_01,yelena_area,nazair,flatland,grasslands,,lumber,iron,rule:ore
-nazair_plateau_loc_02,yelena_area,nazair,flatland,grasslands,,copper,fiber_crops,rule:flat
-nazair_plateau_loc_03,yelena_area,nazair,flatland,grasslands,,lumber,fruit,rule:flat
-nazair_steppe_loc,yelena_area,nazair,flatland,grasslands,,livestock,wheat,rule:flat
-rhys_rhun,yelena_area,nazair,flatland,grasslands,,wine,stone,rule:ore
-metinna,yelena_area,north_metinna,flatland,grasslands,,rice,wheat,rule:flat
-metinna_north_hills,yelena_area,north_metinna,hills,grasslands,,goods_gold,wool,rule:hill
-north_metinna_hills_loc_01,yelena_area,north_metinna,flatland,grasslands,y,lumber,iron,rule:ore
-north_metinna_hills_loc_02,yelena_area,north_metinna,flatland,grasslands,,wool,livestock,rule:flat
-north_metinna_hills_loc_03,yelena_area,north_metinna,flatland,grasslands,,iron,horses,rule:flat
-north_metinna_mountains_loc_01,yelena_area,north_metinna,flatland,grasslands,,copper,stone,rule:ore
-north_metinna_mountains_loc_02,yelena_area,north_metinna,flatland,grasslands,y,tin,wheat,rule:flat+coast
-curavista_loc,yelena_area,sudduth,flatland,grasslands,,,wheat,rule:flat
+lete_forest_loc_02,velda_valley_area,lete,flatland,grasslands,,horses,horses,rule:flat
+lete_hills_loc,velda_valley_area,lete,flatland,grasslands,,marble,marble,rule:ore
+lete_mountains_loc,velda_valley_area,lete,flatland,grasslands,y,goods_gold,marble,override:Velda Valley mountain stone (gold moved to Kovir)
+lete_plateau_loc,velda_valley_area,lete,flatland,grasslands,y,fish,fish,rule:flat+coast
+pereplut,velda_valley_area,salm,flatland,grasslands,y,fish,fish,rule:flat+coast
+salm,velda_valley_area,salm,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+salm_fields_loc_01,velda_valley_area,salm,flatland,grasslands,,wheat,wheat,rule:flat
+salm_fields_loc_02,velda_valley_area,salm,flatland,grasslands,,horses,horses,rule:flat
+stygga_castle,velda_valley_area,salm,flatland,grasslands,,livestock,livestock,rule:flat
+tonnerre,velda_valley_area,salm,flatland,grasslands,y,salt,salt,rule:flat+coast
+assengard,yelena_area,mag_turga,flatland,grasslands,,wheat,wheat,rule:flat
+mag_deira,yelena_area,mag_turga,flatland,grasslands,,livestock,livestock,rule:flat
+mag_turga_steppe_loc_01,yelena_area,mag_turga,flatland,grasslands,,horses,horses,rule:flat
+mag_turga_steppe_loc_02,yelena_area,mag_turga,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
+neunreuth,yelena_area,mag_turga,flatland,grasslands,,fruit,fruit,rule:flat
+tor_zirael_loc,yelena_area,mag_turga,flatland,grasslands,,wheat,wheat,rule:flat
+nazair_forest_loc,yelena_area,nazair,flatland,grasslands,,wheat,wheat,rule:flat
+nazair_hills_loc_01,yelena_area,nazair,flatland,grasslands,y,fish,fish,rule:flat+coast
+nazair_hills_loc_02,yelena_area,nazair,flatland,grasslands,,livestock,livestock,rule:flat
+nazair_plateau_loc_01,yelena_area,nazair,flatland,grasslands,,iron,iron,rule:ore
+nazair_plateau_loc_02,yelena_area,nazair,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
+nazair_plateau_loc_03,yelena_area,nazair,flatland,grasslands,,fruit,fruit,rule:flat
+nazair_steppe_loc,yelena_area,nazair,flatland,grasslands,,wheat,wheat,rule:flat
+rhys_rhun,yelena_area,nazair,flatland,grasslands,,stone,stone,rule:ore
+metinna,yelena_area,north_metinna,flatland,grasslands,,wheat,wine,rule:flat
+metinna_north_hills,yelena_area,north_metinna,hills,grasslands,,wool,wine,rule:hill
+north_metinna_hills_loc_01,yelena_area,north_metinna,flatland,grasslands,y,iron,fish,rule:flat+coast
+north_metinna_hills_loc_02,yelena_area,north_metinna,flatland,grasslands,,livestock,horses,rule:flat
+north_metinna_hills_loc_03,yelena_area,north_metinna,flatland,grasslands,,horses,livestock,rule:flat
+north_metinna_mountains_loc_01,yelena_area,north_metinna,flatland,grasslands,,stone,wine,rule:flat
+north_metinna_mountains_loc_02,yelena_area,north_metinna,flatland,grasslands,y,wheat,wheat,rule:flat+coast
+curavista_loc,yelena_area,sudduth,flatland,grasslands,,wheat,wheat,rule:flat
 martblanc_and_sansmerci_pass,yelena_area,sudduth,hills,sparse,,wool,wool,rule:hill
-sudduth_fields,yelena_area,sudduth,flatland,grasslands,,beeswax,livestock,rule:flat
-sudduth_fields_east,yelena_area,sudduth,flatland,grasslands,,copper,horses,rule:flat
-sudduth_hills_loc,yelena_area,sudduth,flatland,grasslands,,iron,fiber_crops,rule:flat
-sudduth_steppe_loc,yelena_area,sudduth,flatland,grasslands,,wheat,fruit,rule:flat
-tergano,yelena_area,tergano,flatland,grasslands,,wool,wheat,rule:flat
-tergano_forest_loc,yelena_area,tergano,flatland,grasslands,,rice,livestock,rule:flat
-theodula_pass,yelena_area,tergano,hills,sparse,,millet,wool,rule:hill
+sudduth_fields,yelena_area,sudduth,flatland,grasslands,,livestock,livestock,rule:flat
+sudduth_fields_east,yelena_area,sudduth,flatland,grasslands,,horses,horses,rule:flat
+sudduth_hills_loc,yelena_area,sudduth,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
+sudduth_steppe_loc,yelena_area,sudduth,flatland,grasslands,,fruit,fruit,rule:flat
+tergano,yelena_area,tergano,flatland,grasslands,,wheat,wheat,rule:flat
+tergano_forest_loc,yelena_area,tergano,flatland,grasslands,,livestock,livestock,rule:flat
+theodula_pass,yelena_area,tergano,hills,sparse,,wool,wool,rule:hill

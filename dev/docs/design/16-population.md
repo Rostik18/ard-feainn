@@ -63,3 +63,16 @@ Largest locations: Nilfgaard 37k, Beauclair 23k, Novigrad 15k, Vizima 15k, Treto
 - The rural model uses no data per region from the books (none exists); the area factors are judgement and the first thing to tune.
 - Wasteland/impassable locations get no pops (as in vanilla); the old file had 1221 entries including such locations.
 - Tribesmen/slaves/laborers are not used yet (Skellige, Brokilon, Zerrikania could use tribesmen later).
+
+
+---
+
+## Update 2026-12-27: lore rules for later (owner research)
+
+- **Novigrad** is the largest city of the Continent (in the books about 30,000, see section 2) with the best harbour; keep it at the top of the city list together with Nilfgaard. The 1000 values in section 4 stay lower than the canon.
+- **Vizima** has a manufactory (armour and weapons), so its burgher share can rise above the standard 28%; **Tretogor** is administrative (nobles and clergy above average, burghers lower).
+- **Nilfgaard province** uses large manufactories with slave labour: when the slave pop rules are added, `slaves` pops belong to Nilfgaard conquests (not to the 1000 start, when conquests are small).
+- **Vicovaro** has a medical academy and a magic academy, **Oxenfurt** a university: raise the clergy/scholar share there later.
+- **Thanedd Island** and **Novigrad island**: tiny populations, so their goods stay small.
+- **Skellige**: little farming, so the countryside model must not push the islands to the farmland average; the poor-soil factor already applies, check after the terrain pass.
+- Dwarf communities (Coppertown, Mahakam, Gemmera forges) are a future culture/pop item.
