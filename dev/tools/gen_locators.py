@@ -10,6 +10,10 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 root = sys.argv[1] if len(sys.argv) > 1 else "ard-feainn"
+# The game world is 16384 x 8192 units (vanilla map size). Our locations.png is smaller, so image
+# pixels must be scaled up to world units, otherwise every locator (labels, icons, units, docks)
+# ends up in the lower-left corner, several times too small.
+WORLD_W = 16384
 md = f"{root}/in_game/map_data"; out = f"{root}/in_game/gfx/map/map_objects"
 names = {}
 for l in open(f"{md}/named_locations/00_default.txt", encoding="utf-8-sig"):
@@ -20,6 +24,7 @@ topo = {m.group(1): m.group(2) for m in re.finditer(r"^(\S+) = \{ topography = (
 dm = open(f"{md}/default.map", encoding="utf-8-sig").read()
 sea = set(re.search(r"sea_zones = \{(.*?)\n\}", dm, re.S).group(1).split())
 im = np.array(Image.open(f"{md}/locations.png").convert("RGB")); H, W = im.shape[:2]
+SC = WORLD_W / W
 flat = (im[:, :, 0].astype(np.int64) << 16) | (im[:, :, 1].astype(np.int64) << 8) | im[:, :, 2]
 uc = np.unique(flat); idx = np.searchsorted(uc, flat); sl = ndi.find_objects(idx + 1)
 inv = {v: k for k, v in names.items()}
@@ -42,12 +47,12 @@ def block(name, layer, items, rot=(0, 0, 0, 1), dz=0.0, y=0.0):
               "\t\t\trotation={ %.6f %.6f %.6f %.6f }" % rot, "\t\t\tscale={ 1.000000 1.000000 1.000000 }", "\t\t}"]
     o += ["\t}", "}"]
     return "\n".join(o) + "\n"
-P = lambda ns: [(n, pos[n][0], H - pos[n][1]) for n in sorted(ns)]
+P = lambda ns: [(n, pos[n][0] * SC, (H - pos[n][1]) * SC) for n in sorted(ns)]
 def w(fn, text): open(f"{out}/{fn}", "w", encoding="utf-8-sig", newline="\n").write(text)
 w("generated_locators_city.txt", block("city", "", P(land)))
 w("generated_map_object_locators_unit_stack.txt", block("unit_stack", "unit_layer", P(land + seas), dz=3))
 w("generated_map_object_locators_combat.txt", block("combat", "unit_layer", P(land + seas), rot=(0, -0.707107, 0, 0.707107), dz=1))
 w("generated_locators_vfx.txt", block("vfx", "vfx_layer", P(land + seas + waste)))
 ports = [l.split(";") for l in open(f"{md}/ports.csv").read().split("\n")[1:] if l.strip()]
-w("generated_map_object_locators_dock.txt", block("dock", "ports_layer", [(p[0], int(p[2]) + 0.5, int(p[3]) + 0.5) for p in ports], y=1.26))
+w("generated_map_object_locators_dock.txt", block("dock", "ports_layer", [(p[0], (int(p[2]) + 0.5) * SC, (int(p[3]) + 0.5) * SC) for p in ports], y=1.26))
 print("city", len(land), "unit_stack/combat", len(land + seas), "vfx", len(land + seas + waste), "dock", len(ports))
