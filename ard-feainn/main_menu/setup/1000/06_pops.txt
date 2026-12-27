@@ -3,53 +3,53 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.064 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.064 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.36 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.072 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.073 }
 	}
 	Barefield_corridor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.021 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.014 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.697 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.698 }
 	}
 	Braa_flat = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.036 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.024 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.925 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.927 }
 	}
 	Chiava_flat = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.055 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.037 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.493 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.495 }
 	}
 	Creigiau = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.041 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.027 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.358 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.36 }
 	}
 	Creyden_Brea_Bank = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.044 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.029 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.577 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.579 }
 	}
 	Creyden_forest = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.04 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.027 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.26 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.261 }
 	}
 	Creyden_town = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.107 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.107 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.108 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.108 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.36 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.724 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.725 }
 	}
 	Exeter_field = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.041 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.027 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.35 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.352 }
 	}
 	Malleore_Corridor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.028 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.019 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.305 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.307 }
 	}
 	Malleore_forest = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.016 }
@@ -69,59 +69,59 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.425 }
 	}
 	Rakverelin = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.033 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.022 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.732 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.041 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.027 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.311 }
 	}
 	Talgar_flat = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.077 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.051 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.277 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.059 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.039 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.78 }
 	}
 	Tancarville = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.116 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.117 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.078 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.513 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.518 }
 	}
 	Velhad_north = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.03 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.02 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.488 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.031 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.021 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.534 }
 	}
 	acorn_bay = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.088 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.059 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.185 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.189 }
 	}
 	aedd_gynvael = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.039 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.026 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.191 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.193 }
 	}
 	aedd_neck = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.038 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.026 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.131 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.132 }
 	}
 	aldersberg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.148 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.099 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.094 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.101 }
 	}
 	amarillo = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.212 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.213 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.142 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.353 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.363 }
 	}
 	amarillo_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.184 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.122 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.999 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.123 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.007 }
 	}
 	amarillo_north_hills = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.144 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.753 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.76 }
 	}
 	an_skellig = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.077 }
@@ -132,22 +132,22 @@ locations = {
 	anchor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.105 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.808 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.815 }
 	}
 	angren_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.146 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.097 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.928 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.935 }
 	}
 	angren_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.015 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.01 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.255 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.256 }
 	}
 	ansegis = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.089 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.059 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.245 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.249 }
 	}
 	ard_carraigh = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.21 }
@@ -169,154 +169,159 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.487 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.488 }
 	}
 	armeria_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.11 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.998 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.003 }
 	}
 	armush_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.087 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.058 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.071 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.075 }
 	}
 	armush_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.148 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.099 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.075 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.082 }
 	}
 	armush_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.092 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.061 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.529 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.533 }
 	}
 	armush_steppe_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.137 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.091 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.193 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.199 }
 	}
 	armush_steppe_loc_04 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.082 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.055 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.678 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.682 }
 	}
 	asheberg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.141 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.094 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.497 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.503 }
 	}
 	asheberg_gulet_fields = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.097 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.098 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.065 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.96 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.964 }
 	}
 	asheberg_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.14 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.094 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.46 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.466 }
 	}
 	asheberg_plateau_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.105 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.07 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.569 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.574 }
 	}
 	assengard = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.54 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.979 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.981 }
 	}
 	attre = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.196 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.196 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.857 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.86 }
 	}
 	attre_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.111 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.074 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.041 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.046 }
 	}
 	attre_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.133 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.088 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.84 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.089 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.846 }
 	}
 	baccala_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.363 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.242 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.657 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.673 }
 	}
 	baccala_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.507 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.338 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 41.395 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 41.417 }
 	}
 	baldhorn = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.288 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.288 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.654 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.659 }
 	}
 	ban_ard = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.164 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.164 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.77 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.472 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.474 }
 	}
 	ban_glean = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.116 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.116 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.812 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.813 }
 	}
 	ban_glean_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.134 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.089 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.961 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.967 }
 	}
 	beaches_fields_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.158 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.106 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.935 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.942 }
 	}
 	beaches_fields_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.053 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.035 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.319 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.321 }
 	}
 	beaches_fields_steppe_loc_02 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.095 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.064 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.796 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.8 }
 	}
 	beaches_fields_steppe_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.119 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.08 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.751 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.756 }
 	}
 	beauclair = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.917 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.917 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 3.92 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.178 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.182 }
 	}
 	beeches = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.094 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.062 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.648 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.652 }
 	}
 	belhaven = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.177 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.177 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.88 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.849 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.851 }
 	}
 	berg_aen_dal = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.119 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.08 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.745 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.75 }
+	}
+	black_brook_vale_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.003 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.002 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.234 }
 	}
 	blandate_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.009 }
@@ -327,489 +332,494 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.082 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.082 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.55 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.581 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.582 }
 	}
 	bodrog = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.119 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.079 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.736 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.08 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.742 }
 	}
 	bondar = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.105 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.07 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.569 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.574 }
 	}
 	bremervood_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.095 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.063 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.75 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.754 }
 	}
 	brenna = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.486 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.487 }
 	}
 	brokilon_mid_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.025 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.017 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.052 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.053 }
 	}
 	brokilon_west_forest_corridor_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.019 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.013 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.59 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.591 }
+	}
+	brouver_hoog_castle_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.002 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.001 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.172 }
 	}
 	brugge = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.197 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.197 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.483 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.485 }
 	}
 	brugge_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.112 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.075 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.175 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.18 }
 	}
 	brugge_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.087 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.058 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.109 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.113 }
 	}
 	buina_valley = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.227 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.151 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.548 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.558 }
 	}
 	burdorff = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.217 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.144 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.689 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.699 }
 	}
 	burnt_stump = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.045 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.051 }
 	}
 	caed_dhu = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.118 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.079 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.627 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.632 }
 	}
 	caed_myrkvid_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.091 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.06 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.399 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.403 }
 	}
 	caelf = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.099 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.066 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.118 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.122 }
 	}
 	caingorn_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.052 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.034 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.226 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.035 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.228 }
 	}
-	carbon_south_west_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.035 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.024 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.882 }
+	carbon_mines_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.002 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.001 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.129 }
 	}
 	carcano = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.106 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.071 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.654 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.659 }
 	}
 	carreras = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.209 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.209 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.21 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.21 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.361 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.364 }
 	}
 	carreras_eysenlaan_pass_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.007 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.005 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.561 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.003 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.002 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.248 }
 	}
 	castel_graupain = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.529 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.529 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.68 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.479 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.483 }
 	}
 	castel_ravello = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.232 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.232 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.233 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.233 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.45 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.383 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.387 }
 	}
 	chippira = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.079 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.052 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.414 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.417 }
 	}
 	cidaris = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.413 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.413 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 2.4 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.099 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.101 }
 	}
 	cidaris_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.087 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.058 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.137 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.141 }
 	}
 	cintra_islands_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.037 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.025 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.053 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.055 }
 	}
 	cintra_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.553 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.553 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 2.52 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.196 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.199 }
 	}
 	cintra_plateau_loc_01 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.198 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.199 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.132 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.203 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.212 }
 	}
 	cintra_plateau_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.134 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.089 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.921 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.927 }
 	}
 	cintra_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.153 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.102 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.454 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.461 }
 	}
 	cizmar = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.085 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.085 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.18 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.045 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.046 }
 	}
 	claremont = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.178 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.178 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.88 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.876 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.877 }
 	}
 	claremont_highlands_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.05 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.034 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.12 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.122 }
 	}
 	claremont_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.137 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.091 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.201 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.207 }
 	}
 	claremont_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.114 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.076 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.302 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.307 }
 	}
 	claremont_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.105 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.825 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.832 }
 	}
 	cleves = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.14 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.093 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.433 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.439 }
 	}
 	col_serrai = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.021 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.014 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.714 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.715 }
 	}
 	coldwater = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.268 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.178 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.866 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.179 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.878 }
 	}
 	coppertown = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.212 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.212 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.744 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.747 }
 	}
 	corvo = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.244 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.163 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.919 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.93 }
 	}
 	craag_an = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.025 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.017 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.025 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.026 }
 	}
 	creyden_flat = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.076 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.051 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.243 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.246 }
 	}
 	crinfrid = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.07 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.047 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.7 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.703 }
 	}
 	crows_perch = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.169 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.113 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.786 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.793 }
 	}
 	curavista_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.151 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.101 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.342 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.349 }
 	}
 	daerlan = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.407 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.271 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 33.233 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 33.251 }
 	}
 	daevon = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.013 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.009 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.052 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.053 }
 	}
 	dan_blathanna = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.028 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.019 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.293 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.294 }
 	}
 	dankwood_wild = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.084 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.056 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.876 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.88 }
 	}
 	darn_dyffra = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.449 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.299 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.669 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.3 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.689 }
 	}
 	darn_rowan_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.322 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.322 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.323 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.323 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.654 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.659 }
 	}
 	darn_ruach = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.459 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.46 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.306 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 37.513 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 37.534 }
 	}
 	darn_ymlac = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.359 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.359 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.54 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.086 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.091 }
 	}
 	davors_depths = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.053 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.053 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.051 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.051 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.774 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.716 }
 	}
 	denesle = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.185 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.185 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.721 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.724 }
 	}
 	devils_ford = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.208 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.139 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.013 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.023 }
 	}
 	dillinger = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.132 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.132 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.45 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.568 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.57 }
 	}
 	dillmoor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.08 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.053 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.512 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.516 }
 	}
 	dol_blathanna_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.037 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.025 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.05 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.052 }
 	}
 	dorian = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.144 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.144 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.218 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.22 }
 	}
 	dorndal = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.243 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.162 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.849 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.86 }
 	}
 	drakenborg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.176 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.176 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.44 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.443 }
 	}
 	drakenborg_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.192 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.128 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.65 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.659 }
 	}
 	drakenborg_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.267 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.178 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.767 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.778 }
 	}
 	dregsdon = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.108 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.072 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.827 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.831 }
 	}
 	dregsdon_east_fields = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.107 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.071 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.744 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.749 }
 	}
 	druigh = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.165 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.11 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.436 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.444 }
 	}
 	dudno = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.269 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.179 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.985 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.18 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.997 }
 	}
 	duen_canell = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.027 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.018 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.223 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.224 }
 	}
 	dun_dare = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.133 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.133 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.749 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.751 }
 	}
 	dun_tynne = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.075 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.05 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.161 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.165 }
 	}
 	ebbing_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.109 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.934 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.939 }
 	}
 	ebbing_valley_east = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.239 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.159 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.514 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.524 }
 	}
 	ebbing_valley_west = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.239 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.159 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.522 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.533 }
 	}
 	egremont = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.148 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.148 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.389 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.391 }
 	}
 	eiddon = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.292 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.195 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.852 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.865 }
 	}
 	eiddon_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.536 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.357 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 43.787 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.358 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 43.811 }
 	}
 	ellander = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.348 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.348 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.5 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.507 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.509 }
 	}
 	elskerderg_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.08 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.053 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.534 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.538 }
 	}
 	elskerderg_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.095 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.063 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.721 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.725 }
 	}
 	elskerderg_plateau_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.074 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.049 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.037 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.04 }
 	}
 	elskerderg_plateau_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.086 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.057 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.023 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.027 }
 	}
 	elskerderg_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.048 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.032 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.934 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.937 }
 	}
 	est_haemlet = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.071 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.071 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.542 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.543 }
 	}
 	esteken_manor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.11 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.983 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.988 }
 	}
 	etolia_east_steppe = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.381 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.382 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.254 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.149 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.166 }
 	}
 	etolia_fields_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.449 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.45 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.704 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.724 }
 	}
 	etolia_west_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.634 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.423 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 51.775 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 51.804 }
 	}
 	eysenlaan = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.219 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.146 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.865 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.875 }
 	}
 	eysenlaan_vengerberg_fields = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.124 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.083 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.152 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.158 }
 	}
 	fano = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.155 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.155 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.298 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.3 }
 	}
 	faroe = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.004 }
@@ -824,235 +834,235 @@ locations = {
 	fen_aspra = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.219 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.146 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.902 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.912 }
 	}
 	fiery_mountains_foothills_hills_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.128 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.129 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.086 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.492 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.498 }
 	}
 	fiery_mountains_foothills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.104 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.787 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.794 }
 	}
 	fiery_mountains_foothills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.158 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.105 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.867 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.874 }
 	}
 	fiery_mountains_foothills_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.128 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.085 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.465 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.471 }
 	}
 	fiery_mountains_foothills_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.088 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.058 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.161 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.165 }
 	}
 	fiery_mountains_foothills_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.105 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.07 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.61 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.615 }
 	}
 	fiery_mountains_foothills_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.115 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.077 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.419 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.424 }
 	}
 	findetann = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.014 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.009 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.153 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.154 }
 	}
 	flotsam = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.106 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.106 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.55 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.486 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.487 }
 	}
 	foam = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.112 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.074 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.113 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.118 }
 	}
 	forgeham = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.153 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.153 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.522 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.525 }
 	}
 	fox_hollow_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.363 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.242 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.633 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.649 }
 	}
 	fyresdal_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.008 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.005 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.616 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.617 }
 	}
 	gedyneith_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.014 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.009 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.111 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.112 }
 	}
 	gelibol = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.01 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.016 }
 	}
 	gemmera = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.353 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.353 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.88 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.523 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.528 }
 	}
 	gemmera_fields_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.45 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.451 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.781 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 36.801 }
 	}
 	gemmera_fields_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.549 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.366 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 44.828 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 44.852 }
 	}
 	gemmera_fields_loc_02 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.616 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.617 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.411 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 50.322 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 50.349 }
 	}
 	gemmera_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.509 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.339 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 41.559 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 41.582 }
 	}
 	gervanted_pass = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.02 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.014 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.669 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.67 }
 	}
 	glevitzingen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.126 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.434 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.443 }
 	}
 	glevitzingen_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.18 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.12 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.693 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.701 }
 	}
 	glevitzingen_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.165 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.11 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.474 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.481 }
 	}
 	glevitzingen_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.141 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.094 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.518 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.525 }
 	}
 	glevitzingen_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.168 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.112 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.689 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.697 }
 	}
 	glevitzingen_steppe_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.181 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.12 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.746 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.754 }
 	}
 	glevitzingen_steppe_loc_04 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.183 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.122 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.904 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.913 }
 	}
 	glyswen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.257 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.171 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.975 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.986 }
 	}
 	glyswen_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.276 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.184 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.545 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.558 }
 	}
 	glyswen_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.134 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.089 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.903 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.908 }
 	}
 	golden_flow = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.039 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.039 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.348 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.323 }
 	}
 	gors_velen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.285 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.285 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.4 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.144 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.145 }
 	}
 	groundcherry_forest = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.049 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.033 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.024 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.026 }
 	}
 	guamez_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.285 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.19 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.298 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.311 }
 	}
 	gulet = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.198 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.198 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.199 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.199 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.941 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.943 }
 	}
 	gwendeith = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.163 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.109 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.294 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.301 }
 	}
 	gwenllech_lixela_barrens_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.164 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.109 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.386 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.393 }
 	}
 	gwenllech_lixela_barrens_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.125 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.083 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.224 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.084 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.23 }
 	}
 	gwenllech_lixela_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.155 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.103 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.678 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.104 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.685 }
 	}
 	gwenllech_lixela_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.084 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.256 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.262 }
 	}
 	hagge = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.094 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.094 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.41 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.411 }
 	}
 	hamm = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.812 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.818 }
 	}
 	hengfors = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.311 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.311 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.8 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.355 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.356 }
 	}
 	hindersfiall = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.053 }
@@ -1061,9 +1071,9 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.697 }
 	}
 	hochebuz = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.224 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.225 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.327 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.337 }
 	}
 	holmsteins_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.006 }
@@ -1071,19 +1081,19 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.478 }
 	}
 	hoshberg = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.176 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.177 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.118 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.413 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.421 }
 	}
 	houtborg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.098 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.066 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.034 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.038 }
 	}
 	hushberg_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.236 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.157 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.238 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.249 }
 	}
 	inis_porhoet = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.054 }
@@ -1099,22 +1109,22 @@ locations = {
 	jamurlak = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.048 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.032 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.883 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.885 }
 	}
 	jealousy = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.098 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.066 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.031 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.035 }
 	}
 	jealousy_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.119 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.079 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.735 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.08 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.74 }
 	}
 	kaedwen_dragon_foothills_barrens_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.013 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.009 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.072 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.073 }
 	}
 	kaedwen_dragon_foothills_barrens_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.006 }
@@ -1124,12 +1134,12 @@ locations = {
 	kaedwen_dragon_foothills_barrens_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.016 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.011 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.346 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.347 }
 	}
 	kaedwen_dragon_foothills_barrens_loc_04 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.016 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.011 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.31 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.311 }
 	}
 	kaedwen_dragon_foothills_barrens_loc_05 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.007 }
@@ -1139,7 +1149,7 @@ locations = {
 	kaedwen_dragon_foothills_mountains_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.009 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.006 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.725 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.726 }
 	}
 	kaedwen_dragon_foothills_mountains_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.01 }
@@ -1165,809 +1175,814 @@ locations = {
 	kagen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.23 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.153 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.763 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.773 }
 	}
 	kagen_east_forest = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.082 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.055 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.706 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.709 }
 	}
 	kaikar = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.11 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.959 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.964 }
 	}
 	karkhiv = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.175 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.175 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.346 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.349 }
 	}
 	kerack = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.1 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.5 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.302 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.303 }
 	}
 	kerack_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.067 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.045 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.475 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.478 }
 	}
 	kerack_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.058 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.039 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.77 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.773 }
 	}
 	kernow = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.202 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.203 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.135 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.535 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.544 }
 	}
 	kiedbrune = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.269 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.179 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.958 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.97 }
 	}
 	knotgrass_meadow_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.263 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.264 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.176 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.508 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.52 }
 	}
 	knotgrass_mountains_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.381 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.382 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.254 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.141 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.158 }
 	}
 	knotgrass_plateau_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.281 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.282 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.188 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.985 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.997 }
 	}
 	la_valette = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.193 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.129 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.76 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.768 }
 	}
 	lan_exeter = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.313 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.313 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 2.1 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.108 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.109 }
+	}
+	lan_exeter_east_field_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.038 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.025 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.084 }
 	}
 	lan_exeter_mines_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.03 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.02 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.487 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.489 }
 	}
 	lan_exeter_mines_loc_02 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.025 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.017 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.029 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.024 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.016 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2 }
 	}
 	lan_exeter_mines_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.08 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.053 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.514 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.517 }
 	}
 	late_highlands_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.053 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.035 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.339 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.341 }
 	}
 	lete_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.202 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.135 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.487 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.496 }
 	}
 	lete_forest_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.3 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.2 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 24.48 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 24.494 }
 	}
 	lete_forest_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.11 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.074 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.018 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.023 }
 	}
 	lete_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.031 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.037 }
 	}
 	lete_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.224 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.149 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.27 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.28 }
 	}
 	lete_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.229 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.153 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.729 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.739 }
 	}
 	leyda = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.118 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.118 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.341 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.342 }
 	}
 	liddertal = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.71 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.473 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 57.948 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 57.979 }
 	}
 	little_marsh = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.04 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.027 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.272 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.274 }
 	}
 	loc_grim = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.285 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.19 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.273 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.286 }
 	}
 	loc_muinne = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.116 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.078 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.508 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.514 }
 	}
 	loredo = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.175 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.175 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.634 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.635 }
 	}
 	lower_alba_fields_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.347 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.231 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.325 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.34 }
 	}
 	lower_alba_fields_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.349 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.233 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.517 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.533 }
 	}
 	lower_alba_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.343 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.228 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 27.984 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.229 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28 }
 	}
 	lower_posada = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.044 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.03 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.615 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.617 }
 	}
 	luton = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.062 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.062 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.36 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.996 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.997 }
 	}
 	lyria = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.229 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.152 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.67 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 18.681 }
 	}
 	lyria_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.09 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.06 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.366 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.37 }
 	}
 	maecht = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.411 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.411 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.1 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.359 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.362 }
 	}
 	maecht_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.184 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.122 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.994 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.002 }
 	}
 	mag_deira = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.187 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.187 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.54 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.582 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.584 }
 	}
 	mag_turga_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.095 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.063 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.746 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.751 }
 	}
 	magne = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.162 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.162 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.92 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.922 }
 	}
 	magne_pass_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.219 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.146 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.849 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.858 }
 	}
 	magne_pass_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.199 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.132 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.22 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.229 }
 	}
-	mahakam_mountains_01 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.006 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.004 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.472 }
-	}
-	mahakam_mountains_loc_02 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.004 }
+	mahacam_lead_mines_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.003 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.002 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.301 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.216 }
+	}
+	mahacam_silver_mines_loc = {
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.003 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.002 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.219 }
 	}
 	malheur_pass = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.021 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.014 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.684 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.685 }
 	}
 	malhoun = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.195 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.13 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.904 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.912 }
 	}
 	maribor = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.138 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.139 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.092 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.31 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.316 }
 	}
 	maribor_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.269 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.179 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.965 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.977 }
 	}
 	maribor_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.216 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.144 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.639 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.648 }
 	}
 	martblanc_and_sansmerci_pass = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.018 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.012 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.433 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.434 }
 	}
 	mayena = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.102 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.068 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.309 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.314 }
 	}
 	metinna = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.134 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.134 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.54 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.563 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.564 }
 	}
 	metinna_north_hills = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.055 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.037 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.501 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.504 }
 	}
 	mirt = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.175 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.117 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.28 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.287 }
 	}
 	moen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.987 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.989 }
 	}
 	montecalvo = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.123 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.082 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.066 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.071 }
 	}
 	morky_waters = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.186 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.187 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.124 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.225 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.234 }
 	}
 	mortara_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.155 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.103 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.661 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.667 }
 	}
 	mount_gorgon_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.064 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.807 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.811 }
 	}
 	murivel = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.149 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.149 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.355 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.357 }
 	}
 	murivel_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.178 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.118 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.5 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.508 }
 	}
 	napeys = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.097 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.843 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.85 }
 	}
 	napeys_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.122 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.082 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.986 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.992 }
 	}
 	narok_flat = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.046 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.031 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.745 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.037 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.025 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.002 }
 	}
 	narok_mines_loc_01 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.033 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.022 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.732 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.018 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.012 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.472 }
 	}
 	narok_west_coast = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.032 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.021 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.58 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.581 }
 	}
 	nastrog = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.109 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.909 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.914 }
 	}
 	nazair_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.117 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.078 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.567 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.572 }
 	}
 	nazair_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.214 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.142 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.453 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.143 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.463 }
 	}
 	nazair_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.14 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.093 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.41 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.416 }
 	}
 	nazair_plateau_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.084 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.324 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.329 }
 	}
 	nazair_plateau_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.105 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.07 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.563 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.568 }
 	}
 	nazair_plateau_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.139 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.092 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.328 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.093 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.334 }
 	}
 	nazair_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.114 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.076 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.289 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.294 }
 	}
 	neunreuth = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.136 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.091 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.099 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.105 }
 	}
 	new_forge = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.145 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.265 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.267 }
 	}
 	nilfgaard = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 1.49 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 1.49 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 9 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 25.272 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 25.276 }
 	}
 	nilfgaard_mountains_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.436 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.437 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.291 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 35.633 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 35.652 }
 	}
 	north_metinna_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.239 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.159 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.478 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.489 }
 	}
 	north_metinna_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.127 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.085 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.4 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.406 }
 	}
 	north_metinna_hills_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.129 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.086 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.547 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.553 }
 	}
 	north_metinna_mountains_loc_01 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.112 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.113 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.075 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.185 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.19 }
 	}
 	north_metinna_mountains_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.35 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.233 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.581 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 28.597 }
 	}
 	novigrad_island_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.075 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.075 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.625 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.208 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.209 }
 	}
 	novigrad_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.606 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.606 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 3.84 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.107 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.109 }
 	}
 	novigrad_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.165 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.11 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.496 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.504 }
 	}
 	old_bottoms_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.085 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.056 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.902 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.905 }
 	}
 	ortagor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.172 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.172 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.397 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.4 }
 	}
 	otok_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.128 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.085 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.469 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.448 }
 	}
 	oxenfurt_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.364 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.364 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.68 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.687 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.688 }
 	}
 	oxenfurt_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.124 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.083 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.111 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.117 }
 	}
 	pass_of_klamat = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.173 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.115 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.099 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.107 }
 	}
 	pereplut = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.198 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.198 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.218 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.221 }
 	}
 	petrelsteyn = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.084 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.324 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.329 }
 	}
 	pindal = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.248 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.165 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.244 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 20.255 }
 	}
 	pomerol = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.223 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.223 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.857 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.86 }
 	}
 	proviss_flat = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.052 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.035 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.28 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.282 }
 	}
 	ratsburg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.354 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.355 }
 	}
 	ravelin = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.114 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.076 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.329 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.334 }
 	}
 	ravine_of_the_hydra = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.074 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.049 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.02 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.023 }
 	}
 	razwan = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.116 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.077 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.473 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.478 }
 	}
 	red_port = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.134 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.972 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.978 }
 	}
 	rhys_rhun = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.102 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.068 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.299 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.303 }
 	}
 	rinde = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.196 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.196 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.838 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.84 }
 	}
 	rissberg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.117 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.078 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.526 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.531 }
 	}
 	riverdell_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.267 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.178 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.819 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.831 }
 	}
 	riverdell_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.172 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.115 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.079 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.086 }
 	}
 	riverdell_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.172 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.114 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.018 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.026 }
 	}
 	rivia = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.147 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.147 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.002 }
 	}
 	rivia_steppe_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.104 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.103 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.069 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.458 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.448 }
 	}
 	rocayne = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.45 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.518 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.519 }
 	}
 	roggeveen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.083 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.055 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.755 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.759 }
 	}
 	roggeven = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.291 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.292 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.194 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.803 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 23.816 }
 	}
 	rowan_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.478 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.319 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 39.022 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 39.043 }
 	}
 	rowan_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.558 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.372 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 45.562 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 45.587 }
 	}
 	rozrog = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.089 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.059 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.266 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.27 }
 	}
 	salm = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.357 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.238 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.12 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.136 }
 	}
 	salm_fields_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.191 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.127 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.604 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.612 }
 	}
 	salm_fields_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.152 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.102 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.44 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.446 }
 	}
 	sarda = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.16 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.16 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.839 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.841 }
 	}
 	sarda_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.124 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.083 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.108 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.114 }
 	}
 	sarda_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.171 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.114 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.988 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.995 }
 	}
 	sarda_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.181 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.121 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.768 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.776 }
 	}
 	scala = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.499 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.501 }
 	}
 	shaerrawedd = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.069 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.046 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.615 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.618 }
 	}
 	shaerrawedd_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.092 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.061 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.498 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.502 }
 	}
 	shaerrawedd_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.085 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.057 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.941 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.945 }
 	}
 	shaerrawedd_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.138 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.092 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.255 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.261 }
 	}
 	smallton_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.17 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.171 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.114 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.921 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.929 }
 	}
 	sodden_hill = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.159 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.106 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.006 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.013 }
 	}
 	sodden_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.272 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.181 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.21 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 22.222 }
 	}
 	sodden_steppe = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.241 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.161 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.709 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 19.72 }
 	}
 	sodden_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.174 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.116 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.232 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.24 }
 	}
 	solveiga_gate_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.126 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.459 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.467 }
 	}
 	solveiga_gate_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.093 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.062 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.56 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.564 }
 	}
 	solveiga_gate_steppe_loc_01 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.088 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.089 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.059 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.224 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.228 }
 	}
 	solveiga_gate_steppe_loc_02 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.125 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.126 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.084 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.244 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.25 }
 	}
 	solveiga_gate_steppe_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.118 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.079 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.664 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.67 }
 	}
 	solveriga_gate_north_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.13 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.087 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.647 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.653 }
 	}
 	solveriga_gate_south_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.05 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.056 }
 	}
 	south_metinna_forest_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.154 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.103 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.556 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.563 }
 	}
 	south_metinna_forest_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.108 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.072 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.843 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.847 }
 	}
 	south_metinna_forest_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.092 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.061 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.531 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.062 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.535 }
 	}
 	south_metinna_forest_loc_04 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.144 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.723 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.729 }
 	}
 	south_metinna_plateau_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.198 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.132 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.195 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.204 }
 	}
 	spalla = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.128 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.128 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.18 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.669 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.671 }
 	}
 	spikeroog = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.004 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.003 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.35 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.351 }
 	}
 	strept_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.182 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.122 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.887 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.895 }
 	}
 	strept_valley = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.183 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.122 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.957 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.965 }
 	}
 	stygga_castle = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.202 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.135 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.528 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.537 }
 	}
 	sudduth_fields = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.136 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.091 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.088 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.094 }
 	}
 	sudduth_fields_east = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.115 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.077 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.408 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.413 }
 	}
 	sudduth_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.107 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.071 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.734 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.739 }
 	}
 	sudduth_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.061 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.04 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.954 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.956 }
 	}
 	talgar = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.078 }
@@ -1978,40 +1993,40 @@ locations = {
 	targo_cost = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.033 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.022 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.707 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.708 }
 	}
 	tarnhann = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.322 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.322 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.646 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.651 }
 	}
 	tegamo = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.127 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.127 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.45 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.372 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.373 }
 	}
 	tegmond = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.078 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.052 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.336 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.339 }
 	}
 	temple_of_melitele = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.095 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.064 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.78 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.785 }
 	}
 	tergano = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.125 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.125 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.462 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.464 }
 	}
 	tergano_forest_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.106 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.071 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.652 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.656 }
 	}
 	thanedd_island = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.052 }
@@ -2022,112 +2037,112 @@ locations = {
 	theodula_pass = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.013 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.009 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.099 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.1 }
 	}
 	thurn = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.166 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.11 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.518 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.525 }
 	}
 	thurn_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.122 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.081 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.961 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.966 }
 	}
 	thurn_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.168 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.112 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.702 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.71 }
 	}
 	thurn_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.146 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.097 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.942 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.098 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.948 }
 	}
 	tiberghien = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.089 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.059 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.233 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.237 }
 	}
 	tiel = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.117 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.117 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.144 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 4.146 }
 	}
 	tigg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.045 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.048 }
 	}
 	tir_tochair_mountains_forest_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.109 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.073 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.935 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.94 }
 	}
 	tir_tochair_mountains_forest_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.074 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.049 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.041 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.044 }
 	}
 	tir_tochair_mountains_forest_loc_03 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.16 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.107 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.065 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.072 }
 	}
 	tir_tochair_mountains_hills_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.104 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.07 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.526 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.531 }
 	}
 	tir_tochair_mountains_hills_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.161 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.108 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.175 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.182 }
 	}
 	toina_source = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.052 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.052 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.83 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.831 }
 	}
 	tonnerre = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.26 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.174 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.254 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 21.266 }
 	}
 	tor_zirael_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.189 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.24 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.924 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.927 }
 	}
 	toussaint_vineyards = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.4 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.267 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 32.653 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 32.671 }
 	}
 	tower_of_the_winds = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.384 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.385 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.256 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.392 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.409 }
 	}
 	tretogor = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.556 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.556 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 2 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.795 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.798 }
 	}
 	tridam = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.045 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.03 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.645 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.647 }
 	}
 	tyffi = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.168 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.112 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.696 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.704 }
 	}
 	undvik = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.006 }
@@ -2137,205 +2152,205 @@ locations = {
 	unicorn = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.178 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.118 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.496 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 14.504 }
 	}
 	upper_aedirn_steppe_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.141 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.094 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.54 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.547 }
 	}
 	upper_posada = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.023 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.015 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.846 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 1.847 }
 	}
 	vartburg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.08 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.054 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.554 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.558 }
 	}
 	vedette = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.087 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.058 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.101 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.105 }
 	}
 	velhad_source = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.025 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.017 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.029 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.03 }
 	}
 	velhad_valley = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.08 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.053 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.514 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.517 }
 	}
 	vengerberg_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.21 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.14 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.173 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 17.182 }
 	}
 	vengerberg_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.451 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.451 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.75 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.62 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 8.622 }
 	}
 	verden_steppe_loc_01 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.092 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.061 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.518 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 7.522 }
 	}
 	verden_steppe_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.076 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.051 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.236 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 6.239 }
 	}
 	verden_steppe_loc_03 = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.135 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.136 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.09 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.06 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.066 }
 	}
 	vergen = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.157 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.6 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.368 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.37 }
 	}
 	vergen_tiel_fields = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.137 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.138 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.092 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.226 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.232 }
 	}
 	vicovaro = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.822 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.822 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 1.96 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.947 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 16.954 }
 	}
 	vicovaro_east_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.56 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.561 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.374 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 45.763 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 45.788 }
 	}
 	vicovaro_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.359 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.239 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.316 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 29.332 }
 	}
 	vicovaro_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.473 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.315 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 38.64 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.316 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 38.661 }
 	}
 	vicovaro_mountains_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.391 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.261 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.94 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 31.957 }
 	}
 	vidort = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.11 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.11 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.111 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.111 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.899 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.9 }
 	}
 	viroleda = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.43 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.286 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 35.081 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.287 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 35.1 }
 	}
 	vizima_hills_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.152 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.101 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.424 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 12.431 }
 	}
 	vizima_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.599 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.599 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 3.36 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.408 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 10.409 }
 	}
 	vole = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.4 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.265 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.266 }
 	}
 	vorune = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.115 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.077 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.387 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 9.392 }
 	}
 	wattweir = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.01 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.007 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.805 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 0.806 }
 	}
 	white_bridge = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.096 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.3 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.334 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 3.335 }
 	}
 	white_orchard = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.168 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.112 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.731 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 13.738 }
 	}
 	windley = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.142 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.095 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.609 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 11.616 }
 	}
 	winneburg_fields_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.77 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.513 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 62.897 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.771 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.514 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 62.931 }
 	}
 	winneburg_hills_loc = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.619 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.62 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.413 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 50.571 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 50.598 }
 	}
 	winneburg_mountains_loc_02 = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 1.013 }
-		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.675 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 82.705 }
+		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.676 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 82.751 }
 	}
 	winnerburg = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.414 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.414 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.66 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.055 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.062 }
 	}
 	yamurlak_barrens_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.035 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.023 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.838 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.839 }
 	}
 	yelena_source_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.067 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.045 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.486 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.489 }
 	}
 	ymlac_fields_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.341 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.228 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 27.869 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 27.884 }
 	}
 	ymlac_steppe = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.547 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.548 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.365 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 44.705 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 44.729 }
 	}
 	yspaden = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.027 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.018 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.194 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 2.195 }
 	}
 	zavada = {
-		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.185 }
+		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.186 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.124 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.143 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 15.152 }
 	}
 	zerrikania_desert_pass_loc = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.011 }
@@ -2346,6 +2361,6 @@ locations = {
 		define_pop = { culture = custom_culture religion = catholic type = nobles size = 0.149 }
 		define_pop = { culture = custom_culture religion = catholic type = clergy size = 0.149 }
 		define_pop = { culture = custom_culture religion = catholic type = burghers size = 0.15 }
-		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.524 }
+		define_pop = { culture = custom_culture religion = catholic type = peasants size = 5.527 }
 	}
 }

@@ -657,7 +657,7 @@ winneburg_fields_loc = { topography = flatland vegetation = farmland climate = m
 inis_porhoet = { topography = flatland vegetation = woods climate = subpolar raw_material = fish }
 Rakverelin = { topography = flatland vegetation = woods climate = subpolar raw_material = amber }
 narok_mines_loc_01 = { topography = flatland vegetation = woods climate = cold_arid raw_material = copper }
-Velhad_north = { topography = flatland vegetation = woods climate = subpolar raw_material = gold }
+Velhad_north = { topography = flatland vegetation = woods climate = subpolar raw_material = goods_gold }
 lan_exeter_mines_loc_01 = { topography = flatland vegetation = woods climate = subpolar raw_material = tin }
 velhad_valley = { topography = flatland vegetation = grasslands climate = subpolar raw_material = iron }
 lan_exeter_mines_loc_03 = { topography = flatland vegetation = grasslands climate = subpolar raw_material = lead }
@@ -688,10 +688,10 @@ narok_flat = { topography = flatland vegetation = woods climate = subpolar raw_m
 narok_west_coast = { topography = flatland vegetation = woods climate = subpolar raw_material = fish }
 aedd_gynvael = { topography = flatland vegetation = woods climate = subpolar raw_material = wheat }
 aedd_neck = { topography = flatland vegetation = woods climate = subpolar raw_material = dimeritium }
-tridam = { topography = flatland vegetation = woods climate = subpolar raw_material = gold }
+tridam = { topography = flatland vegetation = woods climate = subpolar raw_material = goods_gold }
 proviss_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = salt }
 lan_exeter = { topography = flatland vegetation = woods climate = subpolar raw_material = sand natural_harbor_suitability = 0.85 }
-velhad_source = { topography = hills vegetation = woods climate = subpolar raw_material = gold }
+velhad_source = { topography = hills vegetation = woods climate = subpolar raw_material = goods_gold }
 lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = subpolar raw_material = silver }
 targo_cost = { topography = flatland vegetation = woods climate = subpolar raw_material = iron }
 yspaden_bay = { topography = coastal_ocean climate = continental }
@@ -862,7 +862,7 @@ pont_vanis_sea_loc_01 = { topography = coastal_ocean climate = continental }
 mahakam_mountains_01 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 davors_depths = { topography = mountains vegetation = sparse climate = continental raw_material = gems }
 mahakam_mountains_loc_02 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-golden_flow = { topography = mountains vegetation = sparse climate = continental raw_material = gold }
+golden_flow = { topography = mountains vegetation = sparse climate = continental raw_material = goods_gold }
 black_brook_vale_loc = { topography = mountains vegetation = sparse climate = continental raw_material = copper }
 brouver_hoog_castle_loc = { topography = mountains vegetation = sparse climate = continental raw_material = iron }
 carbon_mines_loc = { topography = mountains vegetation = sparse climate = continental raw_material = coal }

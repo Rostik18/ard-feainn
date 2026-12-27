@@ -351,3 +351,13 @@ The flood is the event `af_davor.1` (`in_game/events/af_davors_depths.txt`): it 
 Silver is exactly **6** locations, placed only by overrides (the Skellige silver at `blandate_loc` and the Tir Tochair silver were dropped):
 Kovir `inis_porhoet`, `Exeter_field`, `targo_cost`; Kaedwen `est_haemlet`; Aedirn `gwendeith`; Yelena `yelena_source_loc` (renamed from `mag_turga_steppe_loc_01`).
 Lore (owner research): Kovir and Poviss give most of the Continent's silver; Mahakam's deep mines give some (not placed: the quota is 6); smaller deposits lie in the Blue and Fiery Mountains (Kaedwen and Aedirn border) and the Amell mountains in the south.
+
+### 7.2 Owner edits of the templates (2026-12-27, evening) — current state
+
+The owner now edits `location_templates.txt` by hand; `dev/tools/sync_plans_from_templates.py` copies those edits back into the plan data (`terrain_plan.csv`, `resource_overrides.csv`). This section supersedes the lists in 7 and 7.1 where they differ.
+
+- Applied by the owner: `aedd_gynvael` wheat (provincial, dirty, crafts and small trade; no amber); `Rakverelin` **amber**; `inis_porhoet` fish (small island population); `tridam` **gold**; `lan_exeter` **sand**; `targo_cost` iron; `lan_exeter_mines_loc_02` silver.
+- Mahakam: `mahakam_mountains_01`, `mahakam_mountains_loc_02` and `carbon_south_west_loc` are now **impassable** wasteland. New locations: `black_brook_vale_loc` (copper), `brouver_hoog_castle_loc` (iron), `carbon_mines_loc` (coal), `mahacam_silver_mines_loc` (silver), `mahacam_lead_mines_loc` (lead); `carreras_eysenlaan_pass_loc` is tin. New Kovir location `lan_exeter_east_field_loc` (iron, in the new `velhad_province`).
+- Bug fixed: the owner's edits wrote `raw_material = gold`; the good is `goods_gold` (changed back in four templates).
+- Counts now: gold **4** (`tridam`, `Velhad_north`, `velhad_source`, `golden_flow`); silver **6** (Kovir `Exeter_field`, `lan_exeter_mines_loc_02`; `mahacam_silver_mines_loc`, `est_haemlet`, `gwendeith`, `yelena_source_loc`); dimeritium **3** (`toina_source`, `aedd_neck`, `daerlan`); lead 2; tin 2.
+- **Quota gap against the earlier decision:** gold should be 5 (4 in Kovir: one missing) and dimeritium 4 (3 in Kovir: one missing). Candidates in Kovir: `velhad_valley`, `narok_flat`, `lan_exeter_east_field_loc`, `targo_cost` (all iron now) or `proviss_flat` (salt). Not decided.
