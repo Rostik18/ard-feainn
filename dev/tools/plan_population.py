@@ -55,7 +55,7 @@ SETTLEMENTS = {
  'ratsburg': (2, .15), 'scala': (2, .15), 'spalla': (1.5, .12), 'kaer_morhen': (0.4, .00),
  'est_haemlet': (1.5, .10), 'leyda': (1.5, .10), 'ortagor': (1.5, .10), 'tigg': (1.5, .10),
  'cizmar': (1.5, .12), 'brenna': (2, .15), 'moen': (1.5, .10), 'dorian': (2, .12),
- 'new_forge': (2, .12), 'sarda': (2, .12), 'magne': (2, .12), 'karkhiv': (2, .15),
+ 'golden_flow': (1.5, .10), 'davors_depths': (2, .12), 'new_forge': (2, .12), 'sarda': (2, .12), 'magne': (2, .12), 'karkhiv': (2, .15),
 }
 
 def px_counts():

@@ -8,7 +8,7 @@ dan_blathanna,aedirn_area,dol_blathanna,hills,forest,,fruit,fruit,override:Dol B
 dol_blathanna_mountains_loc,aedirn_area,dol_blathanna,hills,forest,,fruit,fruit,rule:wood
 lower_posada,aedirn_area,dol_blathanna,flatland,forest,,medicaments,medicaments,rule:wood
 upper_posada,aedirn_area,dol_blathanna,hills,forest,,wild_game,wild_game,rule:wood
-gwendeith,aedirn_area,hushberg,flatland,grasslands,,wheat,wheat,rule:flat
+gwendeith,aedirn_area,hushberg,flatland,grasslands,,wheat,silver,override:Silver of the Blue/Fiery Mountains (Aedirn border); exactly 6 silver on the map (owner 2026-12-27)
 hoshberg,aedirn_area,hushberg,flatland,grasslands,,millet,millet,rule:flat
 hushberg_steppe_loc,aedirn_area,hushberg,flatland,grasslands,,iron,iron,rule:ore
 lyria,aedirn_area,lyria,flatland,grasslands,,wine,wine,"override:Lyria: warm mild valleys, wine"
@@ -78,7 +78,7 @@ kerack,coast_kingdoms_area,cidaris,flatland,grasslands,y,wheat,wheat,rule:flat+c
 little_marsh,coast_kingdoms_area,cidaris,wetlands,grasslands,y,fish,fish,rule:flat+coast
 vartburg,coast_kingdoms_area,cidaris,flatland,grasslands,,livestock,livestock,rule:flat
 an_skellig,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
-blandate_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,wool,silver,override:Ard Skellige silver; hard to mine
+blandate_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,silver,wool,rule:hill+coast
 faroe,coast_kingdoms_area,east_skellige,hills,sparse,y,pearls,pearls,override:Skellige pearl fishing
 gedyneith_loc,coast_kingdoms_area,east_skellige,flatland,sparse,y,fish,fish,override:Skellige fishing
 hindersfiall,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
@@ -183,7 +183,7 @@ solveriga_gate_north_loc,gorgon_area,solveiga_gate,flatland,woods,,stone,stone,r
 tir_tochair_mountains_forest_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
 tir_tochair_mountains_forest_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,iron,iron,rule:ore
 tir_tochair_mountains_forest_loc_03,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
-tir_tochair_mountains_hills_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,silver,silver,rule:ore
+tir_tochair_mountains_hills_loc_01,gorgon_area,tir_tochair_mountains,flatland,woods,,silver,copper,rule:ore
 tir_tochair_mountains_hills_loc_02,gorgon_area,tir_tochair_mountains,flatland,woods,,lumber,lumber,rule:wood
 Barefield_Town,hengfors_league_area,barefield,flatland,woods,,wool,wool,override:Barefield: sheep
 Barefield_corridor,hengfors_league_area,barefield,flatland,woods,,lumber,lumber,override:Barefield: mutton and dairy
@@ -213,7 +213,7 @@ kaer_morhen,kaedwen_area,ard_carraigh,flatland,sparse,,wild_game,wild_game,overr
 ban_ard,kaedwen_area,ban_glean,flatland,grasslands,,fur,fur,rule:flat
 ban_glean,kaedwen_area,ban_glean,flatland,grasslands,,fur,fur,rule:flat
 ban_glean_steppe_loc,kaedwen_area,ban_glean,flatland,grasslands,,wild_game,wild_game,rule:flat
-est_haemlet,kaedwen_area,ban_glean,flatland,grasslands,,livestock,livestock,rule:flat
+est_haemlet,kaedwen_area,ban_glean,flatland,grasslands,,livestock,silver,override:Silver of the Blue Mountains (Kaedwen); exactly 6 silver on the map (owner 2026-12-27)
 loc_muinne,kaedwen_area,ban_glean,flatland,grasslands,,millet,millet,rule:flat
 beaches_fields_hills_loc,kaedwen_area,beaches_fields,flatland,grasslands,,fur,fur,rule:flat
 beaches_fields_steppe_loc_01,kaedwen_area,beaches_fields,flatland,grasslands,,fur,fur,rule:flat
@@ -239,17 +239,17 @@ shaerrawedd,kaedwen_area,shaerrawedd,flatland,grasslands,,fur,fur,rule:flat
 shaerrawedd_mountains_loc,kaedwen_area,shaerrawedd,flatland,grasslands,,iron,iron,rule:ore
 shaerrawedd_steppe_loc_01,kaedwen_area,shaerrawedd,flatland,grasslands,,livestock,livestock,rule:flat
 shaerrawedd_steppe_loc_02,kaedwen_area,shaerrawedd,flatland,grasslands,,millet,millet,rule:flat
-Exeter_field,kovir_area,lan_exeter,flatland,woods,,silver,silver,override:Kovir silver
+Exeter_field,kovir_area,lan_exeter,flatland,woods,,silver,silver,override:Kovir silver (2/3); exactly 6 silver on the map (owner 2026-12-27)
 Velhad_north,kovir_area,lan_exeter,flatland,woods,,goods_gold,goods_gold,override:Kovir gold (2/4)
 lan_exeter,kovir_area,lan_exeter,flatland,woods,y,salt,salt,override:Lan Exeter exports salt and glass
 lan_exeter_mines_loc_01,kovir_area,lan_exeter,flatland,woods,,tin,tin,override:Kovir tin (split of Velhad_north)
 lan_exeter_mines_loc_02,kovir_area,lan_exeter,hills,woods,,goods_gold,goods_gold,override:Kovir gold (4/4)
 lan_exeter_mines_loc_03,kovir_area,lan_exeter,flatland,grasslands,,lead,lead,override:Kovir lead (split of velhad_valley)
-targo_cost,kovir_area,lan_exeter,flatland,woods,,fish,fish,override:Lan Exeter harbour fishing
+targo_cost,kovir_area,lan_exeter,flatland,woods,,fish,silver,override:Kovir silver (3/3); exactly 6 silver on the map (owner 2026-12-27)
 velhad_source,kovir_area,lan_exeter,hills,woods,,goods_gold,goods_gold,override:Kovir gold (3/4)
 velhad_valley,kovir_area,lan_exeter,flatland,grasslands,,iron,iron,override:Kovir iron
 Rakverelin,kovir_area,narok,flatland,woods,,goods_gold,goods_gold,override:Kovir gold (1/4)
-inis_porhoet,kovir_area,narok,flatland,woods,y,silver,silver,override:Kovir silver
+inis_porhoet,kovir_area,narok,flatland,woods,y,silver,silver,override:Kovir silver (1/3); exactly 6 silver on the map (owner 2026-12-27)
 narok_flat,kovir_area,narok,flatland,woods,y,iron,iron,override:Kovir iron
 narok_mines_loc_01,kovir_area,narok,flatland,woods,,copper,copper,override:Kovir copper (split of Rakverelin)
 narok_west_coast,kovir_area,narok,flatland,woods,y,fish,fish,rule:wood+coast
@@ -362,8 +362,10 @@ temple_of_melitele,temeria_area,ellander,flatland,grasslands,,medicaments,medica
 white_bridge,temeria_area,ellander,flatland,grasslands,,wheat,wheat,rule:flat
 carbon_south_west_loc,temeria_area,mahakam,hills,sparse,,coal,coal,override:Mount Carbon coal
 carreras_eysenlaan_pass_loc,temeria_area,mahakam,hills,sparse,,lead,lead,override:Lead in the Mahakam foothills (second and last lead)
+davors_depths,temeria_area,mahakam,mountains,sparse,,iron,gems,"override:Davor's Depths (Mahakam): gems until the 1267 flood, then fish (event af_davor.1)"
+golden_flow,temeria_area,mahakam,mountains,sparse,,goods_gold,goods_gold,override:Golden Flow (Mahakam): fifth and last gold location (owner 2026-12-27)
 mahakam_mountains_01,temeria_area,mahakam,mountains,sparse,,iron,iron,override:Mahakam iron and steel
-mahakam_mountains_loc_02,temeria_area,mahakam,mountains,sparse,,goods_gold,goods_gold,override:PROVISIONAL fifth gold location (owner: to be determined); Mahakam dwarven gold
+mahakam_mountains_loc_02,temeria_area,mahakam,mountains,sparse,,goods_gold,iron,override:Mahakam iron and steel
 burdorff,temeria_area,maribor,flatland,grasslands,,wheat,wheat,rule:flat
 carreras,temeria_area,maribor,flatland,grasslands,,livestock,livestock,rule:flat
 cleves,temeria_area,maribor,flatland,grasslands,,legumes,legumes,rule:flat
@@ -420,10 +422,10 @@ stygga_castle,velda_valley_area,salm,flatland,grasslands,,livestock,livestock,ru
 tonnerre,velda_valley_area,salm,flatland,grasslands,y,salt,salt,rule:flat+coast
 assengard,yelena_area,mag_turga,flatland,grasslands,,wheat,wheat,rule:flat
 mag_deira,yelena_area,mag_turga,flatland,grasslands,,livestock,livestock,rule:flat
-mag_turga_steppe_loc_01,yelena_area,mag_turga,flatland,grasslands,,horses,horses,rule:flat
-mag_turga_steppe_loc_02,yelena_area,mag_turga,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
-neunreuth,yelena_area,mag_turga,flatland,grasslands,,fruit,fruit,rule:flat
-tor_zirael_loc,yelena_area,mag_turga,flatland,grasslands,,wheat,wheat,rule:flat
+mag_turga_steppe_loc_02,yelena_area,mag_turga,flatland,grasslands,,fiber_crops,horses,rule:flat
+neunreuth,yelena_area,mag_turga,flatland,grasslands,,fruit,fiber_crops,rule:flat
+tor_zirael_loc,yelena_area,mag_turga,flatland,grasslands,,wheat,fruit,rule:flat
+yelena_source_loc,yelena_area,mag_turga,flatland,grasslands,,horses,silver,override:Silver of the Amell mountains (south); exactly 6 silver on the map (owner 2026-12-27)
 nazair_forest_loc,yelena_area,nazair,flatland,grasslands,,wheat,wheat,rule:flat
 nazair_hills_loc_01,yelena_area,nazair,flatland,grasslands,y,fish,fish,rule:flat+coast
 nazair_hills_loc_02,yelena_area,nazair,flatland,grasslands,,livestock,livestock,rule:flat

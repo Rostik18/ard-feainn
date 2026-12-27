@@ -4,7 +4,7 @@ aedd_gynvael,amber,Poviss amber
 proviss_flat,salt,Poviss brine
 Pont_Vanis,salt,"Pont Vanis: salt, traditional Kovir monopoly"
 mahakam_mountains_01,iron,Mahakam iron and steel
-mahakam_mountains_loc_02,goods_gold,PROVISIONAL fifth gold location (owner: to be determined); Mahakam dwarven gold
+mahakam_mountains_loc_02,iron,Mahakam iron and steel
 carbon_south_west_loc,coal,Mount Carbon coal
 carreras_eysenlaan_pass_loc,lead,Lead in the Mahakam foothills (second and last lead)
 toussaint_vineyards,wine,Toussaint wine
@@ -26,7 +26,7 @@ dan_blathanna,fruit,Dol Blathanna: elven orchards and meadows
 zerrikania_desert_pass_loc,incense,Zerrikania: spices and incense of the desert
 kaer_trolde,fish,Skellige fishing
 velhad_valley,iron,Kovir iron
-targo_cost,fish,Lan Exeter harbour fishing
+targo_cost,silver,Kovir silver (3/3); exactly 6 silver on the map (owner 2026-12-27)
 lan_exeter,salt,Lan Exeter exports salt and glass
 Talgar_flat,sand,Pont Vanis glass (sand for glassworks)
 talgar,fish,Pont Vanis fishing
@@ -116,8 +116,6 @@ lan_exeter_mines_loc_02,goods_gold,Kovir gold (4/4)
 narok_mines_loc_01,copper,Kovir copper (split of Rakverelin)
 lan_exeter_mines_loc_01,tin,Kovir tin (split of Velhad_north)
 lan_exeter_mines_loc_03,lead,Kovir lead (split of velhad_valley)
-inis_porhoet,silver,Kovir silver
-Exeter_field,silver,Kovir silver
 toina_source,dimeritium,Kovir dimeritium (1/3)
 tridam,dimeritium,Poviss dimeritium (2/3)
 aedd_neck,dimeritium,Poviss dimeritium (3/3)
@@ -126,4 +124,10 @@ gemmera_fields_loc,potato,Gemmera: potatoes (renamed from gemmera_mountains_loc)
 karkhiv,lumber,Karkhiv: timber (owner 2026-12-27; vegetation set to woods)
 kaer_morhen,wild_game,Kaer Morhen: wild game (owner 2026-12-27)
 bremervood_loc,fish,Bremervoord: fish and a fair harbour
-blandate_loc,silver,Ard Skellige silver; hard to mine
+inis_porhoet,silver,Kovir silver (1/3); exactly 6 silver on the map (owner 2026-12-27)
+Exeter_field,silver,Kovir silver (2/3); exactly 6 silver on the map (owner 2026-12-27)
+est_haemlet,silver,Silver of the Blue Mountains (Kaedwen); exactly 6 silver on the map (owner 2026-12-27)
+gwendeith,silver,Silver of the Blue/Fiery Mountains (Aedirn border); exactly 6 silver on the map (owner 2026-12-27)
+yelena_source_loc,silver,Silver of the Amell mountains (south); exactly 6 silver on the map (owner 2026-12-27)
+golden_flow,goods_gold,Golden Flow (Mahakam): fifth and last gold location (owner 2026-12-27)
+davors_depths,gems,"Davor's Depths (Mahakam): gems until the 1267 flood, then fish (event af_davor.1)"

@@ -247,7 +247,7 @@ fiery_mountains_foothills_steppe_loc_02,gorgon_area,fiery_mountains_foothills,be
 riverdell_hills_loc_02,cintra_area,riverdell,cintra_loc,638
 cintra_plateau_loc_02,cintra_area,cintra,cintra_loc,94
 attre_steppe_loc,cintra_area,attre,cintra_loc,250
-mag_turga_steppe_loc_01,yelena_area,mag_turga,metinna,529
+yelena_source_loc,yelena_area,mag_turga,metinna,529
 fiery_mountains_foothills_mountains_loc,gorgon_area,fiery_mountains_foothills,beauclair,282
 attre_hills_loc,cintra_area,attre,cintra_loc,313
 strept_steppe_loc,cintra_area,strept,cintra_loc,319
@@ -335,8 +335,8 @@ lyria,aedirn_area,lyria,vengerberg_loc,237
 maecht,maecht_area,maecht,maecht,0
 mag_deira,yelena_area,mag_turga,metinna,194
 magne,geso_area,magne_pass,maecht,415
-mahakam_mountains_01,temeria_area,mahakam,vizima_loc,365
-mahakam_mountains_loc_02,temeria_area,mahakam,vizima_loc,392
+mahakam_mountains_01,temeria_area,mahakam,vizima_loc,341
+mahakam_mountains_loc_02,temeria_area,mahakam,vengerberg_loc,279
 malheur_pass,gorgon_area,ravello,beauclair,190
 malhoun,velda_valley_area,ebbing,maecht,294
 maribor,temeria_area,maribor,vizima_loc,262
@@ -448,3 +448,5 @@ narok_mines_loc_01,kovir_area,narok,Pont_Vanis,471
 lan_exeter_mines_loc_01,kovir_area,lan_exeter,Pont_Vanis,285
 lan_exeter_mines_loc_02,kovir_area,lan_exeter,Pont_Vanis,360
 lan_exeter_mines_loc_03,kovir_area,lan_exeter,Pont_Vanis,252
+golden_flow,temeria_area,mahakam,vizima_loc,355
+davors_depths,temeria_area,mahakam,vizima_loc,389

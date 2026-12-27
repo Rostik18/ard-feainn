@@ -3,5 +3,6 @@
 monthly_country_pulse = {
 	events = {
 		af_test.1
+		af_davor.1
 	}
 }

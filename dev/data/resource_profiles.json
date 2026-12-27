@@ -28,7 +28,6 @@
  },
  "kovir_area": {
   "mtn": [
-   "silver",
    "tin",
    "iron"
   ],
@@ -501,7 +500,6 @@
   "mtn": [
    "iron",
    "copper",
-   "silver",
    "stone",
    "tin"
   ],
@@ -520,7 +518,6 @@
   ],
   "ore": [
    "iron",
-   "silver",
    "copper",
    "tin"
   ],

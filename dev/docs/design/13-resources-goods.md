@@ -167,3 +167,6 @@ Draft assignment by region `[mod]` Low (to be edited by the map owner):
 - Mandrake is written as `medicaments` for now (Vicovaro, Ymlac).
 - New goods planned: `fisstech` (industrial good made in special buildings, a geopolitical weapon like opium; icon exists). Design to follow.
 - Details and placements: doc 14, section 6.
+
+
+Update 2026-12-27 (2): **gems** have one site, Davor's Depths (Mahakam), which floods in 1267 and becomes a fishery (doc 14, section 7.1).

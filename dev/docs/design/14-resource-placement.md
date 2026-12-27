@@ -250,7 +250,7 @@ Format: `location good`. A trailing `*` marks a hand-placed site. The same data,
 
 ### yelena area
 
-- **mag turga**: assengard wheat, mag_turga_steppe_loc_01 livestock, mag_turga_steppe_loc_02 horses, mag_deira lumber, neunreuth fiber_crops, tor_zirael_loc fruit
+- **mag turga**: assengard wheat, yelena_source_loc livestock, mag_turga_steppe_loc_02 horses, mag_deira lumber, neunreuth fiber_crops, tor_zirael_loc fruit
 - **nazair**: nazair_plateau_loc_01 lumber, nazair_hills_loc_01 fish, nazair_hills_loc_02 wild_game, nazair_steppe_loc wheat, nazair_plateau_loc_02 fur, nazair_forest_loc lumber, nazair_plateau_loc_03 wild_game, rhys_rhun fur
 - **north metinna**: north_metinna_mountains_loc_01 iron, north_metinna_hills_loc_01 fish, north_metinna_hills_loc_02 lumber, north_metinna_mountains_loc_02 copper, north_metinna_hills_loc_03 wild_game, metinna fur, metinna_north_hills lumber
 - **sudduth**: curavista_loc wheat, sudduth_steppe_loc livestock, sudduth_hills_loc lumber, martblanc_and_sansmerci_pass wild_game, sudduth_fields iron, sudduth_fields_east fur
@@ -316,7 +316,7 @@ Permanent rules (pools in `resource_profiles.json` no longer contain gold, lead 
 
 | Good | Count | Where |
 |---|---|---|
-| Gold | exactly **5** | Kovir: `Rakverelin`, `Velhad_north`, `velhad_source`, `lan_exeter_mines_loc_02`. Fifth: **to be determined**; provisionally `mahakam_mountains_loc_02` |
+| Gold | exactly **5** | Kovir: `Rakverelin`, `Velhad_north`, `velhad_source`, `lan_exeter_mines_loc_02`. Fifth: `golden_flow` (Mahakam, decided 2026-12-27) |
 | Dimeritium | exactly **4** | Kovir and Poviss: `toina_source`, `tridam`, `aedd_neck`; south: `daerlan` (Etolia, permanent) |
 | Lead | exactly **2** | Kovir: `lan_exeter_mines_loc_03`; Mahakam foothills: `carreras_eysenlaan_pass_loc` (my reading of "2 on the whole map, one in the Mahakam foothills") |
 | Iron, silver, copper, tin | at least one each in Kovir | iron `narok_flat`, `velhad_valley`; silver `inis_porhoet`, `Exeter_field`; copper `narok_mines_loc_01`; tin `lan_exeter_mines_loc_01` |
@@ -334,3 +334,20 @@ Kovir had 18 locations, too few for 4 gold, 3 dimeritium and five more metals to
 Kovir now has 22 locations; the new halves copy the parent's terrain. The split changes `locations.png` (LFS: the owner commits it).
 
 Other decisions of the same day: `daerlan` dimeritium; `gemmera_mountains_loc` renamed `gemmera_fields_loc` and holds the potatoes (`gemmera_fields_loc_01` is ordinary again); `karkhiv` lumber (its vegetation set to woods, since lumber needs woods or forest); `kaer_morhen` wild game; `bremervood_loc` fish with harbour 0.5; Vicovaro and Ymlac keep mandrake (`medicaments`) and gain wheat and spinning crops (`fiber_crops`).
+
+
+### 7.1 Mahakam settlements, silver quota (owner decision, 2026-12-27)
+
+Two settlements were added to `mahakam_province` by splitting its locations (`split_locations.py`):
+
+| New location | Split from | Resource |
+|---|---|---|
+| `golden_flow` ("Golden Flow", Zolotyi Stik) | `mahakam_mountains_loc_02` | gold, the fifth gold location |
+| `davors_depths` ("Davor's Depths") | `mahakam_mountains_01` | **gems**; after the 1267 flood: **fish** |
+
+The parents are iron again. English names are my translation of the Ukrainian ones; rename if the wiki uses others.
+The flood is the event `af_davor.1` (`in_game/events/af_davors_depths.txt`): it fires from the monthly country pulse for whoever owns the location from 1267 and runs `change_raw_material = goods:fish` (same effect as vanilla coal prospecting). **Unverified in game.** Limit: if nobody owns the location in 1267, the event waits until someone does.
+
+Silver is exactly **6** locations, placed only by overrides (the Skellige silver at `blandate_loc` and the Tir Tochair silver were dropped):
+Kovir `inis_porhoet`, `Exeter_field`, `targo_cost`; Kaedwen `est_haemlet`; Aedirn `gwendeith`; Yelena `yelena_source_loc` (renamed from `mag_turga_steppe_loc_01`).
+Lore (owner research): Kovir and Poviss give most of the Continent's silver; Mahakam's deep mines give some (not placed: the quota is 6); smaller deposits lie in the Blue and Fiery Mountains (Kaedwen and Aedirn border) and the Amell mountains in the south.

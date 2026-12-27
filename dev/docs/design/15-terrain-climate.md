@@ -248,7 +248,7 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 
 ### yelena area
 
-- **mag turga**: assengard flat/grass/cont; mag_turga_steppe_loc_01 flat/grass/cont; mag_turga_steppe_loc_02 flat/grass/cont; mag_deira flat/grass/cont; neunreuth flat/grass/cont; tor_zirael_loc flat/grass/cont
+- **mag turga**: assengard flat/grass/cont; yelena_source_loc flat/grass/cont; mag_turga_steppe_loc_02 flat/grass/cont; mag_deira flat/grass/cont; neunreuth flat/grass/cont; tor_zirael_loc flat/grass/cont
 - **sudduth**: curavista_loc flat/grass/cont; sudduth_steppe_loc flat/grass/cont; sudduth_hills_loc flat/grass/cont; martblanc_and_sansmerci_pass hills/sparse/cont; sudduth_fields flat/grass/cont; sudduth_fields_east flat/grass/cont
 - **nazair**: nazair_plateau_loc_01 flat/grass/cont; nazair_hills_loc_01 flat/grass/ocean; nazair_hills_loc_02 flat/grass/cont; nazair_steppe_loc flat/grass/cont; nazair_plateau_loc_02 flat/grass/cont; nazair_forest_loc flat/grass/cont; nazair_plateau_loc_03 flat/grass/cont; rhys_rhun flat/grass/cont
 - **tergano**: tergano_forest_loc flat/grass/cont; tergano flat/grass/cont; theodula_pass hills/sparse/cont

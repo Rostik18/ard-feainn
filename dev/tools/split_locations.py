@@ -56,8 +56,9 @@ open(MD + 'definitions.txt', 'w', encoding='utf-8', newline='').write(d)
 # templates: copy parent line
 t = open(MD + 'location_templates.txt', encoding='utf-8', newline='').read()
 for parent, new in SPLITS.items():
-    mm = re.search(r'^%s = \{.*\}\r?\n' % re.escape(parent), t, re.M)
-    t = t[:mm.end()] + mm.group(0).replace(parent + ' =', new + ' =', 1) + t[mm.end():]
+    mm = re.search(r'^%s = \{.*\}(\r?\n|$)' % re.escape(parent), t, re.M)
+    nlc = '' if mm.group(1) else '\n'
+    t = t[:mm.end()] + nlc + mm.group(0).rstrip('\r\n').replace(parent + ' =', new + ' =', 1) + '\n' + t[mm.end():]
 open(MD + 'location_templates.txt', 'w', encoding='utf-8', newline='').write(t)
 # localization
 y = 'ard-feainn/main_menu/localization/english/gen_locations_l_english.yml'

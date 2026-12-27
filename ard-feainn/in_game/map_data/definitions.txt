@@ -332,7 +332,9 @@ the_continent = {
 					carreras_eysenlaan_pass_loc
 					wasteland_0012
 					mahakam_mountains_01
+					davors_depths
 					mahakam_mountains_loc_02
+					golden_flow
 				}
 				temeria_coast_1_province = {
 					sea_0075
@@ -611,7 +613,7 @@ the_continent = {
 					mag_deira
 					assengard
 					mag_turga_steppe_loc_02
-					mag_turga_steppe_loc_01
+					yelena_source_loc
 					neunreuth
 				}
 				north_metinna_province = {

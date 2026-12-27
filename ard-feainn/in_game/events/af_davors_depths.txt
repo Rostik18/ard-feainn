@@ -1,0 +1,29 @@
+namespace = af_davor
+
+# 1267: the Depths of Davor flood. The gem mining ends for good and the flooded halls become a fishery.
+# Fired by the monthly country pulse (see common/on_action/af_on_actions.txt) for the owner of the location.
+af_davor.1 = {
+	type = country_event
+	title = af_davor.1.title
+	desc = af_davor.1.desc
+	outcome = negative
+	fire_only_once = yes
+	trigger = {
+		owns = location:davors_depths
+		current_year >= 1267
+	}
+	image = "gfx/interface/illustrations/event/backgrounds/special/earthquake.dds"
+
+	immediate = {
+		location:davors_depths = { save_scope_as = target_location }
+	}
+
+	option = {
+		name = af_davor.1.a
+		historical_option = yes
+		location:davors_depths = {
+			change_raw_material = goods:fish
+			change_prosperity = prosperity_weak_penalty
+		}
+	}
+}

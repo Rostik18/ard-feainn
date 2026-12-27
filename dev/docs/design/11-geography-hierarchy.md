@@ -490,3 +490,5 @@ Test before we draw all mountains: put one `wasteland_####` location inside a pr
 5. Run the wasteland test of section 8.
 
 Update 2026-12-27: four locations were split in Kovir (`narok_province`: `narok_mines_loc_01`; `lan_exeter_province`: `lan_exeter_mines_loc_01..03`); the map now has 859 named locations, 449 passable land locations.
+
+Update 2026-12-27 (2): two Mahakam locations were split: `golden_flow` and `davors_depths` (`mahakam_province`); `mag_turga_steppe_loc_01` is now `yelena_source_loc`. The map has 861 named locations, 451 passable land locations.
