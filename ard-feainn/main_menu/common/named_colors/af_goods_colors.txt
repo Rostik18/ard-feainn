@@ -1,0 +1,4 @@
+colors = {
+	# Dimeritium: bluish steel grey (vanilla goods_silver is 192 192 192)
+	goods_dimeritium = rgb { 95 125 160 }
+}

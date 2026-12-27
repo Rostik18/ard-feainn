@@ -1,0 +1,11 @@
+﻿l_english:
+ MODIFIER_TYPE_NAME_local_dimeritium_output_modifier: "Local $dimeritium$ Output"
+ MODIFIER_TYPE_DESC_local_dimeritium_output_modifier: "This modifies the [output|e] of [ShowGoodsName('dimeritium')] in this [location|e]."
+ MODIFIER_TYPE_NAME_global_dimeritium_output_modifier: "$dimeritium$ Output"
+ MODIFIER_TYPE_DESC_global_dimeritium_output_modifier: "This modifies the [output|e] of [ShowGoodsName('dimeritium')] in the entire [country|e]."
+ MODIFIER_TYPE_NAME_global_dimeritium_pop_demand: "National [ShowGoodsNameWithNoTooltip('dimeritium')] Demand"
+ MODIFIER_TYPE_DESC_global_dimeritium_pop_demand: "This modifies the [pop_needs|e] of the [ShowGoodsName('dimeritium')] [raw_material|e]."
+ MODIFIER_TYPE_NAME_local_dimeritium_establishment_speed: "Local $dimeritium$ Establishment Speed"
+ MODIFIER_TYPE_DESC_local_dimeritium_establishment_speed: "How quickly newly constructed [buildings|e] producing [ShowGoodsName('dimeritium')] in this [location|e] reach their full [production_efficiency|e]."
+ MODIFIER_TYPE_NAME_global_dimeritium_establishment_speed: "$dimeritium$ Establishment Speed"
+ MODIFIER_TYPE_DESC_global_dimeritium_establishment_speed: "How quickly newly constructed [buildings|e] producing [ShowGoodsName('dimeritium')] in the entire [country|e] reach their full [production_efficiency|e]."

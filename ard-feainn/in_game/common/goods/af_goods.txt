@@ -1,0 +1,23 @@
+# Mod-specific goods (Ard Feainn)
+
+# Dimeritium: the anti-magic metal of the Witcher world (see dev/docs/design/13-resources-goods.md).
+# Mined in the Kovir and Poviss mountains; demanded by nobles (mage-proof shackles, ruler regalia).
+dimeritium = {
+	method = mining
+	category = raw_material
+	color = goods_dimeritium
+	default_market_price = 10
+	ai_rgo_size_importance = 10
+
+	transport_cost = 2
+
+	ai_rgo_expansion_priority = 0.2
+
+	demand_add = {
+		nobles = 0.02
+	}
+
+	wealth_impact_threshold = {
+		all = 1.05
+	}
+}

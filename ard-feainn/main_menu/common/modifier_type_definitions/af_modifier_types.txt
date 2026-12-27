@@ -1,0 +1,34 @@
+local_dimeritium_output_modifier={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_dimeritium_output_modifier={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_dimeritium_pop_demand={
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_dimeritium_establishment_speed={
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_dimeritium_establishment_speed={
+	percent=yes
+	game_data={
+		category=country
+	}
+}

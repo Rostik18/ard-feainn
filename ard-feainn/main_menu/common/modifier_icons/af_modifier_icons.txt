@@ -1,0 +1,20 @@
+# Placeholder: silver icons until dimeritium icons are drawn
+local_dimeritium_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/silver_positive.dds"
+}
+
+global_dimeritium_output_modifier = {
+	positive = "gfx/interface/icons/modifier_types/silver_positive.dds"
+}
+
+global_dimeritium_pop_demand = {
+	positive = "gfx/interface/icons/modifier_types/global_silver_pop_demand.dds"
+}
+
+local_dimeritium_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/_default.dds"
+}
+
+global_dimeritium_establishment_speed = {
+	positive = "gfx/interface/icons/modifier_types/_default.dds"
+}
