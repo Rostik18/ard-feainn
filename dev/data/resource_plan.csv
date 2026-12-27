@@ -243,10 +243,10 @@ Exeter_field,kovir_area,lan_exeter,flatland,woods,,silver,silver,override:Kovir 
 lan_exeter,kovir_area,lan_exeter,flatland,woods,y,sand,sand,override:owner edit of the template
 lan_exeter_east_field_loc,kovir_area,lan_exeter,flatland,farmland,y,iron,iron,override:owner edit of the template
 lan_exeter_mines_loc_03,kovir_area,lan_exeter,flatland,grasslands,,lead,lead,override:Kovir lead (split of velhad_valley)
-velhad_valley,kovir_area,lan_exeter,flatland,grasslands,,iron,iron,override:Kovir iron
+velhad_valley,kovir_area,lan_exeter,flatland,grasslands,,iron,goods_gold,"override:Kovir gold (4/4 in Kovir, owner 2026-12-27)"
 Rakverelin,kovir_area,narok,flatland,woods,,amber,amber,override:owner edit of the template
 inis_porhoet,kovir_area,narok,flatland,woods,y,fish,fish,override:owner edit of the template
-narok_flat,kovir_area,narok,flatland,woods,y,iron,iron,override:Kovir iron
+narok_flat,kovir_area,narok,flatland,woods,y,iron,dimeritium,"override:Kovir dimeritium (3/3 in Kovir, owner 2026-12-27)"
 narok_mines_loc_01,kovir_area,narok,flatland,woods,,copper,copper,override:Kovir copper (split of Rakverelin)
 narok_west_coast,kovir_area,narok,flatland,woods,y,fish,fish,rule:wood+coast
 toina_source,kovir_area,narok,hills,woods,,dimeritium,dimeritium,override:Kovir dimeritium (1/3)
@@ -260,7 +260,7 @@ tridam,kovir_area,poviss,flatland,woods,y,goods_gold,goods_gold,override:owner e
 Velhad_north,kovir_area,velhad,flatland,woods,,goods_gold,goods_gold,override:Kovir gold (2/4)
 lan_exeter_mines_loc_01,kovir_area,velhad,flatland,woods,,tin,tin,override:Kovir tin (split of Velhad_north)
 lan_exeter_mines_loc_02,kovir_area,velhad,hills,woods,,silver,silver,override:owner edit of the template
-targo_cost,kovir_area,velhad,flatland,woods,,iron,iron,override:owner edit of the template
+targo_cost,kovir_area,velhad,flatland,woods,,iron,silver,"override:Kovir silver (3/3 in Kovir, owner 2026-12-27)"
 velhad_source,kovir_area,velhad,hills,woods,,goods_gold,goods_gold,override:Kovir gold (3/4)
 jealousy,maecht_area,jealousy,flatland,grasslands,,wheat,wheat,rule:flat
 jealousy_hills_loc,maecht_area,jealousy,flatland,grasslands,,wheat,wheat,rule:flat

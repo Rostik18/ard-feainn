@@ -1,5 +1,5 @@
 location,raw_material,reason
-narok_flat,iron,Kovir iron
+narok_flat,dimeritium,"Kovir dimeritium (3/3 in Kovir, owner 2026-12-27)"
 aedd_gynvael,wheat,owner edit of the template
 proviss_flat,salt,Poviss brine
 Pont_Vanis,salt,"Pont Vanis: salt, traditional Kovir monopoly"
@@ -22,8 +22,8 @@ white_orchard,fruit,White Orchard
 dan_blathanna,fruit,Dol Blathanna: elven orchards and meadows
 zerrikania_desert_pass_loc,incense,Zerrikania: spices and incense of the desert
 kaer_trolde,fish,Skellige fishing
-velhad_valley,iron,Kovir iron
-targo_cost,iron,owner edit of the template
+velhad_valley,goods_gold,"Kovir gold (4/4 in Kovir, owner 2026-12-27)"
+targo_cost,silver,"Kovir silver (3/3 in Kovir, owner 2026-12-27)"
 lan_exeter,sand,owner edit of the template
 Talgar_flat,sand,Pont Vanis glass (sand for glassworks)
 talgar,fish,Pont Vanis fishing

@@ -361,3 +361,10 @@ The owner now edits `location_templates.txt` by hand; `dev/tools/sync_plans_from
 - Bug fixed: the owner's edits wrote `raw_material = gold`; the good is `goods_gold` (changed back in four templates).
 - Counts now: gold **4** (`tridam`, `Velhad_north`, `velhad_source`, `golden_flow`); silver **6** (Kovir `Exeter_field`, `lan_exeter_mines_loc_02`; `mahacam_silver_mines_loc`, `est_haemlet`, `gwendeith`, `yelena_source_loc`); dimeritium **3** (`toina_source`, `aedd_neck`, `daerlan`); lead 2; tin 2.
 - **Quota gap against the earlier decision:** gold should be 5 (4 in Kovir: one missing) and dimeritium 4 (3 in Kovir: one missing). Candidates in Kovir: `velhad_valley`, `narok_flat`, `lan_exeter_east_field_loc`, `targo_cost` (all iron now) or `proviss_flat` (salt). Not decided.
+
+### 7.3 Kovir quotas completed (owner decision, 2026-12-27)
+
+The three missing Kovir slots were filled from locations that were iron: `velhad_valley` **gold**, `narok_flat` **dimeritium**, `targo_cost` **silver**. Kovir keeps iron at `lan_exeter_east_field_loc`.
+
+Result: gold **5** (Kovir `tridam`, `Velhad_north`, `velhad_source`, `velhad_valley`; Mahakam `golden_flow`), dimeritium **4** (Kovir `toina_source`, `aedd_neck`, `narok_flat`; Etolia `daerlan`), silver **7** (Kovir `Exeter_field`, `lan_exeter_mines_loc_02`, `targo_cost`; Mahakam `mahacam_silver_mines_loc`; `est_haemlet`, `gwendeith`, `yelena_source_loc`).
+Open point: the earlier quota was 6 silver; the owner's new Mahakam silver mine makes it 7. Kept as it is until the owner decides.
