@@ -75,6 +75,18 @@ def terrain(t):
     if topo in ('hills', 'plateau'): return 'hill'
     return 'flat'
 
+def valid(g, t):
+    # location_potential of the goods (hand-copied; see check_resources.py)
+    topo, veg, cl = t.get('topography'), t.get('vegetation'), t.get('climate')
+    if g == 'lumber': return veg in ('woods', 'forest', 'jungle')
+    if g in ('livestock', 'millet', 'wheat', 'wool', 'horses', 'olives'):
+        if veg in ('jungle', 'forest', 'desert') or (g in ('livestock', 'horses') and veg == 'woods') or (g in ('wheat', 'olives', 'millet') and veg == 'desert'): return False
+        if g == 'wheat' and topo not in ('flatland', 'plateau'): return False
+        if g == 'olives' and cl not in ('mediterranean', 'cold_arid', 'cold_semi_arid', 'hot_semi_arid', 'subpolar'): return False
+        return cl != 'arctic'
+    if g == 'wine': return veg not in ('jungle', 'forest') and cl not in ('arctic', 'tropical', 'subtropical', 'arid')
+    return True
+
 rows = []
 byprov = collections.defaultdict(list)
 for n in sorted(tpl):
@@ -93,6 +105,9 @@ for (area, prov), locs in sorted(byprov.items()):
         pool = p.get('coast') if (co and cls in ('flat', 'hill', 'wood') and p.get('coast')) else p.get(cls) or p.get('flat') or ['wheat']
         k = (area, prov, 'coast' if pool is p.get('coast') else cls)
         g = pool[counter[k] % len(pool)]; counter[k] += 1
+        if not valid(g, t):   # fall back to the next good in the pool that the terrain allows
+            alt = [x for x in pool if valid(x, t)] or ['fur', 'wild_game']
+            g = alt[0]
         reason = 'rule:%s%s' % (cls, '+coast' if pool is p.get('coast') else '')
         if ore and idx % every == every - 1:   # mountain province: every Nth location is a mine
             g = ore[(idx // every) % len(ore)]; reason = 'rule:ore'

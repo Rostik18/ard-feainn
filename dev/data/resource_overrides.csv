@@ -47,7 +47,7 @@ la_valette,wheat,Kmet farms feeding the capital
 vizima_hills_loc,livestock,Vizima suburbs
 morky_waters,wild_game,Morky Waters marsh
 otok_loc,iron,"Otok (rename pending): industrial centre, foundries"
-rivia,lumber,"Rivia: forests, crossbow stocks and brewing fuel"
+rivia,wheat,Rivia: brewing grain (smithing and crossbows via Otok iron)
 dillmoor,wheat,Rivia brewing grain
 rivia_steppe_loc,wheat,Rivia brewing grain
 ratsburg,livestock,Rivia
@@ -79,7 +79,7 @@ cintra_steppe_loc,wheat,Yaruga valley
 cintra_plateau_loc_01,wheat,Yaruga valley
 cintra_plateau_loc_02,livestock,Cintra
 fox_hollow_loc,olives,Toussaint olives
-vedette,olives,Toussaint olives
+vedette,wine,Toussaint olives
 mount_gorgon_hills_loc,wool,Toussaint sheep
 malheur_pass,stone,Ardaizo quarry: slate
 gervanted_pass,stone,Toussaint quarries
@@ -120,4 +120,4 @@ Malleore_Corridor,lumber,Malleore forests
 Barefield_Town,wool,Barefield: sheep
 Braa_flat,wool,Barefield: sheep
 Chiava_flat,wool,Barefield: sheep
-Barefield_corridor,livestock,Barefield: mutton and dairy
+Barefield_corridor,lumber,Barefield: mutton and dairy

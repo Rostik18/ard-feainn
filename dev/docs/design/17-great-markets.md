@@ -64,3 +64,7 @@ This only **seeds** the idea of the market; in game, market membership follows p
 1. Decide on extra markets (Lan Exeter, Baccala) and re-run `plan_markets.py` with the longer list.
 2. Replace `03_markets.txt` from the list above.
 3. Check market goods and prices in game; with potato now allowed from day one (doc 13) the food balance of the south needs a look.
+
+## 5. Applied (2026-12-27)
+
+`03_markets.txt` now holds the 13 centres above (centres unchanged by the owner decision). With it the mod also received: the resource plan (doc 14, validated against goods `location_potential` by `dev/tools/check_resources.py`: 0 violations), harbour values (doc 15), the population plan (doc 16, `06_pops.txt`) and settlement ranks in `07_cities_and_buildings.txt` (14 cities, 79 towns; German town setups as placeholders).
