@@ -7,12 +7,11 @@ import re, sys, numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 Image.MAX_IMAGE_PIXELS = None
-SPLITS = {  # parent -> new half
-    'Rakverelin': 'narok_mines_loc_01',
-    'Velhad_north': 'lan_exeter_mines_loc_01',
-    'velhad_source': 'lan_exeter_mines_loc_02',
-    'velhad_valley': 'lan_exeter_mines_loc_03',
+SPLITS = {  # parent -> new half (already applied splits are listed in dev/docs/design/14: Rakverelin, Velhad_north, velhad_source, velhad_valley)
+    'mahakam_mountains_loc_02': 'golden_flow',
+    'mahakam_mountains_01': 'davors_depths',
 }
+DISPLAY = {'golden_flow': 'Golden Flow', 'davors_depths': "Davor's Depths"}
 MD = 'ard-feainn/in_game/map_data/'
 img = np.array(Image.open(MD + 'locations.png').convert('RGB'))
 key = (img[..., 0].astype(np.int64) << 16) | (img[..., 1].astype(np.int64) << 8) | img[..., 2]
@@ -44,8 +43,9 @@ Image.fromarray(out).save(MD + 'locations.png')
 # named_locations: after the parent
 txt = open(MD + 'named_locations/00_default.txt', encoding='utf-8', newline='').read()
 for parent, new in SPLITS.items():
-    line = re.search(r'^%s = [0-9a-f]{6}\r?\n' % re.escape(parent), txt, re.M)
-    txt = txt[:line.end()] + '%s = %06x\n' % (new, cols[new]) + txt[line.end():]
+    line = re.search(r'^%s = [0-9a-f]{6}(\r?\n|$)' % re.escape(parent), txt, re.M)
+    nlc = '' if line.group(1) else '\n'
+    txt = txt[:line.end()] + nlc + '%s = %06x\n' % (new, cols[new]) + txt[line.end():]
 open(MD + 'named_locations/00_default.txt', 'w', encoding='utf-8', newline='').write(txt)
 # definitions: after the parent line
 d = open(MD + 'definitions.txt', encoding='utf-8', newline='').read()
@@ -63,7 +63,7 @@ open(MD + 'location_templates.txt', 'w', encoding='utf-8', newline='').write(t)
 y = 'ard-feainn/main_menu/localization/english/gen_locations_l_english.yml'
 s = open(y, encoding='utf-8', newline='').read()
 for parent, new in SPLITS.items():
-    disp = ' '.join(w.capitalize() for w in new.replace('_loc', '').split('_'))
+    disp = DISPLAY.get(new) or ' '.join(w.capitalize() for w in new.replace('_loc', '').split('_'))
     s = s.rstrip('\n') + '\n %s:0 "%s"\n' % (new, re.sub(r'(\d+)$', lambda x: str(int(x.group(1))), disp))
 open(y, 'w', encoding='utf-8', newline='').write(s)
 # dev data: terrain plan rows
