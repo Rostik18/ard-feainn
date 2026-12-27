@@ -20,16 +20,11 @@ the_continent = {
 				}
 				lan_exeter_province = {
 					lan_exeter
-					velhad_source
-					lan_exeter_mines_loc_02
-					targo_cost
-					Velhad_north
-					lan_exeter_mines_loc_01
 					Exeter_field
 					velhad_valley
 					lan_exeter_mines_loc_03
-					proviss_dm
 					kovir_greate_dragon_mountains_loc
+					lan_exeter_east_field_loc
 				}
 				pont_vanis_province = {
 					Pont_Vanis
@@ -83,6 +78,14 @@ the_continent = {
 					sea_0025
 					hengfors_sea
 					pont_vanis_sea_1
+				}
+				velhad_province = {
+					velhad_source
+					lan_exeter_mines_loc_02
+					Velhad_north
+					targo_cost
+					lan_exeter_mines_loc_01
+					proviss_dm
 				}
 			}
 			hengfors_league_area = {
@@ -335,6 +338,11 @@ the_continent = {
 					davors_depths
 					mahakam_mountains_loc_02
 					golden_flow
+					black_brook_vale_loc
+					brouver_hoog_castle_loc
+					carbon_mines_loc
+					mahacam_silver_mines_loc
+					mahacam_lead_mines_loc
 				}
 				temeria_coast_1_province = {
 					sea_0075
