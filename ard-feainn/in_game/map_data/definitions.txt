@@ -5,6 +5,7 @@ the_continent = {
 				narok_province = {
 					toina_source
 					Rakverelin
+					narok_mines_loc_01
 					narok_flat
 					narok_west_coast
 					inis_porhoet
@@ -20,10 +21,13 @@ the_continent = {
 				lan_exeter_province = {
 					lan_exeter
 					velhad_source
+					lan_exeter_mines_loc_02
 					targo_cost
 					Velhad_north
+					lan_exeter_mines_loc_01
 					Exeter_field
 					velhad_valley
+					lan_exeter_mines_loc_03
 					proviss_dm
 					kovir_greate_dragon_mountains_loc
 				}
@@ -841,7 +845,7 @@ the_continent = {
 				gemmera_province = {
 					gemmera
 					gemmera_hills_loc
-					gemmera_mountains_loc
+					gemmera_fields_loc
 					eiddon_steppe
 					gemmera_fields_loc_02
 					gemmera_fields_loc_01

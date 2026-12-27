@@ -12,10 +12,10 @@ Malleore_Corridor,hengfors_league_area,malleore,hengfors,121
 Malleore_forest,hengfors_league_area,malleore,hengfors,184
 Malleore_town,hengfors_league_area,malleore,hengfors,212
 Pont_Vanis,kovir_area,pont_vanis,Pont_Vanis,0
-Rakverelin,kovir_area,narok,Pont_Vanis,466
+Rakverelin,kovir_area,narok,Pont_Vanis,464
 Talgar_flat,kovir_area,pont_vanis,Pont_Vanis,129
 Tancarville,hengfors_league_area,creyden,hengfors,305
-Velhad_north,kovir_area,lan_exeter,Pont_Vanis,303
+Velhad_north,kovir_area,lan_exeter,Pont_Vanis,324
 acorn_bay,temeria_area,pontaria,novigrad_loc,105
 aedd_gynvael,kovir_area,poviss,Pont_Vanis,478
 aedd_neck,kovir_area,poviss,Pont_Vanis,388
@@ -312,7 +312,7 @@ salm_fields_loc_02,velda_valley_area,salm,maecht,404
 gemmera_hills_loc,etolian_plain_area,gemmera,maecht,120
 gemmera_fields_loc_02,etolian_plain_area,gemmera,maecht,300
 vicovaro_mountains_loc,etolian_plain_area,vicovaro,maecht,470
-gemmera_mountains_loc,etolian_plain_area,gemmera,maecht,267
+gemmera_fields_loc,etolian_plain_area,gemmera,maecht,267
 etolia_fields_loc,etolian_plain_area,etolia,nilfgaard,406
 rowan_hills_loc,nilfgaard_area,rowan,nilfgaard,799
 vicovaro_hills_loc,etolian_plain_area,vicovaro,nilfgaard,680
@@ -422,8 +422,8 @@ unicorn,velda_valley_area,claremont,metinna,305
 upper_posada,aedirn_area,dol_blathanna,vengerberg_loc,346
 vartburg,coast_kingdoms_area,cidaris,cidaris,146
 vedette,gorgon_area,mount_gorgon,beauclair,123
-velhad_source,kovir_area,lan_exeter,Pont_Vanis,389
-velhad_valley,kovir_area,lan_exeter,Pont_Vanis,286
+velhad_source,kovir_area,lan_exeter,Pont_Vanis,419
+velhad_valley,kovir_area,lan_exeter,Pont_Vanis,324
 vengerberg_loc,aedirn_area,vengerberg,vengerberg_loc,0
 vergen,aedirn_area,upper_aedirn,vengerberg_loc,327
 vergen_tiel_fields,aedirn_area,upper_aedirn,vengerberg_loc,334
@@ -444,3 +444,7 @@ yspaden,hengfors_league_area,yamurlak,hengfors,324
 zavada,temeria_area,maribor,vizima_loc,286
 zerrikania_desert_pass_loc,gorgon_area,elskerderg,beauclair,417
 zgraggen,redania_area,oxenfurt,novigrad_loc,192
+narok_mines_loc_01,kovir_area,narok,Pont_Vanis,471
+lan_exeter_mines_loc_01,kovir_area,lan_exeter,Pont_Vanis,285
+lan_exeter_mines_loc_02,kovir_area,lan_exeter,Pont_Vanis,360
+lan_exeter_mines_loc_03,kovir_area,lan_exeter,Pont_Vanis,252

@@ -488,3 +488,5 @@ Test before we draw all mountains: put one `wasteland_####` location inside a pr
 3. Rename `loc_####` locations to real names (lower-case) with a rename table; the generated names file `gen_locations_l_english.yml` follows.
 4. Check the doubtful positions (Ban Ard, Gors Velen, Tor Zireael) against the reference map, and add Cintra's neighbours, Kovir's islands and the eastern edge (Korath, Zerrikania, Hakland as a later phase, doc 08 phase 3).
 5. Run the wasteland test of section 8.
+
+Update 2026-12-27: four locations were split in Kovir (`narok_province`: `narok_mines_loc_01`; `lan_exeter_province`: `lan_exeter_mines_loc_01..03`); the map now has 859 named locations, 449 passable land locations.

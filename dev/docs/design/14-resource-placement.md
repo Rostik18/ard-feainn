@@ -157,7 +157,7 @@ Format: `location good`. A trailing `*` marks a hand-placed site. The same data,
 
 - **baccala**: baccala_loc fish, eiddon salt, karkhiv wheat, baccala_fields_loc horses
 - **etolia**: daerlan wheat, etolia_east_steppe lumber, etolia_west_steppe horses, etolia_fields_loc fish, tower_of_the_winds iron
-- **gemmera**: eiddon_steppe olives, gemmera wine, gemmera_fields_loc_01 wheat, gemmera_hills_loc wool, gemmera_fields_loc_02 horses, gemmera_mountains_loc iron
+- **gemmera**: eiddon_steppe olives, gemmera wine, gemmera_fields_loc_01 wheat, gemmera_hills_loc wool, gemmera_fields_loc_02 horses, gemmera_fields_loc iron
 - **vicovaro**: darn_dyffra wheat, vicovaro_fields_loc horses, vicovaro_mountains_loc iron, vicovaro_hills_loc olives, vicovaro olives, vicovaro_east_loc livestock
 
 ### geso area
@@ -297,13 +297,40 @@ owner's research (Witcher wiki and game material), confidence Medium unless note
 | Vicovaro | mandrake grown on warm hills near the source of the Alba (written as `medicaments` for now); medical academy (founded by Emperor Jan Calveit) and a magic academy | `vicovaro`, `vicovaro_hills_loc`, `vicovaro_east_loc` medicaments |
 | Ymlac | duchy is a leading mandrake producer; economy rests on this specialised farming | 4 of 6 locations medicaments |
 | Nilfgaard province | large manufactories (cheaper and better than the northern guilds), slave labour; **the city has a poor harbour**; Baccala is the largest port of the region (great harbour) | `nilfgaard` fiber_crops, `baccala_loc` fish; harbour: nilfgaard 0.25, baccala 0.9 |
-| Gemmera | **the only southern source of dimeritium**, in the Tir Tochair foothills (Emperor Fergus var Emreis conquered it in 1226 for this); dwarven forges; potatoes and hard cheeses; pearl fishing on the coast (uncertain, `etolia_fields_loc` or Salm) | `gemmera_mountains_loc` dimeritium, `gemmera_hills_loc` iron, cheese (livestock), `gemmera_fields_loc_01` **potato**; pearls at `etolia_fields_loc` `[mod]` Low. Potatoes: allowed from day one (decision 2026-12-27) |
+| Gemmera | **the only southern source of dimeritium**, in the Tir Tochair foothills (Emperor Fergus var Emreis conquered it in 1226 for this); dwarven forges; potatoes and hard cheeses; pearl fishing on the coast (uncertain, `etolia_fields_loc` or Salm) | `gemmera_fields_loc` dimeritium, `gemmera_hills_loc` iron, cheese (livestock), `gemmera_fields_loc_01` **potato**; pearls at `etolia_fields_loc` `[mod]` Low. Potatoes: allowed from day one (decision 2026-12-27) |
 | Lan Exeter | export port for Kovir goods (glass, salt, metals), elite jewellery houses | `lan_exeter` salt; jewellery is a produced good for later |
 | Pont Vanis | strong port with breakwaters, ice-free, neutral; trades freely; glass and salt; imports timber from Malleore | `Pont_Vanis` salt, `Talgar_flat` sand; harbour 0.9 |
 
 Notes:
 - Gold moved: Kovir has 3 gold locations; Mahakam and Lete no longer hold gold. `mahakam_mountains_loc_02` is iron.
-- Dimeritium is now in four places: Kovir (`toina_source`), Poviss (`tridam`, `aedd_neck`) and Gemmera (`gemmera_mountains_loc`). See doc 13.
+- Dimeritium is now in four places: Kovir (`toina_source`), Poviss (`tridam`, `aedd_neck`) and Gemmera (`gemmera_fields_loc`). See doc 13.
 - Harbour values (incl. Kaer Trolde 0.9) are in `dev/data/harbor_rules.csv` (`natural_harbor_suitability`, vanilla default 0.5, Stockholm 0.75); not applied.
 - Locations that need renames are in `dev/data/pending_renames.csv`.
 - Result of the regenerated plan: wheat 91, livestock 46, fish 43, lumber 35, iron 25, fruit 23, wine 19, medicaments 11, gold 3, dimeritium 4.
+
+---
+
+## 7. Rare goods quotas and Kovir split (owner decision, 2026-12-27)
+
+Permanent rules (pools in `resource_profiles.json` no longer contain gold, lead or dimeritium; only `resource_overrides.csv` places them):
+
+| Good | Count | Where |
+|---|---|---|
+| Gold | exactly **5** | Kovir: `Rakverelin`, `Velhad_north`, `velhad_source`, `lan_exeter_mines_loc_02`. Fifth: **to be determined**; provisionally `mahakam_mountains_loc_02` |
+| Dimeritium | exactly **4** | Kovir and Poviss: `toina_source`, `tridam`, `aedd_neck`; south: `daerlan` (Etolia, permanent) |
+| Lead | exactly **2** | Kovir: `lan_exeter_mines_loc_03`; Mahakam foothills: `carreras_eysenlaan_pass_loc` (my reading of "2 on the whole map, one in the Mahakam foothills") |
+| Iron, silver, copper, tin | at least one each in Kovir | iron `narok_flat`, `velhad_valley`; silver `inis_porhoet`, `Exeter_field`; copper `narok_mines_loc_01`; tin `lan_exeter_mines_loc_01` |
+
+Kovir had 18 locations, too few for 4 gold, 3 dimeritium and five more metals together with amber, salt, glass sand and fish.
+**Four large inland locations were split in two** (`dev/tools/split_locations.py`, median cut along the long axis):
+
+| Parent | New half |
+|---|---|
+| `Rakverelin` | `narok_mines_loc_01` |
+| `Velhad_north` | `lan_exeter_mines_loc_01` |
+| `velhad_source` | `lan_exeter_mines_loc_02` |
+| `velhad_valley` | `lan_exeter_mines_loc_03` |
+
+Kovir now has 22 locations; the new halves copy the parent's terrain. The split changes `locations.png` (LFS: the owner commits it).
+
+Other decisions of the same day: `daerlan` dimeritium; `gemmera_mountains_loc` renamed `gemmera_fields_loc` and holds the potatoes (`gemmera_fields_loc_01` is ordinary again); `karkhiv` lumber (its vegetation set to woods, since lumber needs woods or forest); `kaer_morhen` wild game; `bremervood_loc` fish with harbour 0.5; Vicovaro and Ymlac keep mandrake (`medicaments`) and gain wheat and spinning crops (`fiber_crops`).

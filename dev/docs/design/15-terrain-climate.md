@@ -268,7 +268,7 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 - **baccala**: baccala_loc flat/farm/medit; eiddon flat/farm/medit; karkhiv flat/farm/medit; baccala_fields_loc flat/farm/medit
 - **etolia**: daerlan flat/farm/medit; etolia_east_steppe flat/farm/medit; etolia_west_steppe flat/farm/medit; etolia_fields_loc flat/farm/medit; tower_of_the_winds flat/farm/medit
 - **vicovaro**: darn_dyffra flat/farm/medit; vicovaro_fields_loc flat/farm/medit; vicovaro_mountains_loc flat/farm/medit; vicovaro_hills_loc flat/farm/medit; vicovaro flat/farm/medit; vicovaro_east_loc flat/farm/medit
-- **gemmera**: eiddon_steppe flat/farm/medit; gemmera flat/farm/medit; gemmera_fields_loc_01 flat/farm/medit; gemmera_hills_loc flat/farm/medit; gemmera_fields_loc_02 flat/farm/medit; gemmera_mountains_loc flat/farm/medit
+- **gemmera**: eiddon_steppe flat/farm/medit; gemmera flat/farm/medit; gemmera_fields_loc_01 flat/farm/medit; gemmera_hills_loc flat/farm/medit; gemmera_fields_loc_02 flat/farm/medit; gemmera_fields_loc flat/farm/medit
 
 ### redania area
 
@@ -320,3 +320,5 @@ Format: `location topography/vegetation/climate`. `*` marks a hand rule; `?` mar
 
 `natural_harbor_suitability` (vanilla default 0.5; Stockholm 0.75) is meant to follow lore. Planned values in `dev/data/harbor_rules.csv`, **not applied**:
 Novigrad 1.0 (best harbour in the game), Baccala 0.9 (largest port of the Nilfgaard region), Pont Vanis 0.9 (ice-free, breakwaters), Lan Exeter 0.85, Cintra 0.85 (river-mouth port), Kaer Trolde 0.9 (good harbour of Skellige), Nilfgaard city 0.25 (poor harbour).
+
+Update 2026-12-27: `bremervood_loc` harbour 0.5 (fair harbour); `karkhiv` vegetation is `woods` (owner override, `terrain_overrides.csv`); four Kovir locations were split (doc 14, section 7), the new halves copy their parent's terrain.

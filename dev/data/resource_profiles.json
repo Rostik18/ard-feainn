@@ -73,8 +73,7 @@
   ],
   "hill": [
    "livestock",
-   "wool",
-   "lead"
+   "wool"
   ],
   "flat": [
    "lumber",
@@ -97,13 +96,11 @@
   "mtn": [
    "iron",
    "stone",
-   "lead",
    "copper"
   ],
   "hill": [
    "wool",
-   "livestock",
-   "lead"
+   "livestock"
   ],
   "flat": [
    "lumber",
@@ -183,7 +180,6 @@
    "copper",
    "stone",
    "gems",
-   "goods_gold",
    "marble"
   ],
   "hill": [
@@ -216,13 +212,11 @@
  "aedirn_area": {
   "mtn": [
    "iron",
-   "lead",
    "stone",
    "tin"
   ],
   "hill": [
    "wool",
-   "lead",
    "livestock"
   ],
   "flat": [
@@ -434,8 +428,7 @@
   "mtn": [
    "iron",
    "copper",
-   "stone",
-   "goods_gold"
+   "stone"
   ],
   "hill": [
    "wine",
@@ -491,7 +484,6 @@
  "mount_gorgon": {
   "mtn": [
    "iron",
-   "goods_gold",
    "gems",
    "stone"
   ],
@@ -695,7 +687,6 @@
  "kaedwen_dragon_foothills": {
   "ore": [
    "iron",
-   "lead",
    "stone",
    "copper"
   ],
@@ -710,15 +701,13 @@
  },
  "ard_carraigh": {
   "ore": [
-   "iron",
-   "lead"
+   "iron"
   ],
   "ore_every": 3
  },
  "asheberg": {
   "ore": [
    "iron",
-   "lead",
    "stone"
   ],
   "ore_every": 3
@@ -857,8 +846,7 @@
  },
  "hushberg": {
   "ore": [
-   "iron",
-   "lead"
+   "iron"
   ],
   "ore_every": 3
  }

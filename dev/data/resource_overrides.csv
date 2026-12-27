@@ -1,19 +1,12 @@
 location,raw_material,reason
-toina_source,dimeritium,Kovir dimeritium
-tridam,dimeritium,Poviss
-aedd_neck,dimeritium,Poviss
-velhad_source,goods_gold,"Kovir gold, Lan Exeter hinterland"
-Rakverelin,goods_gold,Kovir: over 80% of the Continent gold
-inis_porhoet,silver,Kovir silver
-Velhad_north,goods_gold,Kovir gold
 narok_flat,iron,Kovir iron
 aedd_gynvael,amber,Poviss amber
 proviss_flat,salt,Poviss brine
 Pont_Vanis,salt,"Pont Vanis: salt, traditional Kovir monopoly"
 mahakam_mountains_01,iron,Mahakam iron and steel
-mahakam_mountains_loc_02,iron,Mahakam iron and steel (gold is mainly Kovir)
+mahakam_mountains_loc_02,goods_gold,PROVISIONAL fifth gold location (owner: to be determined); Mahakam dwarven gold
 carbon_south_west_loc,coal,Mount Carbon coal
-carreras_eysenlaan_pass_loc,iron,Mahakam pass: iron of the dwarven mountains
+carreras_eysenlaan_pass_loc,lead,Lead in the Mahakam foothills (second and last lead)
 toussaint_vineyards,wine,Toussaint wine
 beauclair,wine,Toussaint capital
 corvo,olives,Toussaint olives
@@ -21,7 +14,6 @@ pomerol,wine,Toussaint (real Pomerol is a wine region)
 castel_ravello,wine,Toussaint
 oxenfurt_loc,medicaments,Oxenfurt Academy: Medicine and Herbology
 novigrad_loc,fish,"Novigrad: largest city, best harbour"
-kaer_morhen,silver,Kaer Morhen: witcher stronghold
 thanedd_island,fruit,"Thanedd Island: fruit, tiny pop; political role via buildings later"
 sodden_steppe_loc,wine,Sodden vineyards
 sodden_steppe,livestock,Sodden steppe is grassland
@@ -33,7 +25,6 @@ white_orchard,fruit,White Orchard
 dan_blathanna,fruit,Dol Blathanna: elven orchards and meadows
 zerrikania_desert_pass_loc,incense,Zerrikania: spices and incense of the desert
 kaer_trolde,fish,Skellige fishing
-Exeter_field,silver,Kovir silver
 velhad_valley,iron,Kovir iron
 targo_cost,fish,Lan Exeter harbour fishing
 lan_exeter,salt,Lan Exeter exports salt and glass
@@ -59,7 +50,6 @@ vengerberg_loc,dyes,Vengerberg: dye works
 vengerberg_hills_loc,wool,Vengerberg: wool for weaving
 aldersberg,wool,Vengerberg: textiles
 eysenlaan_vengerberg_fields,wheat,Vengerberg: malt for breweries and distilleries
-blandate_loc,silver,"Ard Skellige silver, hard to mine"
 fyresdal_loc,wool,Skellige sheep (Witcher 3)
 faroe,pearls,Skellige pearl fishing
 fayrlund_loc,pearls,Skellige pearl fishing
@@ -93,24 +83,22 @@ dudno,fish,Maecht: river fishing (silver fish on the arms)
 maecht,wheat,Maecht
 vicovaro,medicaments,"Vicovaro: mandrake, medical academy"
 vicovaro_hills_loc,medicaments,Vicovaro: mandrake on warm hills
-vicovaro_east_loc,medicaments,Vicovaro: mandrake
-darn_dyffra,wine,Vicovaro
+vicovaro_east_loc,wheat,Vicovaro: wheat
+darn_dyffra,fiber_crops,Vicovaro: spinning crops
 vicovaro_fields_loc,wheat,Vicovaro
 vicovaro_mountains_loc,stone,Vicovaro foothills
 darn_ymlac,medicaments,Ymlac: mandrake
 darn_ruach,medicaments,Ymlac: mandrake
 liddertal,medicaments,Ymlac: mandrake
-ymlac_fields_loc,medicaments,Ymlac: mandrake
+ymlac_fields_loc,fiber_crops,Ymlac: spinning crops
 loc_grim,wheat,Ymlac
-ymlac_steppe,horses,Ymlac steppe
+ymlac_steppe,wheat,Ymlac: wheat
 nilfgaard,fiber_crops,Nilfgaard: large manufactories (textiles); slave labour is a later pop rule
 castel_graupain,fish,Nilfgaard coast
 tarnhann,wheat,Nilfgaard
 baccala_loc,fish,Baccala: largest port of the region
-gemmera_mountains_loc,dimeritium,Gemmera: only southern dimeritium (Tir Tochair foothills)
 gemmera_hills_loc,iron,Gemmera: dwarven forges
 gemmera,livestock,Gemmera: hard cheeses
-gemmera_fields_loc_01,potato,"Gemmera: potatoes (lore), allowed from day one"
 gemmera_fields_loc_02,livestock,Gemmera: cheese
 etolia_fields_loc,pearls,Gemmera coast pearl fishing (location uncertain)
 hengfors,fur,Hengfors: trade hub of hunters and trappers
@@ -121,3 +109,21 @@ Barefield_Town,wool,Barefield: sheep
 Braa_flat,wool,Barefield: sheep
 Chiava_flat,wool,Barefield: sheep
 Barefield_corridor,lumber,Barefield: mutton and dairy
+Rakverelin,goods_gold,Kovir gold (1/4)
+Velhad_north,goods_gold,Kovir gold (2/4)
+velhad_source,goods_gold,Kovir gold (3/4)
+lan_exeter_mines_loc_02,goods_gold,Kovir gold (4/4)
+narok_mines_loc_01,copper,Kovir copper (split of Rakverelin)
+lan_exeter_mines_loc_01,tin,Kovir tin (split of Velhad_north)
+lan_exeter_mines_loc_03,lead,Kovir lead (split of velhad_valley)
+inis_porhoet,silver,Kovir silver
+Exeter_field,silver,Kovir silver
+toina_source,dimeritium,Kovir dimeritium (1/3)
+tridam,dimeritium,Poviss dimeritium (2/3)
+aedd_neck,dimeritium,Poviss dimeritium (3/3)
+daerlan,dimeritium,"Etolia: the only southern dimeritium (Tir Tochair foothills; permanent, owner 2026-12-27)"
+gemmera_fields_loc,potato,Gemmera: potatoes (renamed from gemmera_mountains_loc)
+karkhiv,lumber,Karkhiv: timber (owner 2026-12-27; vegetation set to woods)
+kaer_morhen,wild_game,Kaer Morhen: wild game (owner 2026-12-27)
+bremervood_loc,fish,Bremervoord: fish and a fair harbour
+blandate_loc,silver,Ard Skellige silver; hard to mine
