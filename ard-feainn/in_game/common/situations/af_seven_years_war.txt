@@ -16,7 +16,7 @@ seven_years_war = {
 	outcome = {
 		name = "SYW_TEMERIAN_VICTORY"
 		trigger = {
-			location:lubeck = {
+			location:novigrad_loc = {
 				owner ?= c:TMX
 			}
 		}
@@ -29,7 +29,7 @@ seven_years_war = {
 	outcome = {
 		name = "SYW_REDANIAN_VICTORY"
 		trigger = {
-			location:lubeck = {
+			location:novigrad_loc = {
 				owner ?= c:RDN
 			}
 		}

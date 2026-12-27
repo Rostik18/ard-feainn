@@ -1,0 +1,39 @@
+tag,name,rank,capital,culture,religion,locations,pop_k
+NIL,Nilfgaard,kingdom,nilfgaard,nilfgaardian,melitele_religion,12,257
+RWN,Rowan,duchy,darn_rowan_loc,nilfgaardian,melitele_religion,3,58
+YML,Ymlac,kingdom,darn_ymlac,ymlacian,melitele_religion,6,123
+ETL,Etolia,kingdom,etolia_west_steppe,etolian,melitele_religion,9,171
+GEM,Gemmera,kingdom,gemmera,gemmeran,melitele_religion,6,138
+VIC,Vicovaro,kingdom,vicovaro,vicovaran,melitele_religion,6,121
+TOU,Toussaint,duchy,beauclair,toussaintois,melitele_religion,40,260
+TIR,Tir Tochair,county,tir_tochair_mountains_hills_loc_02,toussaintois,melitele_religion,5,30
+GES,Geso,kingdom,sarda,gesoan,melitele_religion,17,141
+MAE,Maecht,kingdom,maecht,maechtish,folk_gods_religion,10,72
+MET,Metinna,kingdom,metinna,metinnese,folk_gods_religion,15,97
+NAZ,Nazair,kingdom,nazair_hills_loc_01,nazairi,folk_gods_religion,8,52
+MGT,Mag Turga,kingdom,mag_deira,magturgan,folk_gods_religion,15,64
+EBB,Ebbing,kingdom,ebbing_valley_west,ebbingian,folk_gods_religion,4,19
+VDA,Velda,kingdom,claremont,veldan,melitele_religion,21,85
+TMX,Temeria,kingdom,vizima_loc,temerian,melitele_religion,52,306
+BRU,Brugge,duchy,brugge,temerian,melitele_religion,7,36
+MAH,Mahakam,kingdom,brouver_hoog_castle_loc,dwarf,dwarven_religion,8,3
+RDN,Redania,kingdom,tretogor,redanian,melitele_religion,53,290
+AED,Aedirn,kingdom,vengerberg_loc,aedirnian,melitele_religion,20,131
+LYR,Lyria,duchy,lyria,lyrian,melitele_religion,4,21
+RIV,Rivia,duchy,rivia,lyrian,melitele_religion,5,21
+DOL,Dol Blathanna,duchy,lower_posada,aen_seidhe,elder_religion,4,6
+KAE,Kaedwen,kingdom,ard_carraigh,kaedweni,kreve_religion,33,108
+HEN,Hengfors League,duchy,hengfors,caingornese,freya_religion,21,48
+CIN,Cintra,kingdom,cintra_loc,cintran,melitele_religion,27,198
+SOD,Sodden,duchy,sodden_mountains_loc,cintran,melitele_religion,3,34
+VRD,Verden,kingdom,hamm,verdenese,melitele_religion,11,54
+BRK,Brokilon,county,duen_canell,dryad,brokilon_religion,5,6
+CDR,Cidaris,kingdom,cidaris,cidarian,freya_religion,6,23
+KRK,Kerack,duchy,ansegis,verdenese,melitele_religion,5,17
+ACR,Clan an Craite,county,kaer_trolde,skelliger,freya_religion,2,2
+TUI,Clan Tuirseach,county,an_skellig,skelliger,freya_religion,2,2
+HEY,Clan Heymaey,county,hindersfiall,skelliger,freya_religion,2,1
+BRV,Clan Brokvar,county,aringbjorn,skelliger,freya_religion,2,0
+DRU,Clan Drummond,county,fyresdal_loc,skelliger,freya_religion,2,1
+TOR,Clan Tordarroch,county,undvik,skelliger,freya_religion,2,1
+DIM,Clan Dimun,county,spikeroog,skelliger,freya_religion,1,0

@@ -1,0 +1,64 @@
+# 19. Countries at 1000
+
+Status: applied (28 Dec 2026). Generator: `dev/tools/apply_countries.py`; data: `dev/data/country_plan.csv`.
+Basis: doc 02 (polities), doc 11 (geography). Owner decisions: all states at once; **Kovir, Poviss and Lan Exeter
+are part of Redania** (appanage, as in doc 02); Skellige starts as seven clan jarldoms (the player can unite them).
+
+## Result
+
+38 tags, all 454 passable locations owned exactly once. Impassable locations stay unowned.
+Ownership is by province; the only location-level split is Skellige.
+
+| Tag | Name | Rank | Capital | Culture | Faith | Locations | Pop (k) |
+|---|---|---|---|---|---|---|---|
+| NIL | Nilfgaard | kingdom | nilfgaard | nilfgaardian | melitele | 12 | 257 |
+| RWN | Rowan | duchy | darn_rowan_loc | nilfgaardian | melitele | 3 | 58 |
+| YML | Ymlac | kingdom | darn_ymlac | ymlacian | melitele | 6 | 123 |
+| ETL | Etolia | kingdom | etolia_west_steppe | etolian | melitele | 9 | 171 |
+| GEM | Gemmera | kingdom | gemmera | gemmeran | melitele | 6 | 138 |
+| VIC | Vicovaro | kingdom | vicovaro | vicovaran | melitele | 6 | 121 |
+| TOU | Toussaint | duchy | beauclair | toussaintois | melitele | 40 | 260 |
+| TIR | Tir Tochair | county | tir_tochair_mountains_hills_loc_02 | toussaintois | melitele | 5 | 30 |
+| GES | Geso | kingdom | sarda | gesoan | melitele | 17 | 141 |
+| MAE | Maecht | kingdom | maecht | maechtish | folk_gods | 10 | 72 |
+| MET | Metinna | kingdom | metinna | metinnese | folk_gods | 15 | 97 |
+| NAZ | Nazair | kingdom | nazair_hills_loc_01 | nazairi | folk_gods | 8 | 52 |
+| MGT | Mag Turga | kingdom | mag_deira | magturgan | folk_gods | 15 | 64 |
+| EBB | Ebbing | kingdom | ebbing_valley_west | ebbingian | folk_gods | 4 | 19 |
+| VDA | Velda | kingdom | claremont | veldan | melitele | 21 | 85 |
+| TMX | Temeria | kingdom | vizima_loc | temerian | melitele | 52 | 306 |
+| BRU | Brugge | duchy | brugge | temerian | melitele | 7 | 36 |
+| MAH | Mahakam | kingdom | brouver_hoog_castle_loc | dwarf | dwarven | 8 | 3 |
+| RDN | Redania | kingdom | tretogor | redanian | melitele | 53 | 290 |
+| AED | Aedirn | kingdom | vengerberg_loc | aedirnian | melitele | 20 | 131 |
+| LYR | Lyria | duchy | lyria | lyrian | melitele | 4 | 21 |
+| RIV | Rivia | duchy | rivia | lyrian | melitele | 5 | 21 |
+| DOL | Dol Blathanna | duchy | lower_posada | aen_seidhe | elder | 4 | 6 |
+| KAE | Kaedwen | kingdom | ard_carraigh | kaedweni | kreve | 33 | 108 |
+| HEN | Hengfors League | duchy | hengfors | caingornese | freya | 21 | 48 |
+| CIN | Cintra | kingdom | cintra_loc | cintran | melitele | 27 | 198 |
+| SOD | Sodden | duchy | sodden_mountains_loc | cintran | melitele | 3 | 34 |
+| VRD | Verden | kingdom | hamm | verdenese | melitele | 11 | 54 |
+| BRK | Brokilon | county | duen_canell | dryad | brokilon | 5 | 6 |
+| CDR | Cidaris | kingdom | cidaris | cidarian | freya | 6 | 23 |
+| KRK | Kerack | duchy | ansegis | verdenese | melitele | 5 | 17 |
+| ACR | Clan an Craite | county | kaer_trolde | skelliger | freya | 2 | 2 |
+| TUI | Clan Tuirseach | county | an_skellig | skelliger | freya | 2 | 2 |
+| HEY | Clan Heymaey | county | hindersfiall | skelliger | freya | 2 | 1 |
+| BRV | Clan Brokvar | county | aringbjorn | skelliger | freya | 2 | 0 |
+| DRU | Clan Drummond | county | fyresdal_loc | skelliger | freya | 2 | 1 |
+| TOR | Clan Tordarroch | county | undvik | skelliger | freya | 2 | 1 |
+| DIM | Clan Dimun | county | spikeroog | skelliger | freya | 1 | 0 |
+
+## Choices that need lore review
+
+- Nilfgaard (NIL) holds nilfgaard, lower_alba and winneburg (the Senate is an `assembly` parliament). It is the largest
+  southern state, which is probably more than "a tiny kingdom": Rowan and Ymlac are separate to shrink it.
+- Toussaint (TOU) takes every mountain province of the Gorgon area except Tir Tochair (gnomish holds, TIR).
+- The Skellige clan seats are low confidence `[games]`/`[fan]`: an Craite at Kaer Trolde, Tuirseach at An Skellig, and the rest guessed.
+- Kerack city lies in the Cidaris province, so Cidaris owns it and Kerack (KRK) holds the other four locations. Move the city if needed.
+- All governments are plain `monarchy`; Hengfors League, the Skellige clans and Mahakam should get fitting governments later.
+- Rulers and dynasties are **placeholders** (generic names from the Scandinavian pool, ruler's culture and faith from the capital;
+  the ruler of Nilfgaard follows the Great Sun). Real names come with doc 04.
+- Not placed: far East and South (Zerrikania, Ofir, Zangvebar), per doc 02.
+- `af_seven_years_war.txt` now uses `location:novigrad_loc`.
