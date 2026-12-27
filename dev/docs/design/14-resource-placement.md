@@ -368,3 +368,7 @@ The three missing Kovir slots were filled from locations that were iron: `velhad
 
 Result: gold **5** (Kovir `tridam`, `Velhad_north`, `velhad_source`, `velhad_valley`; Mahakam `golden_flow`), dimeritium **4** (Kovir `toina_source`, `aedd_neck`, `narok_flat`; Etolia `daerlan`), silver **7** (Kovir `Exeter_field`, `lan_exeter_mines_loc_02`, `targo_cost`; Mahakam `mahacam_silver_mines_loc`; `est_haemlet`, `gwendeith`, `yelena_source_loc`).
 Open point: the earlier quota was 6 silver; the owner's new Mahakam silver mine makes it 7. Kept as it is until the owner decides.
+
+### 7.4 Silver back to 6 (owner decision, 2026-12-27)
+
+`targo_cost` is **iron** again, so silver is 6: Kovir `Exeter_field`, `lan_exeter_mines_loc_02`; Mahakam `mahacam_silver_mines_loc`; `est_haemlet`, `gwendeith`, `yelena_source_loc`. Kovir has iron at `targo_cost` and `lan_exeter_east_field_loc`. Section 7.3 is superseded for silver.

@@ -693,7 +693,7 @@ proviss_flat = { topography = flatland vegetation = woods climate = subpolar raw
 lan_exeter = { topography = flatland vegetation = woods climate = subpolar raw_material = sand natural_harbor_suitability = 0.85 }
 velhad_source = { topography = hills vegetation = woods climate = subpolar raw_material = goods_gold }
 lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = subpolar raw_material = silver }
-targo_cost = { topography = flatland vegetation = woods climate = subpolar raw_material = silver }
+targo_cost = { topography = flatland vegetation = woods climate = subpolar raw_material = iron }
 yspaden_bay = { topography = coastal_ocean climate = continental }
 hengfors_sea = { topography = ocean climate = continental }
 buina_bay = { topography = coastal_ocean climate = continental }
