@@ -64,7 +64,7 @@ Temeria's founding dynasty ends with Boussy in the 1280s, after the campaign.
 
 | Person | Relations | Tag and confidence |
 |---|---|---|
-| **Sambuk** | Legendary founder, 760s | `[fan]`, Low |
+| **Sambuk** | Legendary ancestor: founder of Redania and of Novigrad; one of the first humans who arrived on four ships; one of the three legendary first human rulers, with Desmond and Kerbin (owner research, Dec 2026; very little is known). **Decided:** a legendary ancestor, not a ruler in 1000; the Redanian dynasty may be named after him `[mod]` | `[fan]`, Low |
 | **Abrad the Old Oak** | First proper king; silver eagle emblem | `[fan]`, Low |
 | **Radovid I the Great** | Unifier; his brother Troyden founds a side branch | `[fan]`, Low |
 | **Vestibor the Proud** | Moves the court to Tretogor after Temeria takes Novigrad in the Seven Years' War | `[fan]`, Low |
@@ -197,7 +197,7 @@ For filling the game with advisors, commanders and event actors. Dates are rare 
 | **Iorveth** | Scoia'tael commander | Allied with Saskia at Vergen | `[games]` |
 | **Yaevinn** | Scoia'tael cell leader near Vizima | | `[games]` |
 | **Yarpen Zigrin**, **Zoltan Chivay** | Dwarf mercenaries | Zoltan fights at Brenna | `[books]`, `[games]` |
-| **Brouver Hoog** | Leader of Mahakam's conservatives | Sends dwarves north | `[games]` |
+| **Brouver Hoog** | Leader of Mahakam's conservatives | Sends dwarves north. **Decided:** he rules Mahakam at the 1000 start (owner research, Dec 2026) `[mod]` | `[games]` |
 | **Percival Schuttenbach** | Gnome jeweller | | `[books]` |
 
 ### 4.6 Skellige

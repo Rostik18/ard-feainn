@@ -62,3 +62,9 @@ Ownership is by province; the only location-level split is Skellige.
   the ruler of Nilfgaard follows the Great Sun). Real names come with doc 04.
 - Not placed: far East and South (Zerrikania, Ofir, Zangvebar), per doc 02.
 - `af_seven_years_war.txt` now uses `location:novigrad_loc`.
+
+## Lore notes from the owner (28 Dec 2026)
+
+- **Mahakam (MAH):** ruled by **Brouver Hoog** at the start; the capital is `brouver_hoog_castle_loc`. The ruler character should be Brouver Hoog (dwarf culture, Dwarven faith).
+- **Redania (RDN):** the founder **Sambuk** is a legendary ancestor, not the ruler in 1000. The dynasty can carry his name. Desmond and Kerbin are the other two legendary first human rulers; their realms are not yet identified.
+- Both notes are also in doc 04, sections 2.4 and 4.
