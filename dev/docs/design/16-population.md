@@ -53,7 +53,7 @@ Pop types: countryside 1.2% nobles, 0.8% clergy, rest peasants. Cities (5k and m
 | yelena | 287 | | |
 | geso | 239 | | |
 
-Largest locations: Nilfgaard 37k, Novigrad 15k, Vizima 15k, Beauclair 17k, Cintra 14k, Tretogor, Cidaris, Lan Exeter, Vengerberg, Vicovaro (7-10k each). Typical countryside location: about 10k.
+Largest locations: Nilfgaard 37k, Beauclair 23k, Novigrad 15k, Vizima 15k, Tretogor 14k, Cintra 14k, Cidaris 10k (the hinterland adds to the base figures). Typical countryside location: about 10k.
 
 ## 5. Known weak spots
 
