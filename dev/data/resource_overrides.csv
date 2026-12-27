@@ -13,7 +13,7 @@ Pont_Vanis,salt,Port Vanis salt market
 mahakam_mountains_01,iron,Mahakam iron and steel
 mahakam_mountains_loc_02,goods_gold,Mahakam gold (the game needs some gold for coinage)
 carbon_south_west_loc,coal,Mount Carbon coal
-carreras_eysenlaan_pass_loc,stone,Mahakam pass
+carreras_eysenlaan_pass_loc,iron,Mahakam pass: iron of the dwarven mountains
 toussaint_vineyards,wine,Toussaint wine
 beauclair,wine,Toussaint capital
 corvo,wine,Toussaint
@@ -26,3 +26,11 @@ thanedd_island,stone,Thanedd Island
 sodden_steppe_loc,wine,Sodden vineyards
 sodden_steppe,livestock,Sodden steppe is grassland
 lete_mountains_loc,goods_gold,Velda Valley mountain; keeps the gold the generator placed (coinage)
+coppertown,copper,Redania: Coppertown is named for its copper
+new_forge,iron,Geso: New Forge ironworks
+hengfors,iron,Hengfors: mining town of the League
+temple_of_melitele,medicaments,Temple of Melitele: herbs and healing
+white_orchard,fruit,White Orchard
+dan_blathanna,fruit,Dol Blathanna: elven orchards and meadows
+zerrikania_desert_pass_loc,incense,Zerrikania: spices and incense of the desert
+kaer_trolde,fish,Skellige: Kaer Trolde fishing

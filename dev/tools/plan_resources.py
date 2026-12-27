@@ -87,12 +87,15 @@ counter = collections.defaultdict(int)
 for (area, prov), locs in sorted(byprov.items()):
     p = dict(prof.get('_default', {}))
     p.update(prof.get(area, {})); p.update(prof.get(prov, {}))
-    for n in locs:
+    ore, every = p.get('ore'), p.get('ore_every', 3)
+    for idx, n in enumerate(locs):
         t = tpl[n]; cls = terrain(t); co = n in coastal
         pool = p.get('coast') if (co and cls in ('flat', 'hill', 'wood') and p.get('coast')) else p.get(cls) or p.get('flat') or ['wheat']
         k = (area, prov, 'coast' if pool is p.get('coast') else cls)
         g = pool[counter[k] % len(pool)]; counter[k] += 1
         reason = 'rule:%s%s' % (cls, '+coast' if pool is p.get('coast') else '')
+        if ore and idx % every == every - 1:   # mountain province: every Nth location is a mine
+            g = ore[(idx // every) % len(ore)]; reason = 'rule:ore'
         if n in over: g, reason = over[n][0], 'override:' + over[n][1]
         rows.append(dict(location=n, area=area, province=prov, topography=t.get('topography'),
                          vegetation=t.get('vegetation'), coastal='y' if co else '',

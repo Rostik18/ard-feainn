@@ -1,6 +1,6 @@
 # 14. Resource placement
 
-Status: first draft (Dec 2026). A plan only: **nothing here has been applied to `location_templates.txt` yet.**
+Status: applied to `location_templates.txt` on 2026-12-27 (445 locations) with `apply_resources.py`. Lore sites come first; the terrain plan (doc 15) is mostly flat, so mountain provinces use the `ore` rule (every Nth location of a mountain province is a mine, see `resource_profiles.json`).
 Tags: `[books]`, `[games]`, `[fan]`, `[map]`, `[mod]`. Confidence: High / Medium / Low.
 
 Related: [13-resources-goods.md](13-resources-goods.md) (which goods exist and why),
