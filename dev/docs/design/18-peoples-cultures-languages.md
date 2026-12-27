@@ -1,7 +1,7 @@
 # 18. Peoples, cultures, languages and religions: population model for 1000
 
 Status: draft for owner review (Dec 2026). Extends doc 05 (concepts) with numbers; totals come from doc 16
-(about 5.28 million people). Data: `dev/data/culture_plan.csv`; generator: `dev/tools/plan_cultures.py`.
+(about 3.0 million (reduced from 5.28M by owner decision, 28 Dec 2026) people). Data: `dev/data/culture_plan.csv`; generator: `dev/tools/plan_cultures.py`.
 
 ## 0. The honest base line
 
@@ -34,46 +34,46 @@ Not modelled in phase 1 (no land on the map): Aen Elle (left through the Sphere)
 Zangvebari, sirens, nereids, bruxae and other monsters.
 Non-humans are **16.5%** in total (about one in six). Owner decision (27 Dec 2026): at 1000 the Landings are only
 ~240 years old, so native peoples are much more numerous than in the late period, humans are fewer and
-some lands are still thinly settled (Velda valley population halved to 184k). Persecution starts only in the
+some lands are still thinly settled (Velda valley population halved). Persecution starts only in the
 13th century `[fan]`. Elves are 15 to 18% in Aedirn, Kaedwen, Nilfgaard and Toussaint (Nilfgaard's own roots
 are partly Black Seidhe `[fan]`).
 
 ## 2. Cultures: size and homeland
 
-Population in thousands at 1000 (sum 5,278k). Share = percent of mod total.
+Population in thousands at 1000 (sum 2,998k). Share = percent of mod total.
 
 | Culture | Pop (k) | % | Homeland | Confidence |
 |---|---|---|---|---|
-| aen_seidhe | 547 | 10.4 | everywhere; 86% of Dol Blathanna, 15 to 18% of Aedirn, Kaedwen, Nilfgaard and Toussaint | Medium |
-| temerian | 492 | 9.3 | maribor, vizima, carcano | Medium |
-| nilfgaardian | 463 | 8.8 | winneburg, lower_alba, rowan | Medium |
-| redanian | 383 | 7.3 | knotgrass, tretogor, gelibol | Medium (includes Novigrad) |
-| cintran | 365 | 6.9 | riverdell, cintra, armush | Low |
-| toussaintois | 361 | 6.8 | glevitzingen, beauclair, fiery_mountains_foothills | Low |
-| gesoan | 219 | 4.1 | glyswen, amarillo, sarda | Low |
-| gemmeran | 217 | 4.1 | gemmera, baccala | Low |
-| metinnese | 211 | 4.0 | north_metinna, south_metinna, thurn | Low |
-| vicovaran | 206 | 3.9 | vicovaro, baccala, winneburg | Low |
-| etolian | 196 | 3.7 | etolia, baccala | Low |
-| aedirnian | 177 | 3.3 | vengerberg, upper_aedirn, asheberg | Low |
-| ymlacian | 157 | 3.0 | ymlac | Low |
-| kaedweni | 153 | 2.9 | beaches_fields, gwenllech_lixela, shaerrawedd | Low |
-| veldan | 134 | 2.5 | lete, salm, claremont | Low |
-| halfling | 120 | 2.3 | towns and farms everywhere | Low |
-| dwarf | 114 | 2.2 | Mahakam, craftsmen in cities | Medium |
-| lyrian | 91 | 1.7 | lyria, rivia, sodden | Low |
-| gnome | 83 | 1.6 | Mahakam, Tir Tochair, cities | Low |
-| verdenese | 82 | 1.5 | verden, bremervoord, kerack | Low |
-| nazairi | 79 | 1.5 | nazair, tergano | Low |
-| magturgan | 78 | 1.5 | mag_turga, sudduth, tergano | Low |
-| kovirian | 73 | 1.4 | lan_exeter, narok, poviss | Low |
-| caingornese | 69 | 1.3 | creyden, caingorn, yamurlak | Low |
-| maechtish | 69 | 1.3 | thurn, maecht, jealousy | Low |
-| cidarian | 58 | 1.1 | cidaris, verden, kerack | Low |
-| ebbingian | 28 | 0.5 | ebbing | Low |
-| velenese | 26 | 0.5 | velen | Low |
-| skelliger | 25 | 0.5 | east_skellige, verden, west_skellige | High on identity, Low on numbers |
-| dryad | 5 | 0.1 | Brokilon | High |
+| aen_seidhe | 311 | 10.4 | everywhere; 86% of Dol Blathanna, 15 to 18% of Aedirn, Kaedwen, Nilfgaard and Toussaint | Medium |
+| temerian | 279 | 9.3 | maribor, vizima, carcano | Medium |
+| nilfgaardian | 263 | 8.8 | winneburg, lower_alba, rowan | Medium |
+| redanian | 217 | 7.3 | knotgrass, tretogor, gelibol | Medium (includes Novigrad) |
+| cintran | 207 | 6.9 | riverdell, cintra, armush | Low |
+| toussaintois | 205 | 6.8 | glevitzingen, beauclair, fiery_mountains_foothills | Low |
+| gesoan | 124 | 4.1 | glyswen, amarillo, sarda | Low |
+| gemmeran | 123 | 4.1 | gemmera, baccala | Low |
+| metinnese | 120 | 4.0 | north_metinna, south_metinna, thurn | Low |
+| vicovaran | 117 | 3.9 | vicovaro, baccala, winneburg | Low |
+| etolian | 111 | 3.7 | etolia, baccala | Low |
+| aedirnian | 100 | 3.3 | vengerberg, upper_aedirn, asheberg | Low |
+| ymlacian | 89 | 3.0 | ymlac | Low |
+| kaedweni | 87 | 2.9 | beaches_fields, gwenllech_lixela, shaerrawedd | Low |
+| veldan | 76 | 2.5 | lete, salm, claremont | Low |
+| halfling | 68 | 2.3 | towns and farms everywhere | Low |
+| dwarf | 64 | 2.2 | Mahakam, craftsmen in cities | Medium |
+| lyrian | 52 | 1.7 | lyria, rivia, sodden | Low |
+| gnome | 47 | 1.6 | Mahakam, Tir Tochair, cities | Low |
+| verdenese | 46 | 1.5 | verden, bremervoord, kerack | Low |
+| nazairi | 45 | 1.5 | nazair, tergano | Low |
+| magturgan | 44 | 1.5 | mag_turga, sudduth, tergano | Low |
+| kovirian | 41 | 1.4 | lan_exeter, narok, poviss | Low |
+| caingornese | 39 | 1.3 | creyden, caingorn, yamurlak | Low |
+| maechtish | 39 | 1.3 | thurn, maecht, jealousy | Low |
+| cidarian | 33 | 1.1 | cidaris, verden, kerack | Low |
+| ebbingian | 16 | 0.5 | ebbing | Low |
+| velenese | 15 | 0.5 | velen | Low |
+| skelliger | 14 | 0.5 | east_skellige, verden, west_skellige | High on identity, Low on numbers |
+| dryad | 3 | 0.1 | Brokilon | High |
 
 Notes:
 - Novigradian was dropped (owner: same people as the northern kingdoms); Novigrad is Redanian.
@@ -89,21 +89,21 @@ Notes:
 
 | Area | Pop (k) | Dominant cultures |
 |---|---|---|
-| nilfgaard_area | 771 | nilfgaardian 57%, ymlacian 20%, aen_seidhe 16% |
-| etolian_plain_area | 758 | gemmeran 29%, vicovaran 26%, etolian 26% |
-| temeria_area | 607 | temerian 80%, aen_seidhe 5%, velenese 4% |
-| gorgon_area | 511 | toussaintois 71%, aen_seidhe 15%, dwarf 4% |
-| redania_area | 427 | redanian 85%, aen_seidhe 7%, dwarf 2% |
-| cintra_area | 407 | cintran 85%, lyrian 6%, aen_seidhe 6% |
-| aedirn_area | 316 | aedirnian 56%, lyrian 21%, aen_seidhe 18% |
-| yelena_area | 296 | metinnese 33%, nazairi 27%, magturgan 26% |
-| geso_area | 247 | gesoan 89%, aen_seidhe 8%, halfling 2% |
-| maecht_area | 205 | metinnese 55%, maechtish 34%, aen_seidhe 7% |
-| kaedwen_area | 191 | kaedweni 79%, aen_seidhe 15%, dwarf 3% |
-| coast_kingdoms_area | 189 | verdenese 43%, cidarian 30%, skelliger 13% |
-| velda_valley_area | 184 | veldan 73%, ebbingian 15%, aen_seidhe 8% |
-| hengfors_league_area | 84 | caingornese 82%, aen_seidhe 8%, kovirian 4% |
-| kovir_area | 84 | kovirian 83%, aen_seidhe 10%, dwarf 3% |
+| nilfgaard_area | 438 | nilfgaardian 57%, ymlacian 20%, aen_seidhe 16% |
+| etolian_plain_area | 431 | gemmeran 29%, vicovaran 26%, etolian 26% |
+| temeria_area | 345 | temerian 80%, aen_seidhe 5%, velenese 4% |
+| gorgon_area | 290 | toussaintois 71%, aen_seidhe 15%, dwarf 4% |
+| redania_area | 243 | redanian 85%, aen_seidhe 7%, dwarf 2% |
+| cintra_area | 231 | cintran 85%, lyrian 6%, aen_seidhe 6% |
+| aedirn_area | 179 | aedirnian 56%, lyrian 21%, aen_seidhe 18% |
+| yelena_area | 168 | metinnese 33%, nazairi 27%, magturgan 26% |
+| geso_area | 141 | gesoan 88%, aen_seidhe 8%, halfling 2% |
+| maecht_area | 116 | metinnese 55%, maechtish 34%, aen_seidhe 7% |
+| kaedwen_area | 108 | kaedweni 79%, aen_seidhe 15%, dwarf 3% |
+| coast_kingdoms_area | 108 | verdenese 43%, cidarian 31%, skelliger 13% |
+| velda_valley_area | 105 | veldan 73%, ebbingian 15%, aen_seidhe 8% |
+| hengfors_league_area | 48 | caingornese 82%, aen_seidhe 8%, kovirian 4% |
+| kovir_area | 48 | kovirian 83%, aen_seidhe 10%, dwarf 3% |
 
 The South has more people than the North because the mod map places the dense, warm Alba and Etolian plains in
 the south, as in doc 16.
@@ -133,14 +133,14 @@ Result for the whole map:
 
 | Religion | Followers (k) | % |
 |---|---|---|
-| melitele | 2092 | 39.6 |
-| folk | 1567 | 29.7 |
-| elder | 520 | 9.9 |
-| kreve | 473 | 9.0 |
-| great_sun | 264 | 5.0 |
-| dwarven | 197 | 3.7 |
-| freya | 161 | 3.1 |
-| brokilon | 5 | 0.1 |
+| melitele | 1188 | 39.6 |
+| folk | 890 | 29.7 |
+| elder | 295 | 9.9 |
+| kreve | 268 | 9.0 |
+| great_sun | 150 | 5.0 |
+| dwarven | 112 | 3.7 |
+| freya | 92 | 3.1 |
+| brokilon | 3 | 0.1 |
 
 Regional shape: Melitele is strongest in Temeria and Ellander (70% of Temerians); Kreve is strongest among
 Kaedweni, Redanian and Kovirian courts (35 to 40%); Freya in Skellige (90%), Cidaris (40%) and Caingorn (35%);
@@ -156,7 +156,11 @@ the Great Sun is concentrated at 15 to 25% in Nilfgaard and Ymlac.
 - Year-1000 balance: more native peoples (elves 10.4%), fewer humans.
 - Still open: slaves in Nilfgaard come later as a pop-type rule (doc 16).
 
-## 7. Next step if approved
+## 7. Applied to the mod (28 Dec 2026)
+
+`dev/tools/apply_cultures.py --write` generated: `af_cultures.txt` (29 cultures), culture groups, languages (added Metinnese, Skellige jargon, Dwarven, Hen Llinge dialect), six new religions, localization, `06_pops.txt` (each location split by culture and faith) and the default culture/religion in `location_templates.txt`. Total population is now about 3.0 million (`POP_SCALE` in `plan_population.py`). Language dialects are shared inside each group for now.
+
+## 7b. Earlier note (done)
 
 Write the cultures into `af_cultures.txt` and languages into `af_languages.txt`, and replace
 `custom_culture`/`catholic` in `06_pops.txt` with the dominant culture and religion per location

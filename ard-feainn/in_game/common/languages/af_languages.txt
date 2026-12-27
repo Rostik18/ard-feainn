@@ -16,6 +16,20 @@ elder_speech_language = {
 	descendant_suffix = "descendant_suffix_swedish_male"
 
 	dialects = {
+		hen_llinge_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_nil_dynasty
+			}
+			lowborn = {
+				Aelirenn Eithne Filavandrel Francesca Iorveth
+			}
+		}
 		nilfgaardian_dialect = {
 			male_names = {
 				name_birger name_eric name_magnus name_albert name_arnold name_charles
@@ -62,6 +76,108 @@ common_speech_language = {
 			}
 			lowborn = {
 				Boruta Dorn Kestrel Ravik Velen
+			}
+		}
+	}
+}
+
+metinnese_language = {
+	color = rgb { 190 190 80 }
+
+	family = uralic_language_family
+
+	male_names = {
+		name_birger name_eric name_magnus name_albert name_arnold name_charles
+	}
+	female_names = {
+		name_catherine name_christine
+	}
+	patronym_suffix_son = "patronym_suffix_swedish_son"
+	patronym_suffix_daughter = "patronym_suffix_swedish_daughter"
+	location_prefix = "location_prefix_swedish"
+	descendant_suffix = "descendant_suffix_swedish_male"
+
+	dialects = {
+		metinnese_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_swe_dynasty
+			}
+			lowborn = {
+				Bran Dag Heymar Ragnar Svala
+			}
+		}
+	}
+}
+
+skellige_language = {
+	color = rgb { 50 100 150 }
+
+	family = celtic_language_family
+
+	male_names = {
+		name_birger name_eric name_magnus name_albert name_arnold name_charles
+	}
+	female_names = {
+		name_catherine name_christine
+	}
+	patronym_suffix_son = "patronym_suffix_swedish_son"
+	patronym_suffix_daughter = "patronym_suffix_swedish_daughter"
+	location_prefix = "location_prefix_swedish"
+	descendant_suffix = "descendant_suffix_swedish_male"
+
+	dialects = {
+		skellige_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_swe_dynasty
+			}
+			lowborn = {
+				Bran Dag Heymar Ragnar Svala
+			}
+		}
+	}
+}
+
+dwarven_language = {
+	color = rgb { 140 100 70 }
+
+	family = germanic_language_family
+
+	male_names = {
+		name_birger name_eric name_magnus name_albert name_arnold name_charles
+	}
+	female_names = {
+		name_catherine name_christine
+	}
+	patronym_suffix_son = "patronym_suffix_swedish_son"
+	patronym_suffix_daughter = "patronym_suffix_swedish_daughter"
+	location_prefix = "location_prefix_swedish"
+	descendant_suffix = "descendant_suffix_swedish_male"
+
+	dialects = {
+		dwarven_dialect = {
+			male_names = {
+				name_birger name_eric name_magnus name_albert name_arnold name_charles
+			}
+			female_names = {
+				name_catherine name_christine
+			}
+			dynasty_names = {
+				af_swe_dynasty
+			}
+			lowborn = {
+				Bran Dag Heymar Ragnar Svala
 			}
 		}
 	}

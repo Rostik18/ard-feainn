@@ -47,3 +47,99 @@ eternal_fire_religion = {
 
 	tags = { folk_european_gfx }
 }
+
+kreve_religion = {
+	color = rgb { 90 130 220 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+folk_gods_religion = {
+	color = rgb { 160 140 100 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+freya_religion = {
+	color = rgb { 80 150 200 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+elder_religion = {
+	color = rgb { 120 210 150 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+dwarven_religion = {
+	color = rgb { 170 110 60 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}
+
+brokilon_religion = {
+	color = rgb { 40 140 60 }
+	group = witcher_faith_group
+
+	religious_aspects = 1
+
+	definition_modifier = {
+		land_morale_modifier = 0.05
+	}
+
+	opinions = {
+	}
+
+	tags = { folk_european_gfx }
+}

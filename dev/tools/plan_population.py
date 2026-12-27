@@ -14,6 +14,7 @@ Image.MAX_IMAGE_PIXELS = None
 
 MD = 'ard-feainn/in_game/map_data/'
 RURAL_TARGET = 6000.0          # thousands of people in the countryside (all passable locations)
+POP_SCALE = 0.568              # owner decision 27 Dec 2026: total about 3.0 million (was 5.28M)
 SIZE_EXP = 0.7                 # sub-linear: very large steppe/forest locations are not proportionally fuller
 
 CLIMATE = {'mediterranean': 1.7, 'oceanic': 1.4, 'subtropical': 1.4, 'continental': 1.0,
@@ -96,6 +97,7 @@ def main():
         else:
             kind = 'rural'; tot = rural; b = 0
             nob = tot * 0.012; cl = tot * 0.008; pe = tot - nob - cl
+        tot, pe, b, nob, cl = (x * POP_SCALE for x in (tot, pe, b, nob, cl))
         out.append(dict(location=n, area=r['area'], province=r['province'], kind=kind,
                         terrain=f"{r['topography']}/{r['vegetation']}/{r['climate']}", px=px[n],
                         total=round(tot, 3), peasants=round(pe, 3), burghers=round(b, 3),

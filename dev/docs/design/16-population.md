@@ -76,3 +76,5 @@ Largest locations: Nilfgaard 37k, Beauclair 23k, Novigrad 15k, Vizima 15k, Treto
 - **Thanedd Island** and **Novigrad island**: tiny populations, so their goods stay small.
 - **Skellige**: little farming, so the countryside model must not push the islands to the farmland average; the poor-soil factor already applies, check after the terrain pass.
 - Dwarf communities (Coppertown, Mahakam, Gemmera forges) are a future culture/pop item.
+
+Note (28 Dec 2026): all totals above were scaled by POP_SCALE 0.568 to about 3.0M (owner decision).
