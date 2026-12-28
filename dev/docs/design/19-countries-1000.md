@@ -65,6 +65,6 @@ Ownership is by province; the only location-level split is Skellige.
 
 ## Lore notes from the owner (28 Dec 2026)
 
-- **Mahakam (MAH):** ruled by **Brouver Hoog** at the start; the capital is `brouver_hoog_castle_loc`. The ruler character should be Brouver Hoog (dwarf culture, Dwarven faith).
+- **Mahakam (MAH):** the capital is `brouver_hoog_castle_loc` (Mount Carbon). Brouver Hoog is the canonical Elder, but the sources make him about 130 years old in 1000 and Elder only from about 1068 (doc 04, section 2.7). The owner must pick: unnamed earlier Elder in 1000 plus an event in 1068 (recommended), or Hoog already Elder.
 - **Redania (RDN):** the founder **Sambuk** is a legendary ancestor, not the ruler in 1000. The dynasty can carry his name. Desmond and Kerbin are the other two legendary first human rulers; their realms are not yet identified.
 - Both notes are also in doc 04, sections 2.4 and 4.

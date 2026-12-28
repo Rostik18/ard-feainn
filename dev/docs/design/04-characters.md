@@ -197,7 +197,7 @@ For filling the game with advisors, commanders and event actors. Dates are rare 
 | **Iorveth** | Scoia'tael commander | Allied with Saskia at Vergen | `[games]` |
 | **Yaevinn** | Scoia'tael cell leader near Vizima | | `[games]` |
 | **Yarpen Zigrin**, **Zoltan Chivay** | Dwarf mercenaries | Zoltan fights at Brenna | `[books]`, `[games]` |
-| **Brouver Hoog** | Leader of Mahakam's conservatives | Sends dwarves north. **Decided:** he rules Mahakam at the 1000 start (owner research, Dec 2026) `[mod]` | `[games]` |
+| **Brouver Hoog** | Elder of Mahakam; see section 2.7 for the full dossier and the 1000 timing problem | Sends dwarves north | `[games]` |
 | **Percival Schuttenbach** | Gnome jeweller | | `[books]` |
 
 ### 4.6 Skellige
@@ -304,3 +304,37 @@ From the EU5 setup wiki (Verified, but marked as pre-release): the character dat
 - [The Scoia'tael: history, ideology, leaders, ConsolePulse](https://consolepulse.com/multiplatform/the-witcher/guides/the-scoiatael-history-ideology-leaders-explained)
 - [Northern War II, The Witcher wiki](https://witcher.fandom.com/wiki/Northern_War_II)
 - [Menno Coehoorn, Witcher games wiki](https://witcher-games.fandom.com/wiki/Menno_Coehoorn)
+
+### 2.7 Brouver Hoog, Elder of Mahakam (researched 28 Dec 2026)
+
+Facts (all `[games]`, from *Thronebreaker: The Witcher Tales*, set shortly before Witcher 2, about 1268 to 1270; Medium confidence, there is almost nothing in the books):
+
+| Fact | Detail | Source |
+|---|---|---|
+| Role | Elder of Mahakam and of the dwarven clans; de facto head of state, residing at Mount Carbon (the capital). De iure Mahakam is a fief of the Temerian king | [Witcher Wiki: Mahakam](https://witcher-games.fandom.com/wiki/Mahakam) |
+| Age | "Nearly 400 years old" in the 1260s, so born about 870 | [Gwent/Thronebreaker character page](https://www.playgwent.com/en/news/23390/meet-the-characters-of-thronebreaker-the-witcher-tales) |
+| Tenure | "Over the past two centuries he has helped Mahakam survive and prosper", so Elder since about 1060 to 1070 | same |
+| Character | Obsessed with tradition and old dwarven customs; suspicious to the point of paranoia; dislikes outsiders and dwarves who adopt foreign fashions (human dress and customs); changes his mind often; his quirks tend to become law; refuses to leave the underground cities; Zoltan Chivay dislikes him. Described as neither a bad ruler nor a bad man | same; [VGR](https://vgr.com/?p=25164) |
+| Policy | Cautious, conservative: keeps dwarves out of wars with humans they would lose, and made Mahakam an economic powerhouse (the main exporter of iron and steel) | same |
+| Leverage | Mahakam can stop iron and steel shipments and flood the mines if Temeria interferes | Witcher Wiki: Mahakam |
+| Plot | In Thronebreaker he is hard to win as an ally for Queen Meve but valuable; he fights beside Meve at the Battle of Langbridge | VGR, [Gamepressure](https://www.gamepressure.com/thronebreaker-the-witcher-tales/mahakam/z2b8e3) |
+| Clan | **Not stated anywhere I could read**; "Clan Hoog" is only an inference from his surname `[mod]`, Low |  |
+
+**Timing problem (lore beats convenience).** The owner's rule is that Brouver Hoog rules Mahakam in 1000, but the sources put him
+at about 130 years of age then and Elder only from about 1060 to 1070. Options for the 1000 start:
+
+1. **Recommended:** at 1000 Mahakam is ruled by an unnamed earlier Elder (placeholder `[mod]`, Hoog's predecessor).
+   Brouver Hoog (born 870, age 130) is a character at court and becomes Elder around 1068 through a scripted event.
+   This respects canon and gives the player a future event.
+2. Brouver Hoog is already Elder in 1000 (an owner liberty, 70 years too early). Simpler, but breaks the "two centuries" statement.
+3. He is Elder and the dwarves are simply longer lived (nothing in canon supports it).
+
+Design requirements for the mod (whichever option is chosen):
+- Dwarf lifespan: rulers must be able to live 350 to 400 years. Needs a check in EU5 (character death age is probably global, so a dwarf-culture or trait rule may be needed: unverified).
+- Ruler traits for Mahakam: traditionalist, paranoid, xenophobic (policy: no immigration, tradition over innovation: set `traditionalist_vs_innovative`, `outward_vs_inward` strongly inward, closed borders).
+- Government: clan society ruled by an Elder, so not a plain monarchy: reforms or laws with clan privileges, an estate parliament of clans.
+- Foreign policy: neutral, with diplomatic flavour against joining wars with humans; Temeria as nominal liege (de iure fief) but free in practice; the vassal or tributary status is to be decided (doc 19, MAH tag).
+- Economy: iron and steel exporter, leverage events ("stop the iron", "flood the mines" as a Mahakam decision).
+- Events: Elder succession around 1068 (Hoog); later Zoltan Chivay's generation and the Scoia'tael (1260s) outside the 1000 to 1272 window's start.
+- Character data: `af_mah_ruler` stays a placeholder until the owner picks an option; a separate `af_brouver_hoog` character (birth 870, culture dwarf, faith dwarven) is added once decided.
+
