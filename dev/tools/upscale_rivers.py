@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Upscale rivers.png (palette image, indices 0..15 rivers, 254 land, 255 sea) to a larger size.
+"""Upscale rivers.png (palette image: indices 0..15 rivers, 255 land without river, 254 sea) to a larger size.
 
 The engine wants 1-pixel rivers where every pixel has at most 2 orthogonal neighbours (junction pixels may have 3).
 So the river is traced as a graph of 4-connected pixels, every edge is redrawn as a straight orthogonal run between
@@ -15,7 +15,7 @@ TH = int(sys.argv[4]) if len(sys.argv) > 4 else 8192
 im = Image.open(src); pal = im.getpalette(); r = np.array(im); H, W = r.shape
 sx, sy = TW / W, TH / H
 ys = np.arange(TH) * H // TH; xs = np.arange(TW) * W // TW
-big = r[ys][:, xs].copy(); big[big < 250] = 254
+big = r[ys][:, xs].copy(); big[big < 250] = 255
 yy, xx = np.nonzero(r < 250)
 pts = {(int(x), int(y)): int(r[y, x]) for y, x in zip(yy, xx)}
 C = lambda x, y: (min(int((x + .5) * sx), TW - 1), min(int((y + .5) * sy), TH - 1))

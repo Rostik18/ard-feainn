@@ -28,8 +28,8 @@ print('locations', W, H, '->', up.shape[1], up.shape[0])
 sx, sy = TW / W, TH / H
 # rivers: palette image; indices 0..15 are rivers, 254 land and 255 sea are background
 rv = Image.open(f'{md}/rivers.png'); pal = rv.getpalette(); r = np.array(rv)
-big = r[ys][:, xs].copy()          # background (254 land, 255 sea) by nearest neighbour
-big[big < 250] = 254               # river pixels are redrawn below
+big = r[ys][:, xs].copy()          # background (255 land, 254 sea) by nearest neighbour
+big[big < 250] = 255               # river pixels are redrawn below
 def line(x0, y0, x1, y1, v):
     n = max(abs(x1 - x0), abs(y1 - y0), 1)
     t = np.linspace(0, 1, n + 1)
