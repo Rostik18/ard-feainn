@@ -2,11 +2,11 @@
 	color = rgb { 40 40 40 }
 	color2 = rgb { 110 27 27 }
 }
-PIR = {
+PIR1 = {
 	color = rgb { 116 143 139 }
 	color2 = rgb { 110 27 27 }
 }
-MER = {
+MER1 = {
 	color = rgb { 72 85 83 }
 	color2 = rgb { 110 27 27 }
 }

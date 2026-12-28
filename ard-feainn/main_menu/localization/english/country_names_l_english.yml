@@ -1,9 +1,9 @@
 ﻿l_english:
  DUMMY: "[country|e]"
  DUMMY_ADJ: "[country|e]"
- PIR: "Pirates"
+ PIR1: "Pirates"
  PIR_ADJ: "Pirate"
- MER: "Mercenaries"
+ MER1: "Mercenaries"
  MER_ADJ: "Mercenary"
  THE_FUGGERS_THE: "$common_string_prefix_article$"
  THE_FUGGERS: "Fuggers"

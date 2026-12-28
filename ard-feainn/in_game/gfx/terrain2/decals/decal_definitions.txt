@@ -35,30 +35,3 @@
     additional_textures = {
     }
 }
-{
-    name = pmg_terrain_2_1
-    layer_textures = {
-        heightmap = "pmg_terrain_2_1_height.info"
-        materials = "pmg_terrain_2_1_materials.info"
-    }
-    additional_textures = {
-    }
-}
-{
-    name = pmg_terrain_3_1
-    layer_textures = {
-        heightmap = "pmg_terrain_3_1_height.info"
-        materials = "pmg_terrain_3_1_materials.info"
-    }
-    additional_textures = {
-    }
-}
-{
-    name = pmg_terrain_4_1
-    layer_textures = {
-        heightmap = "pmg_terrain_4_1_height.info"
-        materials = "pmg_terrain_4_1_materials.info"
-    }
-    additional_textures = {
-    }
-}

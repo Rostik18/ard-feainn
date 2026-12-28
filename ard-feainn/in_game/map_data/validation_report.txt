@@ -1,0 +1,17 @@
+EU5 boot checklist: PASS
+Land locations: 454 (need >= 256)
+Provinces: 88 (need >= 5)
+Sea locations: 324 (need >= 1)
+Ports: 79 (need >= 1)
+Undefined colors: 0 (need 0)
+Warning: modded tag(s) TOU, TIR, MAE, MET, MGT, BRU, MAH, CIN, VRD, BRK, KRK, DRU, TOR, DIM replace the game's own country of that tag.
+Graphics: 38 flags (0 from images), 0 cultures with their own graphics, 0 graphics groups, 0 army pictures, 0 asset files copied.
+Custom map: vanilla's start setup (characters, dynasties, wars, diplomacy, buildings, roads, armies…), the game's countries (only tags the map uses are kept), holy sites, formable countries, scripted geography, area preferences, expeditions, institution birth places, map locators and tutorial scenarios (game and DLC) were replaced (111 files), since they name places and countries that are not on this map.
+Markets: 3 market centre(s), about one per 150 land locations (winnerburg, north_metinna_mountains_loc_02, salm).
+Towns: 3 town(s) and 0 cities (country capitals and market centres).
+Warning: no countries are placed, so the game starts with no country to play. Paint owners under Countries.
+Vanilla events, missions and situations that name Earth's places are still loaded; after a test start, use Check EU5 log to see what the game reports.
+Map objects: city, unit, battle, effect and dock positions written for this map's locations.
+Vegetation: 12,736,864 trees, grass and rocks placed by each location's vegetation and climate (485 MB); vanilla's Earth lake surfaces removed.
+Water: sea colour (light shallows by the coast, darker out to sea), shore foam and currents drawn from this map's coasts, replacing Earth's.
+replace_paths (test): metadata.json tells the game to skip vanilla's in_game/gfx/map/locators_override and common/holy_sites (one written with in_game/, one without). After a run, "Check EU5 log" says which way the game honours.

@@ -1,646 +1,863 @@
+﻿greate_sea_wastland_01 = { topography = ocean climate = continental }
 sea_0001 = { topography = ocean climate = arctic }
-sea_0002 = { topography = coastal_ocean climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
+sea_0002 = { topography = coastal_ocean climate = arctic }
+poviss_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+proviss_dm = { topography = mountain_wasteland vegetation = sparse climate = arctic }
+kovir_greate_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+North_Kovir_dragon_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+malleore_north_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+barefield_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+kaedwen_west_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+kaedwen_north_east_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+kaer_morhem_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+big_unimplemented_loc = { topography = flatland_wasteland vegetation = sparse climate = tropical }
+Western_Mountain_Range = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 sea_0004 = { topography = coastal_ocean climate = arctic }
-kaedwen_dragon_foothills_mountains_loc_01 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = copper }
 kaedwen_dragon_foothills_mountains_loc_02 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = fur }
-kaedwen_dragon_foothills_plateau_loc = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = iron }
-kaedwen_dragon_foothills_barrens_loc_01 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = fur }
-wasteland_0007 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-sea_0005 = { topography = coastal_ocean climate = arctic }
-kaedwen_dragon_foothills_barrens_loc_02 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = iron }
-kaer_morhen = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = wild_game }
+velhad_source = { topography = hills vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = goods_gold }
+kaedwen_dragon_foothills_mountains_loc_01 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = copper }
+aedd_gynvael = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = wheat }
+creyden_flat = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = fur }
+Creigiau = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = lumber }
+toina_source = { topography = hills vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = dimeritium }
+Creyden_forest = { topography = flatland vegetation = forest climate = continental religion = catholic culture = custom_culture raw_material = fur }
+Chiava_flat = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = wool }
+malleore_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 kaedwen_dragon_foothills_barrens_loc_03 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = wild_game }
+kaedwen_dragon_foothills_plateau_loc = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = iron }
+velhad_valley = { topography = flatland vegetation = grasslands climate = subpolar religion = catholic culture = custom_culture raw_material = goods_gold }
+Velhad_north = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = goods_gold }
+wasteland_0007 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
+lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = silver }
+Kovir_Mountain_Range = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
+sea_0005 = { topography = coastal_ocean climate = arctic }
+lan_exeter_mines_loc_01 = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = tin }
+lan_exeter_mines_loc_03 = { topography = flatland vegetation = grasslands climate = subpolar religion = catholic culture = custom_culture raw_material = lead }
+Malleore_forest = { topography = flatland vegetation = forest climate = subpolar religion = catholic culture = custom_culture raw_material = lumber }
+kestrel_three_peaks = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+Greate_kestrel = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
+kaedwen_dragon_foothills_barrens_loc_02 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = iron }
+Exeter_field = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = silver }
+Tancarville = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
+kaer_morhen = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = wild_game }
+Rakverelin = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = amber }
+Malleore_town = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = lumber }
+aedd_neck = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = dimeritium }
 kaedwen_dragon_foothills_barrens_loc_04 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = stone }
+Creyden_town = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = stone }
+targo_cost = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = iron }
+shaerrawedd_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+lan_exeter = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = sand natural_harbor_suitability = 0.85 }
+proviss_flat = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = salt natural_harbor_suitability = 0.5 }
+Braa_flat = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = wool }
+Barefield_Town = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = wool }
+kaedwen_dragon_foothills_barrens_loc_01 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = fur }
 sea_0006 = { topography = coastal_ocean climate = arctic }
+barefield_mountains_shield = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 ard_carraigh_barrens_loc = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = fur }
+talgar = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+Malleore_Corridor = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = lumber }
 sea_0007 = { topography = coastal_ocean climate = arctic }
+Creyden_Brea_Bank = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
 gwenllech_lixela_barrens_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
-crinfrid = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = stone }
-daevon = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = iron }
+narok_mines_loc_01 = { topography = flatland vegetation = woods climate = cold_arid religion = catholic culture = custom_culture raw_material = copper }
 sea_0008 = { topography = ocean climate = arctic }
-sea_0009 = { topography = coastal_ocean climate = arctic }
-ard_carraigh = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = fur }
+Talgar_flat = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = sand natural_harbor_suitability = 0.5 }
+lan_exeter_east_field_loc = { topography = flatland vegetation = farmland climate = cold_arid religion = catholic culture = custom_culture raw_material = iron natural_harbor_suitability = 0.5 }
 wattweir = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = livestock }
-yamurlak_barrens_loc = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = fur }
-kaedwen_dragon_foothills_barrens_loc_05 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = millet }
-yspaden = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = fish natural_harbor_suitability = 0.5 }
-sea_0010 = { topography = coastal_ocean climate = arctic }
-sea_0011 = { topography = coastal_ocean climate = arctic }
-hengfors = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = fur }
-wasteland_0009 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+tridam = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = goods_gold natural_harbor_suitability = 0.5 }
+sea_0009 = { topography = coastal_ocean climate = arctic }
 gwenllech_lixela_barrens_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
 caingorn_plateau_loc = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = lumber }
+kaedwen_dragon_foothills_barrens_loc_05 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = millet }
+ard_carraigh = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = fur }
+crinfrid = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = stone }
+Barefield_corridor = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = lumber }
+ban_glean_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+sea_0010 = { topography = coastal_ocean climate = arctic }
+sea_0011 = { topography = coastal_ocean climate = arctic }
+daevon = { topography = flatland vegetation = sparse climate = subpolar religion = kreve_religion culture = kaedweni raw_material = iron }
+hengfors = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = fur }
+yspaden = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = fish natural_harbor_suitability = 0.5 }
+yamurlak_barrens_loc = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = fur }
+narok_flat = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = dimeritium natural_harbor_suitability = 0.5 }
+east_kestrel_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+yspaden_bay = { topography = coastal_ocean climate = continental }
+wasteland_0009 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+buina_valley = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 sea_0013 = { topography = coastal_ocean climate = arctic }
 beaches_fields_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
 sea_0015 = { topography = coastal_ocean climate = arctic }
-buina_valley = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-sea_0016 = { topography = ocean climate = continental }
-luton = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = salt natural_harbor_suitability = 0.5 }
-sea_0017 = { topography = coastal_ocean climate = arctic }
-sea_0019 = { topography = ocean climate = oceanic }
-sea_0021 = { topography = ocean climate = continental }
-sea_0022 = { topography = coastal_ocean climate = continental }
-esteken_manor = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-sea_0023 = { topography = coastal_ocean climate = continental }
-sea_0024 = { topography = coastal_ocean climate = continental }
-jamurlak = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = lumber }
-mirt = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
-sea_0025 = { topography = ocean climate = continental }
+Pont_Vanis = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = salt natural_harbor_suitability = 0.9 }
 gwenllech_lixela_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = wild_game }
+sea_0016 = { topography = ocean climate = continental }
+jamurlak = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = lumber }
+luton = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = salt natural_harbor_suitability = 0.5 }
+kovir_coast_3_bay_loc = { topography = coastal_ocean climate = continental }
+sea_0017 = { topography = coastal_ocean climate = arctic }
+narok_west_coast = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+sea_0019 = { topography = ocean climate = oceanic }
+mirt = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
+leyda = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
+blue_sea_1 = { topography = ocean climate = continental }
+sea_0021 = { topography = ocean climate = continental }
+ban_ard = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fur }
 gwenllech_lixela_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = livestock }
 blaviken = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = fish natural_harbor_suitability = 0.5 }
-leyda = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
+sea_0022 = { topography = coastal_ocean climate = continental }
+sea_0023 = { topography = coastal_ocean climate = continental }
+sea_0024 = { topography = coastal_ocean climate = continental }
+esteken_manor = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
+hengfors_sea = { topography = ocean climate = continental }
+pont_vanis_sea_loc_01 = { topography = coastal_ocean climate = continental }
+drakenborg_steppe_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
 sea_0027 = { topography = coastal_ocean climate = continental }
+buina_bay = { topography = coastal_ocean climate = continental }
+montecalvo = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = beeswax }
 sea_0028 = { topography = coastal_ocean climate = continental }
 gelibol = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
+pindal = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = stone }
+knotgrass_mountains_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = wheat natural_harbor_suitability = 0.5 }
 sea_0030 = { topography = coastal_ocean climate = continental }
 sea_0031 = { topography = coastal_ocean climate = continental }
-montecalvo = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = beeswax }
 sea_0032 = { topography = coastal_ocean climate = continental }
-shaerrawedd = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
 sea_0033 = { topography = coastal_ocean climate = continental }
-shaerrawedd_forest_loc = { topography = flatland_wasteland vegetation = forest climate = continental }
-shaerrawedd_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = iron }
-pindal = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = stone }
-sea_0034 = { topography = coastal_ocean climate = continental }
-drakenborg_steppe_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
-kovir_coast_3_bay_loc = { topography = coastal_ocean climate = continental }
 beeches = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
-sea_0035 = { topography = ocean climate = continental }
+shaerrawedd_forest_loc = { topography = flatland_wasteland vegetation = forest climate = continental }
+sea_0034 = { topography = coastal_ocean climate = continental }
+shaerrawedd = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
+shaerrawedd_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = iron }
+sea_0025 = { topography = ocean climate = continental }
 shaerrawedd_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = livestock }
-shaerrawedd_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
+sea_0035 = { topography = ocean climate = continental }
+baldhorn = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish natural_harbor_suitability = 0.5 }
+drakenborg_hills_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 est_haemlet = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = silver }
 sea_0036 = { topography = coastal_ocean climate = continental }
 sea_0037 = { topography = coastal_ocean climate = continental }
-sea_0039 = { topography = coastal_ocean climate = continental }
-drakenborg_hills_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-baldhorn = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish }
-knotgrass_mountains_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = wheat }
-beaches_fields_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
-sea_0040 = { topography = coastal_ocean climate = continental }
-drakenborg = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 beaches_fields_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = wild_game }
+drakenborg = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 ban_glean_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = wild_game }
+pont_vanis_sea_1 = { topography = ocean climate = continental }
+sea_0039 = { topography = coastal_ocean climate = continental }
+beaches_fields_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
+knotgrass_meadow_loc = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = custom_culture raw_material = copper }
+sea_0040 = { topography = coastal_ocean climate = continental }
+shaerrawedd_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
 sea_0041 = { topography = ocean climate = continental }
+coppertown = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = copper }
 sea_0042 = { topography = coastal_ocean climate = continental }
 loc_muinne = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = millet }
 wasteland_0011 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+upper_aedirn_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 sea_0043 = { topography = coastal_ocean climate = continental }
 sea_0045 = { topography = coastal_ocean climate = continental }
-tiel = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = legumes }
+ravine_of_the_hydra = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fur }
+inis_porhoet = { topography = flatland vegetation = woods climate = subpolar religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
 ban_glean = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = fur }
-coppertown = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = copper }
+knotgrass_plateau_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = salt natural_harbor_suitability = 0.5 }
 sea_0046 = { topography = coastal_ocean climate = continental }
+egremont = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 sea_0047 = { topography = ocean climate = continental }
-beaches_fields_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = livestock }
-berg_aen_dal = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
+murivel = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 sea_0048 = { topography = ocean climate = continental }
 sea_0049 = { topography = coastal_ocean climate = continental }
-egremont = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-knotgrass_plateau_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = salt natural_harbor_suitability = 0.5 }
-rinde = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
+beaches_fields_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = continental religion = kreve_religion culture = kaedweni raw_material = livestock }
 sea_0050 = { topography = ocean climate = continental }
-murivel = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-kaikar = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = livestock }
+rinde = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
+roggeven_sea_01 = { topography = coastal_ocean climate = continental }
 sea_0051 = { topography = ocean climate = continental }
-flotsam = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+kaikar = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = livestock }
+berg_aen_dal = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
 sea_0053 = { topography = ocean climate = continental }
-hagge = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
+tiel = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = legumes }
+tretogor = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
+guamez_loc = { topography = flatland vegetation = farmland climate = continental religion = catholic culture = custom_culture raw_material = wheat }
+vergen_tiel_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = livestock }
 roggeven = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = wheat natural_harbor_suitability = 0.5 }
-upper_aedirn_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
-lower_posada = { topography = flatland vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = medicaments }
-white_bridge = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
 sea_0055 = { topography = ocean climate = continental }
 sea_0056 = { topography = ocean climate = continental }
-tretogor = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
-asheberg_plateau_loc_01 = { topography = plateau_wasteland vegetation = woods climate = continental }
-vergen_tiel_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = livestock }
+hagge = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
+flotsam = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
 vergen = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
-bondar = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-upper_posada = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = wild_game }
-temple_of_melitele = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = medicaments }
-murivel_hills_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
-asheberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
-dol_blathanna_mountains_loc = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = fruit }
-devils_ford = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
-wasteland_0012 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0057 = { topography = coastal_ocean climate = continental }
 sea_0058 = { topography = ocean climate = continental }
-denesle = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish }
+white_bridge = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+greate_sea_wastland_02 = { topography = ocean climate = continental }
+bondar = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+lower_posada = { topography = flatland vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = medicaments }
 sea_0059 = { topography = ocean climate = continental }
-zgraggen = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
-moen = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-dan_blathanna = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = fruit }
-la_valette = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+dol_blathanna_east_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+denesle = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish natural_harbor_suitability = 0.5 }
+upper_aedirn_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
+wasteland_0012 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+upper_posada = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = wild_game }
+asheberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
+temple_of_melitele = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = medicaments }
+sea_0057 = { topography = coastal_ocean climate = continental }
+murivel_hills_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
+dol_blathanna_mountains_loc = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = fruit }
 sea_0060 = { topography = ocean climate = continental }
-asheberg_gulet_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
+ellander = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
+moen = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
 sea_0061 = { topography = ocean climate = continental }
 sea_0062 = { topography = ocean climate = continental }
-houtborg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
-sea_0063 = { topography = ocean climate = continental }
-sea_0064 = { topography = ocean climate = continental }
-vizima_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
-asheberg_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = iron }
-sea_0065 = { topography = coastal_ocean climate = continental }
-novigrad_steppe_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = wheat }
-gulet = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
-asheberg_plateau_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = legumes }
-sea_0066 = { topography = ocean climate = continental }
+devils_ford = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
+zgraggen = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = fiber_crops }
 oxenfurt_steppe_loc = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = livestock }
-foam = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
+sea_0063 = { topography = ocean climate = continental }
+dan_blathanna = { topography = hills vegetation = forest climate = continental religion = elder_religion culture = aen_seidhe raw_material = fruit }
+houtborg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+asheberg_gulet_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
+gulet = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
+sea_0064 = { topography = ocean climate = continental }
+la_valette = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+sea_0065 = { topography = coastal_ocean climate = continental }
+novigrad_steppe_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = wheat natural_harbor_suitability = 0.5 }
+asheberg_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = iron }
+sea_0066 = { topography = ocean climate = continental }
+dol_blathanna_blue_mounth_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+maribor_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fiber_crops }
+asheberg_plateau_loc_01 = { topography = plateau_wasteland vegetation = woods climate = continental }
 dorndal = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
 sea_0067 = { topography = ocean climate = oceanic }
+novigrad_island_loc = { topography = flatland vegetation = farmland climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+foam = { topography = flatland vegetation = farmland climate = continental religion = melitele_religion culture = redanian raw_material = wheat }
 sea_0068 = { topography = ocean climate = continental }
-morky_waters = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wild_game }
-windley = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+vizima_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
 sea_0069 = { topography = coastal_ocean climate = continental }
-eysenlaan = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
-carreras = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+north_sea_waters_sea_0013 = { topography = ocean climate = continental }
+windley = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+novigrad_loc = { topography = flatland vegetation = farmland climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 1 }
 gwendeith = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = silver }
-findetann = { topography = hills vegetation = sparse climate = continental religion = melitele_religion culture = temerian raw_material = wool }
-burdorff = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+oxenfurt_loc = { topography = flatland vegetation = farmland climate = oceanic religion = catholic culture = custom_culture raw_material = medicaments natural_harbor_suitability = 0.5 }
+asheberg_plateau_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = legumes }
 sea_0071 = { topography = ocean climate = continental }
-maribor_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fiber_crops }
-acorn_bay = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = temerian raw_material = fish natural_harbor_suitability = 0.5 }
+findetann = { topography = flatland vegetation = sparse climate = continental religion = melitele_religion culture = temerian raw_material = wool }
 sea_0072 = { topography = ocean climate = continental }
+vizima_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
+pontar_delta = { topography = coastal_ocean climate = continental }
 hoshberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
+eysenlaan = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = millet }
 chippira = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
 wasteland_0013 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-sea_0073 = { topography = ocean climate = oceanic }
-eysenlaan_vengerberg_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
-tegmond = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
-sea_0075 = { topography = coastal_ocean climate = continental }
+white_orchard = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
 crows_perch = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = temerian raw_material = wheat natural_harbor_suitability = 0.5 }
+sea_0073 = { topography = ocean climate = oceanic }
+acorn_bay = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = temerian raw_material = fish natural_harbor_suitability = 0.5 }
+morky_waters = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wild_game }
+eysenlaan_vengerberg_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wheat }
+mahakam_mountains_01 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+sea_0075 = { topography = coastal_ocean climate = continental }
+tegmond = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+vengerberg_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = dyes }
 dorian = { topography = flatland vegetation = woods climate = oceanic religion = folk_gods_religion culture = velenese raw_material = lumber }
+hushberg_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = iron }
 sea_0076 = { topography = ocean climate = continental }
+burdorff = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
 sea_0077 = { topography = ocean climate = continental }
+carreras = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+anchor = { topography = flatland vegetation = woods climate = oceanic religion = folk_gods_religion culture = velenese raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0078 = { topography = ocean climate = continental }
 sea_0079 = { topography = coastal_ocean climate = oceanic }
-anchor = { topography = flatland vegetation = woods climate = oceanic religion = folk_gods_religion culture = velenese raw_material = fish }
 sea_0080 = { topography = coastal_ocean climate = oceanic }
-zavada = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
 sea_0081 = { topography = coastal_ocean climate = oceanic }
-hushberg_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = iron }
-white_orchard = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+carreras_eysenlaan_pass_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = tin }
 sea_0082 = { topography = ocean climate = continental }
 sea_0083 = { topography = ocean climate = continental }
-vengerberg_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wool }
-napeys_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
 velen_hills_loc = { topography = hills_wasteland vegetation = woods climate = continental }
+vengerberg_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wool }
+mahakam_mountains_loc_02 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 aldersberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = wool }
-cidaris = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = salt natural_harbor_suitability = 0.5 }
-thanedd_island = { topography = hills vegetation = sparse climate = oceanic religion = folk_gods_religion culture = velenese raw_material = fruit natural_harbor_suitability = 0.5 }
 maribor_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-lyria = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = wine }
-sea_0084 = { topography = ocean climate = continental }
-napeys = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-caelf = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = fish natural_harbor_suitability = 0.5 }
-sea_0085 = { topography = ocean climate = continental }
+cidaris = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = salt natural_harbor_suitability = 0.5 }
 gors_velen = { topography = flatland vegetation = woods climate = oceanic religion = folk_gods_religion culture = velenese raw_material = wheat natural_harbor_suitability = 0.5 }
-scala = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = fruit }
-cleves = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+thanedd_island = { topography = hills vegetation = sparse climate = oceanic religion = folk_gods_religion culture = velenese raw_material = fruit natural_harbor_suitability = 0.5 }
+nsea_0001 = { topography = ocean climate = continental }
+napeys_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+carbon_mt_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
+roggeveen_sea_loc = { topography = coastal_ocean climate = oceanic }
+carbon_mines_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = coal }
+caelf = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = fish natural_harbor_suitability = 0.5 }
+liria_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+lyria = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = wine }
 little_marsh = { topography = wetlands vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = fish natural_harbor_suitability = 0.5 }
+zavada = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
 sea_0086 = { topography = coastal_ocean climate = oceanic }
-ravelin = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = salt }
-petrelsteyn = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
-sea_0087 = { topography = coastal_ocean climate = continental }
-sea_0088 = { topography = coastal_ocean climate = continental }
+brouver_hoog_castle_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = iron }
+carbon_south_west_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
 roggeveen = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat natural_harbor_suitability = 0.5 }
-rivia_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = wheat }
+sea_0087 = { topography = coastal_ocean climate = continental }
+napeys = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+sea_0088 = { topography = coastal_ocean climate = continental }
+petrelsteyn = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+cleves = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+carbon_south_east_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
 sea_0089 = { topography = ocean climate = continental }
 solveiga_gate_steppe_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = iron }
-rissberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
 maribor = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-cidaris_plateau_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = wheat }
-vole = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
-spalla = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = horses }
-vartburg = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = livestock }
-west_skellige_sea_bay_loc = { topography = coastal_ocean climate = mediterranean }
-ratsburg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = livestock }
-vorune = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+solveiga_north_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+an_skellig_sea_rocks_loc_02 = { topography = coastal_ocean climate = oceanic }
+ravelin = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = salt natural_harbor_suitability = 0.5 }
+rissberg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
 lyria_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = livestock }
-cizmar = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = livestock }
-brenna = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
-solveiga_gate_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+cidaris_plateau_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = wheat }
+golden_flow = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = goods_gold }
+mahacam_silver_mines_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = silver }
+vartburg = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = livestock }
+rivia_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = wheat }
+bremervood_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+vorune = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+mortara_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = livestock }
+north_skellige_sea_rock_loc_01 = { topography = coastal_ocean climate = continental }
+vole = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
+mahacam_lead_mines_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = lead }
+spalla = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = horses }
+east_skellige_rock_island_01 = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+an_skellig_sea_loc_01 = { topography = coastal_ocean climate = continental }
+north_skellige_sea_rock_loc_02 = { topography = coastal_ocean climate = continental }
+ratsburg = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = livestock }
+scala = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = fruit }
+sea_0084 = { topography = ocean climate = continental }
+davors_depths = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = gems }
 kerack = { topography = flatland vegetation = grasslands climate = oceanic religion = freya_religion culture = cidarian raw_material = wheat natural_harbor_suitability = 0.5 }
-otok_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = iron }
 tukaj_hills = { topography = mountain_wasteland vegetation = sparse climate = continental }
+wasteland_0031 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+black_brook_vale_loc = { topography = mountains vegetation = sparse climate = continental religion = catholic culture = custom_culture raw_material = copper }
+sea_0102 = { topography = coastal_ocean climate = continental }
+cizmar = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = livestock }
+otok_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = lyrian raw_material = iron }
+an_skellig_sea_rocks_loc_01 = { topography = coastal_ocean climate = oceanic }
+sea_0101 = { topography = coastal_ocean climate = oceanic }
+pass_of_klamat = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+sea_0108 = { topography = ocean climate = continental }
+rivia = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
+old_bottoms_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 kerack_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
 wasteland_0020 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-solveiga_gate_plateau_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-brugge_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
-pass_of_klamat = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+sea_0103 = { topography = coastal_ocean climate = continental }
 brokilon_forest_north_loc = { topography = hills_wasteland vegetation = woods climate = continental }
-armeria_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
 angren_plateau_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-craag_an = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = medicaments }
+solveiga_gate_plateau_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+dillmoor = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
+brenna = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+ansegis = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat }
+spikeroog_sea_loc_03 = { topography = coastal_ocean climate = continental }
+greate_sea_wastland_07 = { topography = ocean climate = continental }
+armeria_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+solveiga_gate_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
 tiberghien = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = salt natural_harbor_suitability = 0.5 }
-kerack_mountains_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish }
-razwan = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = iron }
+craag_an = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = medicaments }
 angren_steppe_loc = { topography = hills vegetation = sparse climate = continental religion = melitele_religion culture = temerian raw_material = wool }
-wasteland_0031 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-mayena = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
-glevitzingen_steppe_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+razwan = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = iron }
+kerack_mountains_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish }
 sea_0104 = { topography = ocean climate = continental }
 an_skellig = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
-ansegis = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat }
-verden_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat }
-brokilon_mid_forest_loc = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = lumber }
-dregsdon = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
-dregsdon_east_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
-wasteland_0050 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 groundcherry_forest = { topography = flatland vegetation = forest climate = continental religion = melitele_religion culture = temerian raw_material = lumber }
-solveiga_gate_hills_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+skellige_free_sea_loc_01 = { topography = coastal_ocean climate = continental }
+kaer_trolde_way_sea_loc = { topography = coastal_ocean climate = continental }
+spikeroog_sea_loc_02 = { topography = coastal_ocean climate = continental }
+glevitzingen = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = lumber }
+an_skellig_sea_loc_02 = { topography = coastal_ocean climate = continental }
+wasteland_0050 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+brokilon_mid_forest_loc = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = lumber }
 col_serrai = { topography = hills vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = beeswax }
-spikeroog = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
-verden_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish }
+dregsdon = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+sea_0085 = { topography = ocean climate = continental }
+brugge_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+glevitzingen_steppe_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
 wasteland_0055 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-caed_dhu = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+mayena = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+solveiga_gate_hills_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+spikeroog = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
+verden_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat }
 brokilon_west_forest_corridor_loc = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = wild_game }
-burnt_stump = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
-brugge = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-armeria = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-sea_0108 = { topography = ocean climate = continental }
-solveiga_gate_steppe_loc_03 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-duen_canell = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = fur }
-glevitzingen_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-verden_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = livestock }
-wasteland_0070 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-glevitzingen_hills_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-vidort = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fiber_crops }
-red_port = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
-dillinger = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-sodden_hill = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-aringbjorn = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
-carcano = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
-kagen_east_forest = { topography = flatland vegetation = forest climate = oceanic religion = melitele_religion culture = cintran raw_material = wild_game }
-hindersfiall = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
-wasteland_0082 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+dregsdon_east_fields = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+spikeroog_sea_loc_01 = { topography = coastal_ocean climate = continental }
+brugge = { topography = hills vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+coast_kingdoms_coast_sea_1 = { topography = coastal_ocean climate = continental }
+hindarfsjall_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+hindarfsjall_sea_loc_01 = { topography = coastal_ocean climate = continental }
+verden_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
 wasteland_0083 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-hamm = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = salt }
-wasteland_0085 = { topography = mountain_wasteland vegetation = desert climate = arid }
-solveriga_gate_north_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = stone }
+caed_dhu = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = livestock }
+solveiga_gate_steppe_loc_03 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+wasteland_0070 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+brokilon_forest_south_loc = { topography = flatland_wasteland vegetation = forest climate = tropical }
+armeria = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+duen_canell = { topography = flatland vegetation = forest climate = oceanic religion = brokilon_religion culture = dryad raw_material = fur }
+kaer_trolde_harbor_sea_loc = { topography = coastal_ocean climate = continental }
+sodden_hill = { topography = hills vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+glevitzingen_hills_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+blandate_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
+wasteland_0143 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 kaer_trolde = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.9 }
-brugge_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
-wasteland_0101 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
+carcano = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
+verden_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = livestock }
+faroe_sea_1 = { topography = coastal_ocean climate = continental }
+wasteland_0082 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+red_port = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+far_sea_1 = { topography = ocean climate = continental }
+gedyneith_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+hamm = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = salt natural_harbor_suitability = 0.5 }
+glevitzingen_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+aringbjorn = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
 glevitzingen_steppe_loc_03 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
-sodden_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
+burnt_stump = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fruit }
+west_skellige_sea_bay_loc = { topography = coastal_ocean climate = mediterranean }
+kagen_east_forest = { topography = flatland vegetation = forest climate = oceanic religion = melitele_religion culture = cintran raw_material = wild_game }
+wasteland_0085 = { topography = mountain_wasteland vegetation = desert climate = arid }
+hindersfiall = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = fish natural_harbor_suitability = 0.5 }
+solveiga_south_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+coast_kingdoms_coast_sea_02 = { topography = coastal_ocean climate = mediterranean }
+faroe_sea_5 = { topography = coastal_ocean climate = mediterranean }
+redgrill_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+brugge_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
+hindarfsjall_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
+vidort = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = fiber_crops }
+fayrlund_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = pearls natural_harbor_suitability = 0.5 }
+hindarfsjall_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+bodrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
+dillinger = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = wheat }
 undvik = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = pearls natural_harbor_suitability = 0.5 }
+kagen = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+mists_sea_brg = { topography = ocean climate = mediterranean }
+mists_sea_1 = { topography = coastal_ocean climate = continental }
+mists_sea_4 = { topography = coastal_ocean climate = continental }
 wasteland_0115 = { topography = mountain_wasteland vegetation = sparse climate = continental }
 wasteland_0117 = { topography = mountain_wasteland vegetation = sparse climate = continental }
+fyresdal_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = wool natural_harbor_suitability = 0.5 }
+sodden_steppe = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
+solveriga_gate_north_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = stone }
+coast_kingdoms_coast_sea_3 = { topography = coastal_ocean climate = mediterranean }
+holmsteins_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+sodden_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
 sea_0118 = { topography = ocean climate = mediterranean }
 sea_0119 = { topography = ocean climate = mediterranean }
-kernow = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = temerian raw_material = fish }
-bodrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
-wasteland_0121 = { topography = mountain_wasteland vegetation = desert climate = arid }
-kagen = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-nastrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat }
-sodden_steppe = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
-solveriga_gate_south_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
-rozrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
-dankwood_wild = { topography = flatland vegetation = forest climate = oceanic religion = melitele_religion culture = cintran raw_material = lumber }
-fiery_mountains_foothills_hills_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
-coldwater = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
 sodden_mountains_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
-cintra_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat natural_harbor_suitability = 0.5 }
-faroe = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = pearls natural_harbor_suitability = 0.5 }
-glevitzingen_hills_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
-wasteland_0138 = { topography = mountain_wasteland vegetation = desert climate = arid }
-armush_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
-wasteland_0143 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-riverdell_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
-armush_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
+rozrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = fish natural_harbor_suitability = 0.5 }
+nastrog = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = verdenese raw_material = wheat natural_harbor_suitability = 0.5 }
+wasteland_0121 = { topography = mountain_wasteland vegetation = desert climate = arid }
+kernow = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = temerian raw_material = fish natural_harbor_suitability = 0.5 }
+faroe_sea_4 = { topography = coastal_ocean climate = mediterranean }
+faroe_sea_2 = { topography = coastal_ocean climate = mediterranean }
+fyresdal_harbor_sea_loc = { topography = coastal_ocean climate = mediterranean }
+isle_of_mists_loc = { topography = hills vegetation = sparse climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+undvik_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+dankwood_wild = { topography = flatland vegetation = forest climate = oceanic religion = melitele_religion culture = cintran raw_material = lumber }
 glevitzingen_steppe_loc_04 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
-armush_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
+mists_sea_3 = { topography = coastal_ocean climate = mediterranean }
+undvik_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+elverum_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+fiery_mountains_foothills_hills_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+north_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+undvik_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+mists_sea_2 = { topography = coastal_ocean climate = mediterranean }
+cintra_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat natural_harbor_suitability = 0.5 }
+coldwater = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+riverdell_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
+glevitzingen_hills_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
+solveriga_gate_south_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
+armush_steppe_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
+new_sea_loc_1 = { topography = coastal_ocean climate = mediterranean }
+yaruga_delta_sea_loc = { topography = coastal_ocean climate = mediterranean }
+verden_sea_corridor_loc_02 = { topography = ocean climate = mediterranean }
+faroe = { topography = hills vegetation = sparse climate = oceanic religion = freya_religion culture = skelliger raw_material = pearls natural_harbor_suitability = 0.5 }
+verden_sea_corridor_loc_01 = { topography = ocean climate = mediterranean }
+wasteland_0138 = { topography = mountain_wasteland vegetation = desert climate = arid }
+d_sea_0012 = { topography = ocean climate = mediterranean }
+faroe_sea_3 = { topography = coastal_ocean climate = mediterranean }
+riverdell_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+cintra_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.85 }
+undvik_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
+cintra_islands_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.5 }
+smallton_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = catholic culture = custom_culture raw_material = livestock }
+cintra_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
+wasteland_0101 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 sea_0131 = { topography = ocean climate = oceanic }
-sea_0132 = { topography = ocean climate = mediterranean }
 armush_steppe_loc_04 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+greate_sea_wastland_05 = { topography = ocean climate = mediterranean }
+d_sea_01488 = { topography = ocean climate = mediterranean }
 cintra_plateau_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-fiery_mountains_foothills_steppe_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = stone }
-wasteland_0149 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 fiery_mountains_foothills_plateau_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
+wasteland_0149 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
+ortagor = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+cintra_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
+great_sea_north_waters_sea_loc_002 = { topography = ocean climate = mediterranean }
+armush_steppe_loc_03 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
 kiedbrune = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
 sea_0135 = { topography = ocean climate = mediterranean }
 sea_0136 = { topography = ocean climate = mediterranean }
-riverdell_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-armush_plateau_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-fiery_mountains_foothills_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-sea_0137 = { topography = ocean climate = mediterranean }
-ortagor = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
+sea_0132 = { topography = ocean climate = mediterranean }
+fiery_mountains_foothills_steppe_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = stone }
+armush_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
+cintra_sea_loc_03 = { topography = ocean climate = mediterranean }
 riverdell_hills_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wine }
+vedette_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 hochebuz = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-wasteland_0150 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-sea_0138 = { topography = ocean climate = mediterranean }
 tigg = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = iron }
+sea_0137 = { topography = ocean climate = mediterranean }
+armush_plateau_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
 cintra_plateau_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock natural_harbor_suitability = 0.5 }
-wasteland_0151 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-attre = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fish natural_harbor_suitability = 0.5 }
-sea_0140 = { topography = ocean climate = oceanic }
-belhaven = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wine }
-sea_0142 = { topography = ocean climate = mediterranean }
+wasteland_0150 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
 gervanted_pass = { topography = hills vegetation = sparse climate = continental religion = melitele_religion culture = toussaintois raw_material = stone }
+sea_0138 = { topography = ocean climate = mediterranean }
+belhaven = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wine }
+fiery_mountains_foothills_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = iron }
+wasteland_0151 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
+cintra_sea_loc_05 = { topography = coastal_ocean climate = mediterranean }
+fiery_mountains_foothills_steppe_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+north_west_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+slopes_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+sea_0140 = { topography = ocean climate = oceanic }
+cintra_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
+sea_0142 = { topography = ocean climate = mediterranean }
 sea_0143 = { topography = coastal_ocean climate = mediterranean }
 sea_0144 = { topography = ocean climate = mediterranean }
-attre_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
-strept_valley = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
-yelena_source_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = silver }
+central_amell_mountains_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+attre = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0145 = { topography = ocean climate = mediterranean }
+yelena_source_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = silver }
+strept_valley = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = fruit }
 sea_0146 = { topography = ocean climate = mediterranean }
 vedette = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wine }
+great_sea_north_waters_sea_001 = { topography = ocean climate = mediterranean }
 sea_0148 = { topography = ocean climate = mediterranean }
 fiery_mountains_foothills_mountains_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
-attre_hills_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat natural_harbor_suitability = 0.5 }
-wasteland_0152 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
+caed_myrkvid_loc = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
+attre_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat }
 strept_steppe_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = livestock }
-sea_0150 = { topography = coastal_ocean climate = mediterranean }
+fiery_mountains_foothills_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 theodula_pass = { topography = hills vegetation = sparse climate = continental religion = folk_gods_religion culture = magturgan raw_material = wool }
+stept_south_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+great_sea_north_waters_sea_loc_1122 = { topography = ocean climate = mediterranean }
+wasteland_0152 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
+pomerol = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
+sea_0150 = { topography = coastal_ocean climate = mediterranean }
 mag_turga_steppe_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = horses }
-sea_0151 = { topography = coastal_ocean climate = mediterranean }
 mount_gorgon_hills_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wool }
+sea_0151 = { topography = coastal_ocean climate = mediterranean }
+pomerol_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+dun_tynne = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wine }
 sea_0152 = { topography = coastal_ocean climate = mediterranean }
 wasteland_0153 = { topography = mountain_wasteland vegetation = sparse climate = mediterranean }
-dun_tynne = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wine }
-rhys_rhun = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = stone }
+south_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+attre_hills_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = cintran raw_material = wheat natural_harbor_suitability = 0.5 }
 sea_0153 = { topography = ocean climate = mediterranean }
 sea_0154 = { topography = ocean climate = mediterranean }
 sea_0155 = { topography = ocean climate = mediterranean }
 assengard = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = wheat }
+rhys_rhun = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = stone }
+elskerderg_loc_01 = { topography = flatland vegetation = woods climate = continental religion = catholic culture = custom_culture raw_material = wild_game }
 sea_0156 = { topography = ocean climate = mediterranean }
-malheur_pass = { topography = hills vegetation = sparse climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = stone }
-pomerol = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
+beauclair = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
 sea_0157 = { topography = ocean climate = mediterranean }
-elskerderg_steppe_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+tergano = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = wheat }
+fox_hollow_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = catholic culture = custom_culture raw_material = olives }
 nazair_plateau_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = iron }
 sea_0158 = { topography = ocean climate = mediterranean }
-tergano = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = wheat }
 castel_ravello = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
+greate_sea_wastland_03 = { topography = ocean climate = subtropical }
 sea_0159 = { topography = ocean climate = mediterranean }
-sea_0160 = { topography = coastal_ocean climate = mediterranean }
-nazair_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = nazairi raw_material = fish natural_harbor_suitability = 0.5 }
-neunreuth = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fiber_crops }
-beauclair = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
 sea_0161 = { topography = ocean climate = subtropical }
-nazair_hills_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = livestock }
-tergano_forest_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
+neunreuth = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fiber_crops }
 sea_0162 = { topography = ocean climate = subtropical }
-sudduth_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fruit }
-nazair_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = wheat }
-elskerderg_forest_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
-martblanc_and_sansmerci_pass = { topography = hills vegetation = sparse climate = continental religion = folk_gods_religion culture = magturgan raw_material = wool }
+nazair_hills_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = livestock }
+elskerderg_steppe_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = wild_game }
+sea_0160 = { topography = coastal_ocean climate = mediterranean }
+tergano_forest_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
+nazair_steppe_loc = { topography = hills vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = wheat }
 corvo = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = olives }
 elskerderg_plateau_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = fur }
+malheur_pass = { topography = hills vegetation = sparse climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = stone }
 nazair_plateau_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = fiber_crops }
-nazair_forest_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = wheat }
+martblanc_and_sansmerci_pass = { topography = hills vegetation = sparse climate = continental religion = folk_gods_religion culture = magturgan raw_material = wool }
+toussaint_vineyards = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
+nazair_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = nazairi raw_material = fish natural_harbor_suitability = 0.5 }
+tor_zirael_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = fruit }
+corvo_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+elskerderg_forest_loc = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+elskerderg_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 sea_0163 = { topography = ocean climate = subtropical }
+sudduth_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fiber_crops }
 sea_0164 = { topography = ocean climate = subtropical }
 sea_0165 = { topography = ocean climate = oceanic }
-sudduth_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fiber_crops }
-nazair_plateau_loc_03 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = fruit }
 wasteland_0154 = { topography = mountain_wasteland vegetation = sparse climate = subtropical }
 sea_0166 = { topography = ocean climate = subtropical }
 sea_0167 = { topography = ocean climate = subtropical }
-toussaint_vineyards = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = toussaintois raw_material = wine }
+sudduth_steppe_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = fruit }
+curavista_loc = { topography = flatland vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wheat }
 sea_0168 = { topography = coastal_ocean climate = subtropical }
-sudduth_fields_east = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = horses }
+tir_tochair_south_mountains_loc_01 = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+nazair_plateau_loc_03 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = fruit }
 sea_0169 = { topography = ocean climate = subtropical }
-tir_tochair_mountains_forest_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
-north_metinna_mountains_loc_01 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wine }
+nazair_forest_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = nazairi raw_material = wheat }
+tir_tochair_sylte_source_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+sudduth_fields_east = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = horses }
+zerrikania_desert_pass_loc = { topography = flatland vegetation = sparse climate = arid religion = catholic culture = custom_culture raw_material = incense }
 sea_0170 = { topography = ocean climate = subtropical }
 elskerderg_plateau_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
 sea_0171 = { topography = ocean climate = subtropical }
 tir_tochair_mountains_forest_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = iron }
-sudduth_fields = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
+mag_deira = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
 sea_0172 = { topography = ocean climate = subtropical }
-north_metinna_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = metinnese raw_material = fish natural_harbor_suitability = 0.5 }
-tir_tochair_mountains_hills_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = copper }
+sudduth_fields = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
 sea_0173 = { topography = coastal_ocean climate = subtropical }
 sea_0174 = { topography = ocean climate = subtropical }
-south_metinna_plateau_loc = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = fish }
+north_metinna_mountains_loc_01 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wine }
+north_metinna_hills_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = metinnese raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0175 = { topography = coastal_ocean climate = subtropical }
 sea_0176 = { topography = ocean climate = subtropical }
 sea_0177 = { topography = ocean climate = subtropical }
-mag_deira = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = magturgan raw_material = livestock }
 sea_0178 = { topography = ocean climate = subtropical }
-north_metinna_hills_loc_02 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = horses }
+tir_tochair_mountains_hills_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+sarda_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+north_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
+tir_tochair_mountains_hills_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = copper }
+north_metinna_mountains_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = metinnese raw_material = wheat natural_harbor_suitability = 0.5 }
+tir_tochair_mountains_forest_loc_01 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+south_metinna_plateau_loc = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = fish }
 sea_0179 = { topography = ocean climate = subtropical }
 sea_0180 = { topography = ocean climate = subtropical }
-north_metinna_mountains_loc_02 = { topography = flatland vegetation = grasslands climate = oceanic religion = folk_gods_religion culture = metinnese raw_material = wheat natural_harbor_suitability = 0.5 }
-new_forge = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
-tir_tochair_mountains_forest_loc_03 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
 sea_0181 = { topography = ocean climate = oceanic }
-tir_tochair_mountains_hills_loc_02 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
+north_metinna_hills_loc_02 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = horses }
+tir_tochair_mountains_forest_loc_03 = { topography = flatland vegetation = woods climate = continental religion = melitele_religion culture = toussaintois raw_material = lumber }
 metinna_north_hills = { topography = hills vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wine }
 sarda_hills_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = fruit }
 sea_0182 = { topography = coastal_ocean climate = subtropical }
 north_metinna_hills_loc_03 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = livestock }
+south_metinna_forest_loc_01 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = fish }
 sea_0183 = { topography = ocean climate = subtropical }
+glyswen_north_tir_tochair_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+new_forge = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
 sea_0184 = { topography = ocean climate = oceanic }
-glyswen_plateau_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = fruit }
-sea_0185 = { topography = ocean climate = subtropical }
-sea_0186 = { topography = coastal_ocean climate = subtropical }
 metinna = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wine }
+glyswen_plateau_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = fruit }
+south_metinna_forest_loc_02 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = livestock }
+sea_0185 = { topography = ocean climate = subtropical }
+sarda_plateau_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = horses }
+sea_0186 = { topography = coastal_ocean climate = subtropical }
 sea_0187 = { topography = ocean climate = subtropical }
 sarda = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = olives }
 sea_0188 = { topography = ocean climate = subtropical }
 sea_0189 = { topography = ocean climate = subtropical }
-sea_0190 = { topography = ocean climate = subtropical }
-sarda_forest_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
-lete_forest_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = wheat }
-sarda_plateau_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = horses }
-sea_0191 = { topography = ocean climate = subtropical }
-south_metinna_forest_loc_01 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = fish }
-south_metinna_forest_loc_02 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = livestock }
 glyswen_forest_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wine }
-lete_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = marble }
-tegamo = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = livestock }
 forgeham = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
-sea_0192 = { topography = coastal_ocean climate = subtropical }
-tyffi = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = fruit }
-claremont_hills_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = iron }
+sea_0190 = { topography = ocean climate = subtropical }
+sea_0191 = { topography = ocean climate = subtropical }
+lete_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = marble }
 amarillo_north_hills = { topography = hills vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = marble }
+greate_sea_wastland_06 = { topography = ocean climate = tropical }
+sarda_forest_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
+lete_forest_loc_01 = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = wheat natural_harbor_suitability = 0.5 }
+sea_0192 = { topography = coastal_ocean climate = subtropical }
+south_metinna_forest_loc_03 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
+great_sea_middle_waters_sea_loc_01 = { topography = ocean climate = subtropical }
+tegamo = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = livestock }
+late_highlands_loc = { topography = hills vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 sea_0193 = { topography = ocean climate = subtropical }
-lete_mountains_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = marble natural_harbor_suitability = 0.5 }
-amarillo_forest_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = olives }
+lete_mountains_loc = { topography = hills vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = marble natural_harbor_suitability = 0.5 }
 sea_0194 = { topography = ocean climate = subtropical }
+loredo = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
+amarillo_forest_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = olives }
 sea_0195 = { topography = coastal_ocean climate = subtropical }
 sea_0196 = { topography = ocean climate = subtropical }
 sea_0197 = { topography = ocean climate = subtropical }
-south_metinna_forest_loc_03 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
+claremont_highlands_loc = { topography = hills vegetation = grasslands climate = continental religion = catholic culture = custom_culture raw_material = wine }
 amarillo = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wheat }
-loredo = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
 sea_0198 = { topography = ocean climate = tropical }
-lete_forest_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = horses }
-thurn = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
-unicorn = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
 glyswen = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = olives }
-thurn_fields_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = fish }
-sea_0199 = { topography = ocean climate = tropical }
+lete_forest_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = horses }
+claremont_hills_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = iron }
 south_metinna_forest_loc_04 = { topography = flatland vegetation = grasslands climate = cold_semi_arid religion = folk_gods_religion culture = metinnese raw_material = wheat }
-druigh = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wine }
+fano = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = stone }
+unicorn = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
+glyswen_south_tir_tochair_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+sea_0199 = { topography = ocean climate = tropical }
 sea_0200 = { topography = ocean climate = tropical }
 sea_0201 = { topography = coastal_ocean climate = tropical }
-lete_fields_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = iron natural_harbor_suitability = 0.5 }
 sea_0202 = { topography = ocean climate = tropical }
-claremont_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = fruit }
-fano = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = stone }
-fen_aspra = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wheat }
-sea_0203 = { topography = ocean climate = tropical }
-sea_0204 = { topography = ocean climate = tropical }
-thurn_hills_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = livestock }
-rocayne = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
-malhoun = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = fruit }
-lete_plateau_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = fish natural_harbor_suitability = 0.5 }
-jealousy = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
-sea_0205 = { topography = ocean climate = tropical }
-dun_dare = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat natural_harbor_suitability = 0.5 }
+lete_fields_loc = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = iron natural_harbor_suitability = 0.5 }
+druigh = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wine }
+tyffi = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = fruit }
+thurn_fields_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = fish }
 jealousy_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
-sea_0206 = { topography = ocean climate = tropical }
+thurn = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
+sea_0203 = { topography = ocean climate = tropical }
 claremont = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
-sea_0207 = { topography = ocean climate = tropical }
-sea_0208 = { topography = coastal_ocean climate = tropical }
+sea_0204 = { topography = ocean climate = tropical }
+fen_aspra = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wheat }
+dun_dare = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
+sea_0205 = { topography = ocean climate = tropical }
+jealousy = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
+sea_0206 = { topography = ocean climate = tropical }
 claremont_hills_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = livestock }
-maecht_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = iron }
-ebbing_valley_east = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = horses }
-sea_0209 = { topography = ocean climate = tropical }
-ebbing_valley_west = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = livestock }
-sea_0210 = { topography = ocean climate = tropical }
+rocayne = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
+lete_plateau_loc = { topography = hills vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = fish natural_harbor_suitability = 0.5 }
+thurn_hills_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = livestock }
+sea_0207 = { topography = ocean climate = tropical }
+claremont_mountains_loc = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = fruit }
+mt_anur_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+sea_0208 = { topography = coastal_ocean climate = tropical }
+malhoun = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = fruit }
+magne_pass_mountains_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
 thurn_hills_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
-pereplut = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = fish }
+sea_0209 = { topography = ocean climate = tropical }
+pereplut = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = fish natural_harbor_suitability = 0.5 }
+sea_0210 = { topography = ocean climate = tropical }
 sea_0211 = { topography = ocean climate = tropical }
 sea_0212 = { topography = coastal_ocean climate = tropical }
-magne_pass_mountains_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
 magne = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = iron }
-magne_pass_fields_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wheat }
-sea_0213 = { topography = coastal_ocean climate = tropical }
-sea_0214 = { topography = ocean climate = tropical }
-maecht = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
+maecht_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = iron }
+ebbing_valley_west = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = livestock }
 dudno = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = fish }
+sea_0213 = { topography = coastal_ocean climate = tropical }
+ebbing_valley_east = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = horses }
+mid_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
+sea_0214 = { topography = ocean climate = tropical }
 sea_0215 = { topography = ocean climate = tropical }
 sea_0216 = { topography = ocean climate = tropical }
+magne_tir_tochair_moutain_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 sea_0217 = { topography = ocean climate = tropical }
+magne_pass_fields_loc = { topography = flatland vegetation = grasslands climate = mediterranean religion = melitele_religion culture = gesoan raw_material = wheat }
+maecht = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = maechtish raw_material = wheat }
 sea_0218 = { topography = ocean climate = tropical }
-tonnerre = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = salt }
 sea_0219 = { topography = ocean climate = tropical }
-sea_0220 = { topography = coastal_ocean climate = tropical }
 ebbing_hills_loc = { topography = flatland vegetation = grasslands climate = continental religion = folk_gods_religion culture = ebbingian raw_material = wheat }
+tonnerre = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = salt natural_harbor_suitability = 0.5 }
+sea_0220 = { topography = coastal_ocean climate = tropical }
 sea_0221 = { topography = ocean climate = tropical }
-salm_fields_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
 sea_0222 = { topography = ocean climate = oceanic }
 sea_0223 = { topography = ocean climate = tropical }
+salm_fields_loc_01 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = wheat }
 vicovaro_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = wheat }
+vicovaro_tir_torchain_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 wasteland_0158 = { topography = mountain_wasteland vegetation = jungle climate = tropical }
-wasteland_0159 = { topography = mountain_wasteland vegetation = jungle climate = tropical }
-gemmera_fields_loc_01 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
+stugga_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 sea_0224 = { topography = ocean climate = tropical }
-salm_fields_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = horses }
+gemmera_fields_loc_01 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
 sea_0225 = { topography = ocean climate = tropical }
 sea_0226 = { topography = ocean climate = oceanic }
 stygga_castle = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = livestock }
 sea_0227 = { topography = coastal_ocean climate = tropical }
+gemmera_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = iron }
 sea_0228 = { topography = ocean climate = tropical }
 sea_0229 = { topography = ocean climate = tropical }
-salm = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = wheat }
+salm_fields_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = veldan raw_material = horses }
+salm = { topography = flatland vegetation = grasslands climate = oceanic religion = melitele_religion culture = veldan raw_material = wheat natural_harbor_suitability = 0.5 }
 sea_0230 = { topography = ocean climate = oceanic }
 sea_0231 = { topography = ocean climate = tropical }
 sea_0232 = { topography = coastal_ocean climate = tropical }
-gemmera_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = iron }
+gemmera = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
 sea_0233 = { topography = ocean climate = tropical }
 sea_0234 = { topography = ocean climate = tropical }
 sea_0235 = { topography = ocean climate = tropical }
 sea_0236 = { topography = ocean climate = tropical }
-gemmera_fields_loc_02 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
 vicovaro_mountains_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = stone }
 sea_0237 = { topography = ocean climate = tropical }
+gemmera_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = potato }
+wasteland_0159 = { topography = mountain_wasteland vegetation = jungle climate = tropical }
+gemmera_fields_loc_02 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
 sea_0238 = { topography = ocean climate = tropical }
 sea_0239 = { topography = coastal_ocean climate = tropical }
 sea_0240 = { topography = ocean climate = tropical }
-gemmera_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = potato }
 sea_0241 = { topography = ocean climate = tropical }
-sea_0242 = { topography = ocean climate = tropical }
-sea_0243 = { topography = ocean climate = tropical }
-daerlan = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = dimeritium }
 darn_dyffra = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = fiber_crops }
-gemmera = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = livestock }
+sea_0242 = { topography = ocean climate = tropical }
 sea_0244 = { topography = coastal_ocean climate = tropical }
+sea_0243 = { topography = ocean climate = tropical }
+etolia_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = pearls natural_harbor_suitability = 0.5 }
+vicovaro_east_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
+daerlan = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = dimeritium }
 sea_0245 = { topography = ocean climate = tropical }
 sea_0246 = { topography = ocean climate = tropical }
 sea_0247 = { topography = ocean climate = tropical }
-sea_0248 = { topography = ocean climate = oceanic }
-etolia_east_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = horses }
-etolia_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = pearls natural_harbor_suitability = 0.5 }
-sea_0249 = { topography = ocean climate = tropical }
-sea_0250 = { topography = ocean climate = tropical }
-vicovaro = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = medicaments }
 sea_0251 = { topography = coastal_ocean climate = tropical }
-etolia_west_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = olives }
+sea_0248 = { topography = ocean climate = oceanic }
+greate_sea_wastland_04 = { topography = ocean climate = tropical }
 eiddon_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = gemmeran raw_material = wheat }
-sea_0252 = { topography = ocean climate = oceanic }
+sea_0249 = { topography = ocean climate = tropical }
+etolia_east_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = horses }
+sea_0250 = { topography = ocean climate = tropical }
 karkhiv = { topography = flatland vegetation = woods climate = mediterranean religion = melitele_religion culture = etolian raw_material = lumber }
+sea_0258 = { topography = coastal_ocean climate = tropical }
+sea_0252 = { topography = ocean climate = oceanic }
+vicovaro = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = medicaments }
 sea_0253 = { topography = ocean climate = tropical }
+etolia_west_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = olives }
 sea_0254 = { topography = ocean climate = tropical }
+tower_of_the_winds = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = salt natural_harbor_suitability = 0.5 }
 sea_0255 = { topography = ocean climate = tropical }
 sea_0256 = { topography = ocean climate = tropical }
 sea_0257 = { topography = ocean climate = tropical }
-sea_0258 = { topography = coastal_ocean climate = tropical }
+north_rowan_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
 sea_0259 = { topography = ocean climate = tropical }
-tower_of_the_winds = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = salt natural_harbor_suitability = 0.5 }
 rowan_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = olives }
-vicovaro_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = medicaments }
-sea_0260 = { topography = ocean climate = tropical }
 baccala_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = wheat }
+etolian_wind_sea_loc = { topography = coastal_ocean climate = tropical }
+south_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
+sea_0260 = { topography = ocean climate = tropical }
+ymlac_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = wheat }
 sea_0261 = { topography = ocean climate = tropical }
+vicovaro_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = vicovaran raw_material = medicaments }
 sea_0262 = { topography = ocean climate = tropical }
 sea_0263 = { topography = coastal_ocean climate = tropical }
-ymlac_steppe = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = wheat }
-sea_0265 = { topography = ocean climate = tropical }
-nilfgaard_mountains_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = wheat }
+darn_ruach = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = medicaments }
+great_sea_south_waters_loc_0110 = { topography = ocean climate = tropical }
 eiddon = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = etolian raw_material = salt natural_harbor_suitability = 0.5 }
+baccala_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = catholic culture = custom_culture raw_material = fish natural_harbor_suitability = 0.9 }
+sea_0265 = { topography = ocean climate = tropical }
 sea_0266 = { topography = coastal_ocean climate = tropical }
+loc_grim = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = wheat }
 sea_0267 = { topography = ocean climate = tropical }
 sea_0268 = { topography = ocean climate = tropical }
-loc_grim = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = wheat }
+nilfgaard_mountains_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = wheat }
 darn_ymlac = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = medicaments }
 ymlac_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = fiber_crops }
 sea_0269 = { topography = ocean climate = tropical }
 sea_0270 = { topography = ocean climate = tropical }
 sea_0271 = { topography = coastal_ocean climate = tropical }
 sea_0272 = { topography = ocean climate = tropical }
-nilfgaard = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fiber_crops natural_harbor_suitability = 0.25 }
-lower_alba_mountains_loc = { topography = flatland vegetation = farmland climate = subtropical religion = melitele_religion culture = nilfgaardian raw_material = fiber_crops }
 sea_0273 = { topography = coastal_ocean climate = tropical }
 sea_0274 = { topography = ocean climate = tropical }
 sea_0275 = { topography = ocean climate = tropical }
-darn_ruach = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = medicaments }
 sea_0276 = { topography = ocean climate = tropical }
+nilfgaard = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fiber_crops natural_harbor_suitability = 0.25 }
 sea_0277 = { topography = ocean climate = tropical }
 sea_0278 = { topography = ocean climate = tropical }
 sea_0279 = { topography = ocean climate = tropical }
-sea_0280 = { topography = ocean climate = tropical }
+lower_alba_mountains_loc = { topography = flatland vegetation = farmland climate = subtropical religion = melitele_religion culture = nilfgaardian raw_material = fiber_crops }
 lower_alba_fields_loc_01 = { topography = flatland vegetation = farmland climate = subtropical religion = melitele_religion culture = nilfgaardian raw_material = wheat }
 rowan_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = horses }
+sea_0280 = { topography = ocean climate = tropical }
+alba_delta_sea_loc = { topography = coastal_ocean climate = tropical }
+south_rowan_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
+liddertal = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = medicaments }
 sea_0282 = { topography = ocean climate = tropical }
 sea_0283 = { topography = ocean climate = tropical }
 tarnhann = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = wheat }
 sea_0284 = { topography = ocean climate = tropical }
 viroleda = { topography = flatland vegetation = farmland climate = subtropical religion = melitele_religion culture = nilfgaardian raw_material = horses }
 lower_alba_fields_loc_02 = { topography = flatland vegetation = farmland climate = subtropical religion = melitele_religion culture = nilfgaardian raw_material = clay }
-liddertal = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = ymlacian raw_material = medicaments }
-castel_graupain = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fish }
+nilfgaard_sea_loc_01 = { topography = coastal_ocean climate = tropical }
+castel_graupain = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0286 = { topography = ocean climate = tropical }
-winneburg_mountains_loc_01 = { topography = mountain_wasteland vegetation = sparse climate = arid }
 sea_0287 = { topography = ocean climate = tropical }
 sea_0288 = { topography = ocean climate = tropical }
+darn_rowan_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = catholic culture = custom_culture raw_material = wheat }
 sea_0289 = { topography = ocean climate = oceanic }
 sea_0290 = { topography = ocean climate = tropical }
 sea_0291 = { topography = ocean climate = tropical }
+winneburg_mountains_loc_01 = { topography = flatland_wasteland vegetation = sparse climate = arid }
+winneburg_mountains_loc_02 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = olives }
 sea_0292 = { topography = ocean climate = tropical }
 sea_0293 = { topography = coastal_ocean climate = tropical }
-winnerburg = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fish }
+winneburg_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = wheat }
+winnerburg = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = fish natural_harbor_suitability = 0.5 }
 sea_0294 = { topography = ocean climate = tropical }
 sea_0295 = { topography = ocean climate = tropical }
 sea_0296 = { topography = ocean climate = tropical }
-winneburg_mountains_loc_02 = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = olives }
+winneburg_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = horses }
 sea_0297 = { topography = ocean climate = tropical }
 sea_0298 = { topography = ocean climate = tropical }
 sea_0299 = { topography = ocean climate = tropical }
@@ -648,220 +865,3 @@ sea_0300 = { topography = ocean climate = tropical }
 sea_0301 = { topography = ocean climate = tropical }
 sea_0302 = { topography = coastal_ocean climate = tropical }
 sea_0303 = { topography = ocean climate = tropical }
-winneburg_hills_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = horses }
-winneburg_fields_loc = { topography = flatland vegetation = farmland climate = mediterranean religion = melitele_religion culture = nilfgaardian raw_material = wheat }
-inis_porhoet = { topography = flatland vegetation = woods climate = subpolar raw_material = fish }
-Rakverelin = { topography = flatland vegetation = woods climate = subpolar raw_material = amber }
-narok_mines_loc_01 = { topography = flatland vegetation = woods climate = cold_arid raw_material = copper }
-Velhad_north = { topography = flatland vegetation = woods climate = subpolar raw_material = goods_gold }
-lan_exeter_mines_loc_01 = { topography = flatland vegetation = woods climate = subpolar raw_material = tin }
-velhad_valley = { topography = flatland vegetation = grasslands climate = subpolar raw_material = goods_gold }
-lan_exeter_mines_loc_03 = { topography = flatland vegetation = grasslands climate = subpolar raw_material = lead }
-Exeter_field = { topography = flatland vegetation = woods climate = subpolar raw_material = silver }
-Pont_Vanis = { topography = flatland vegetation = woods climate = subpolar raw_material = salt natural_harbor_suitability = 0.9 }
-talgar = { topography = flatland vegetation = woods climate = subpolar raw_material = fish }
-Talgar_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = sand }
-Tancarville = { topography = flatland vegetation = woods climate = continental raw_material = lumber }
-Creyden_town = { topography = flatland vegetation = woods climate = continental raw_material = stone }
-creyden_flat = { topography = flatland vegetation = woods climate = continental raw_material = fur }
-Creyden_forest = { topography = flatland vegetation = forest climate = continental raw_material = fur }
-Creigiau = { topography = flatland vegetation = woods climate = subpolar raw_material = lumber }
-Malleore_town = { topography = flatland vegetation = woods climate = subpolar raw_material = lumber }
-Malleore_forest = { topography = flatland vegetation = forest climate = subpolar raw_material = lumber }
-Creyden_Brea_Bank = { topography = flatland vegetation = woods climate = continental raw_material = lumber }
-Malleore_Corridor = { topography = flatland vegetation = woods climate = subpolar raw_material = lumber }
-Barefield_Town = { topography = flatland vegetation = woods climate = subpolar raw_material = wool }
-Chiava_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = wool }
-Braa_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = wool }
-Barefield_corridor = { topography = flatland vegetation = woods climate = subpolar raw_material = lumber }
-Western_Mountain_Range = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-proviss_dm = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-North_Kovir_dragon_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-Kovir_Mountain_Range = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
-Greate_kestrel = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
-toina_source = { topography = hills vegetation = woods climate = subpolar raw_material = dimeritium }
-narok_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = dimeritium }
-narok_west_coast = { topography = flatland vegetation = woods climate = subpolar raw_material = fish }
-aedd_gynvael = { topography = flatland vegetation = woods climate = subpolar raw_material = wheat }
-aedd_neck = { topography = flatland vegetation = woods climate = subpolar raw_material = dimeritium }
-tridam = { topography = flatland vegetation = woods climate = subpolar raw_material = goods_gold }
-proviss_flat = { topography = flatland vegetation = woods climate = subpolar raw_material = salt }
-lan_exeter = { topography = flatland vegetation = woods climate = subpolar raw_material = sand natural_harbor_suitability = 0.85 }
-velhad_source = { topography = hills vegetation = woods climate = subpolar raw_material = goods_gold }
-lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = subpolar raw_material = silver }
-targo_cost = { topography = flatland vegetation = woods climate = subpolar raw_material = iron }
-yspaden_bay = { topography = coastal_ocean climate = continental }
-hengfors_sea = { topography = ocean climate = continental }
-buina_bay = { topography = coastal_ocean climate = continental }
-blue_sea_1 = { topography = ocean climate = continental }
-pont_vanis_sea_1 = { topography = ocean climate = continental }
-pontar_delta = { topography = coastal_ocean climate = continental }
-far_sea_1 = { topography = ocean climate = continental }
-mists_sea_1 = { topography = coastal_ocean climate = continental }
-mists_sea_2 = { topography = coastal_ocean climate = mediterranean }
-mists_sea_3 = { topography = coastal_ocean climate = mediterranean }
-mists_sea_4 = { topography = coastal_ocean climate = continental }
-mists_sea_brg = { topography = ocean climate = mediterranean }
-faroe_sea_1 = { topography = coastal_ocean climate = continental }
-faroe_sea_2 = { topography = coastal_ocean climate = mediterranean }
-faroe_sea_3 = { topography = coastal_ocean climate = mediterranean }
-faroe_sea_4 = { topography = coastal_ocean climate = mediterranean }
-faroe_sea_5 = { topography = coastal_ocean climate = mediterranean }
-sea_0101 = { topography = coastal_ocean climate = oceanic }
-sea_0102 = { topography = coastal_ocean climate = continental }
-sea_0103 = { topography = coastal_ocean climate = continental }
-coast_kingdoms_coast_sea_1 = { topography = coastal_ocean climate = continental }
-coast_kingdoms_coast_sea_3 = { topography = coastal_ocean climate = mediterranean }
-new_sea_loc_1 = { topography = coastal_ocean climate = mediterranean }
-great_sea_north_waters_sea_001 = { topography = ocean climate = mediterranean }
-greate_sea_wastland_01 = { topography = ocean climate = continental }
-greate_sea_wastland_02 = { topography = ocean climate = continental }
-roggeven_sea_01 = { topography = coastal_ocean climate = continental }
-north_sea_waters_sea_0013 = { topography = ocean climate = continental }
-greate_sea_wastland_03 = { topography = ocean climate = subtropical }
-greate_sea_wastland_04 = { topography = ocean climate = tropical }
-kestrel_three_peaks = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-malleore_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-ravine_of_the_hydra = { topography = flatland vegetation = grasslands climate = continental raw_material = fur }
-ban_ard = { topography = flatland vegetation = grasslands climate = continental raw_material = fur }
-knotgrass_meadow_loc = { topography = flatland vegetation = farmland climate = continental raw_material = copper }
-guamez_loc = { topography = flatland vegetation = farmland climate = continental raw_material = wheat }
-novigrad_loc = { topography = flatland vegetation = farmland climate = oceanic raw_material = fish natural_harbor_suitability = 1 }
-novigrad_island_loc = { topography = flatland vegetation = farmland climate = oceanic raw_material = fish }
-oxenfurt_loc = { topography = flatland vegetation = farmland climate = oceanic raw_material = medicaments }
-barefield_mountains_shield = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-east_kestrel_mountains = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-vizima_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-ellander = { topography = flatland vegetation = grasslands climate = continental raw_material = livestock }
-old_bottoms_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-mortara_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = livestock }
-carbon_mt_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
-carbon_south_west_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
-carbon_south_east_loc = { topography = mountain_wasteland vegetation = sparse climate = continental }
-carreras_eysenlaan_pass_loc = { topography = mountains vegetation = sparse climate = continental raw_material = tin }
-vengerberg_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = dyes }
-rivia = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-dillmoor = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-solveiga_north_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-bremervood_loc = { topography = flatland vegetation = grasslands climate = oceanic raw_material = fish natural_harbor_suitability = 0.5 }
-isle_of_mists_loc = { topography = hills vegetation = sparse climate = oceanic raw_material = fish }
-holmsteins_loc = { topography = hills vegetation = sparse climate = oceanic raw_material = fish }
-fayrlund_loc = { topography = hills vegetation = sparse climate = oceanic raw_material = pearls }
-fyresdal_loc = { topography = flatland vegetation = sparse climate = oceanic raw_material = wool }
-east_skellige_rock_island_01 = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-blandate_loc = { topography = hills vegetation = sparse climate = oceanic raw_material = wool }
-gedyneith_loc = { topography = flatland vegetation = sparse climate = oceanic raw_material = fish }
-nsea_0001 = { topography = ocean climate = continental }
-roggeveen_sea_loc = { topography = coastal_ocean climate = oceanic }
-kaer_trolde_harbor_sea_loc = { topography = coastal_ocean climate = continental }
-spikeroog_sea_loc_01 = { topography = coastal_ocean climate = continental }
-spikeroog_sea_loc_02 = { topography = coastal_ocean climate = continental }
-spikeroog_sea_loc_03 = { topography = coastal_ocean climate = continental }
-great_sea_north_waters_sea_loc_002 = { topography = ocean climate = mediterranean }
-kaer_trolde_way_sea_loc = { topography = coastal_ocean climate = continental }
-undvik_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
-undvik_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
-undvik_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
-undvik_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
-elverum_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
-fyresdal_harbor_sea_loc = { topography = coastal_ocean climate = mediterranean }
-redgrill_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
-d_sea_01488 = { topography = ocean climate = mediterranean }
-d_sea_0012 = { topography = ocean climate = mediterranean }
-hindarfsjall_sea_loc_01 = { topography = coastal_ocean climate = continental }
-hindarfsjall_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
-hindarfsjall_sea_loc_03 = { topography = coastal_ocean climate = mediterranean }
-hindarfsjall_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
-an_skellig_sea_loc_01 = { topography = coastal_ocean climate = continental }
-an_skellig_sea_loc_02 = { topography = coastal_ocean climate = continental }
-an_skellig_sea_rocks_loc_01 = { topography = coastal_ocean climate = oceanic }
-skellige_free_sea_loc_01 = { topography = coastal_ocean climate = continental }
-an_skellig_sea_rocks_loc_02 = { topography = coastal_ocean climate = oceanic }
-north_skellige_sea_rock_loc_01 = { topography = coastal_ocean climate = continental }
-north_skellige_sea_rock_loc_02 = { topography = coastal_ocean climate = continental }
-great_sea_north_waters_sea_loc_1122 = { topography = ocean climate = mediterranean }
-verden_sea_corridor_loc_01 = { topography = ocean climate = mediterranean }
-verden_sea_corridor_loc_02 = { topography = ocean climate = mediterranean }
-cintra_islands_loc = { topography = flatland vegetation = grasslands climate = oceanic raw_material = fish }
-cintra_loc = { topography = flatland vegetation = grasslands climate = oceanic raw_material = fish natural_harbor_suitability = 0.85 }
-smallton_loc = { topography = flatland vegetation = grasslands climate = oceanic raw_material = livestock }
-yaruga_delta_sea_loc = { topography = coastal_ocean climate = mediterranean }
-cintra_sea_loc_01 = { topography = coastal_ocean climate = mediterranean }
-cintra_sea_loc_02 = { topography = coastal_ocean climate = mediterranean }
-cintra_sea_loc_03 = { topography = ocean climate = mediterranean }
-cintra_sea_loc_04 = { topography = coastal_ocean climate = mediterranean }
-cintra_sea_loc_05 = { topography = coastal_ocean climate = mediterranean }
-tor_zirael_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = fruit }
-curavista_loc = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-south_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-stept_south_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-slopes_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-central_amell_mountains_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-north_west_amell_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-glevitzingen = { topography = flatland vegetation = woods climate = continental raw_material = lumber }
-solveiga_south_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-elskerderg_loc_01 = { topography = flatland vegetation = woods climate = continental raw_material = wild_game }
-fiery_mountains_foothills_loc_01 = { topography = flatland vegetation = grasslands climate = continental raw_material = wheat }
-fiery_mountains_foothills_loc_02 = { topography = flatland vegetation = grasslands climate = continental raw_material = iron }
-zerrikania_desert_pass_loc = { topography = flatland vegetation = sparse climate = arid raw_material = incense }
-elskerderg_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-north_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-fox_hollow_loc = { topography = flatland vegetation = farmland climate = mediterranean raw_material = olives }
-caed_myrkvid_loc = { topography = flatland vegetation = woods climate = continental raw_material = wild_game }
-tir_tochair_south_mountains_loc_01 = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-vedette_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-corvo_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-pomerol_tir_tochair_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-dol_blathanna_blue_mounth_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-north_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
-mid_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
-south_korath_desert_loc = { topography = dune_wasteland vegetation = desert climate = tropical }
-tir_tochair_sylte_source_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-late_highlands_loc = { topography = hills vegetation = grasslands climate = continental raw_material = wine }
-claremont_highlands_loc = { topography = hills vegetation = grasslands climate = continental raw_material = wine }
-stugga_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-sarda_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-glyswen_north_tir_tochair_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-glyswen_south_tir_tochair_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-mt_anur_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-magne_tir_tochair_moutain_range_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-baccala_loc = { topography = flatland vegetation = farmland climate = mediterranean raw_material = fish natural_harbor_suitability = 0.9 }
-vicovaro_east_loc = { topography = flatland vegetation = farmland climate = mediterranean raw_material = wheat }
-vicovaro_tir_torchain_mounth_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-etolian_wind_sea_loc = { topography = coastal_ocean climate = tropical }
-alba_delta_sea_loc = { topography = coastal_ocean climate = tropical }
-nilfgaard_sea_loc_01 = { topography = coastal_ocean climate = tropical }
-darn_rowan_loc = { topography = flatland vegetation = farmland climate = mediterranean raw_material = wheat }
-north_rowan_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-south_rowan_tir_tochair_mountain_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-great_sea_south_waters_loc_0110 = { topography = ocean climate = tropical }
-big_unimplemented_loc = { topography = flatland_wasteland vegetation = sparse climate = tropical }
-greate_sea_wastland_05 = { topography = ocean climate = mediterranean }
-greate_sea_wastland_06 = { topography = ocean climate = tropical }
-poviss_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-kovir_greate_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-malleore_north_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-barefield_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-kaedwen_west_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-kaedwen_north_east_dragon_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-ban_glean_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-shaerrawedd_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-kaer_morhem_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-upper_aedirn_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-dol_blathanna_east_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-liria_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-great_sea_middle_waters_sea_loc_01 = { topography = ocean climate = subtropical }
-greate_sea_wastland_07 = { topography = ocean climate = continental }
-brokilon_forest_south_loc = { topography = flatland_wasteland vegetation = forest climate = tropical }
-coast_kingdoms_coast_sea_02 = { topography = coastal_ocean climate = mediterranean }
-pont_vanis_sea_loc_01 = { topography = coastal_ocean climate = continental }
-mahakam_mountains_01 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-davors_depths = { topography = mountains vegetation = sparse climate = continental raw_material = gems }
-mahakam_mountains_loc_02 = { topography = mountain_wasteland vegetation = sparse climate = continental }
-golden_flow = { topography = mountains vegetation = sparse climate = continental raw_material = goods_gold }
-black_brook_vale_loc = { topography = mountains vegetation = sparse climate = continental raw_material = copper }
-brouver_hoog_castle_loc = { topography = mountains vegetation = sparse climate = continental raw_material = iron }
-carbon_mines_loc = { topography = mountains vegetation = sparse climate = continental raw_material = coal }
-mahacam_silver_mines_loc = { topography = mountains vegetation = sparse climate = continental raw_material = silver }
-mahacam_lead_mines_loc = { topography = mountains vegetation = sparse climate = continental raw_material = lead }
-lan_exeter_east_field_loc = { topography = flatland vegetation = farmland climate = cold_arid raw_material = iron }

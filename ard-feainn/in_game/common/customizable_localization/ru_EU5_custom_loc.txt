@@ -2,8 +2,8 @@
 	type = country
 	log_loc_errors = no
 	text = { localization_key = DUMMY_RU_GEN_CL trigger = { tag = DUMMY } }
-	text = { localization_key = PIR_RU_GEN_CL trigger = { tag = PIR } }
-	text = { localization_key = MER_RU_GEN_CL trigger = { tag = MER } }
+	text = { localization_key = PIR_RU_GEN_CL trigger = { tag = PIR1 } }
+	text = { localization_key = MER_RU_GEN_CL trigger = { tag = MER1 } }
 	text = { localization_key = SWE_RU_GEN_CL trigger = { tag = SWE } }
 	text = { localization_key = DAN_RU_GEN_CL trigger = { tag = DAN } }
 	text = { localization_key = SKE_RU_GEN_CL trigger = { tag = SKE } }
@@ -2528,8 +2528,8 @@ CL_DAT = {
 	type = country
 	log_loc_errors = no
 	text = { localization_key = DUMMY_RU_DAT_CL trigger = { tag = DUMMY } }
-	text = { localization_key = PIR_RU_DAT_CL trigger = { tag = PIR } }
-	text = { localization_key = MER_RU_DAT_CL trigger = { tag = MER } }
+	text = { localization_key = PIR_RU_DAT_CL trigger = { tag = PIR1 } }
+	text = { localization_key = MER_RU_DAT_CL trigger = { tag = MER1 } }
 	text = { localization_key = SWE_RU_DAT_CL trigger = { tag = SWE } }
 	text = { localization_key = DAN_RU_DAT_CL trigger = { tag = DAN } }
 	text = { localization_key = SKE_RU_DAT_CL trigger = { tag = SKE } }
@@ -5054,8 +5054,8 @@ CL_ACC = {
 	type = country
 	log_loc_errors = no
 	text = { localization_key = DUMMY_RU_ACC_CL trigger = { tag = DUMMY } }
-	text = { localization_key = PIR_RU_ACC_CL trigger = { tag = PIR } }
-	text = { localization_key = MER_RU_ACC_CL trigger = { tag = MER } }
+	text = { localization_key = PIR_RU_ACC_CL trigger = { tag = PIR1 } }
+	text = { localization_key = MER_RU_ACC_CL trigger = { tag = MER1 } }
 	text = { localization_key = SWE_RU_ACC_CL trigger = { tag = SWE } }
 	text = { localization_key = DAN_RU_ACC_CL trigger = { tag = DAN } }
 	text = { localization_key = SKE_RU_ACC_CL trigger = { tag = SKE } }
@@ -7580,8 +7580,8 @@ CL_INST = {
 	type = country
 	log_loc_errors = no
 	text = { localization_key = DUMMY_RU_INST_CL trigger = { tag = DUMMY } }
-	text = { localization_key = PIR_RU_INST_CL trigger = { tag = PIR } }
-	text = { localization_key = MER_RU_INST_CL trigger = { tag = MER } }
+	text = { localization_key = PIR_RU_INST_CL trigger = { tag = PIR1 } }
+	text = { localization_key = MER_RU_INST_CL trigger = { tag = MER1 } }
 	text = { localization_key = SWE_RU_INST_CL trigger = { tag = SWE } }
 	text = { localization_key = DAN_RU_INST_CL trigger = { tag = DAN } }
 	text = { localization_key = SKE_RU_INST_CL trigger = { tag = SKE } }
@@ -10106,8 +10106,8 @@ CL_PREP = {
 	type = country
 	log_loc_errors = no
 	text = { localization_key = DUMMY_RU_PREP_CL trigger = { tag = DUMMY } }
-	text = { localization_key = PIR_RU_PREP_CL trigger = { tag = PIR } }
-	text = { localization_key = MER_RU_PREP_CL trigger = { tag = MER } }
+	text = { localization_key = PIR_RU_PREP_CL trigger = { tag = PIR1 } }
+	text = { localization_key = MER_RU_PREP_CL trigger = { tag = MER1 } }
 	text = { localization_key = SWE_RU_PREP_CL trigger = { tag = SWE } }
 	text = { localization_key = DAN_RU_PREP_CL trigger = { tag = DAN } }
 	text = { localization_key = SKE_RU_PREP_CL trigger = { tag = SKE } }
@@ -15672,7 +15672,7 @@ CL_tt = {
 end_fem = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_fem_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_fem_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_fem_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_fem_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_fem_CL trigger = { tag = GLH } }
@@ -15733,7 +15733,7 @@ end_fem = {
 	text = { localization_key = MUG_RU_end_fem_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_fem_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_fem_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_fem_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_fem_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_fem_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_fem_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_fem_CL trigger = { tag = MEDICI } }
@@ -18231,7 +18231,7 @@ end_fem = {
 end_etyut = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_etyut_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_etyut_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_etyut_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_etyut_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_etyut_CL trigger = { tag = GLH } }
@@ -18292,7 +18292,7 @@ end_etyut = {
 	text = { localization_key = MUG_RU_end_etyut_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_etyut_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_etyut_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_etyut_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_etyut_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_etyut_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_etyut_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_etyut_CL trigger = { tag = MEDICI } }
@@ -20790,7 +20790,7 @@ end_etyut = {
 end_etut = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_etut_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_etut_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_etut_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_etut_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_etut_CL trigger = { tag = GLH } }
@@ -20851,7 +20851,7 @@ end_etut = {
 	text = { localization_key = MUG_RU_end_etut_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_etut_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_etut_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_etut_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_etut_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_etut_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_etut_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_etut_CL trigger = { tag = MEDICI } }
@@ -23349,7 +23349,7 @@ end_etut = {
 end_gegu = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_gegu_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_gegu_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_gegu_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_gegu_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_gegu_CL trigger = { tag = GLH } }
@@ -23410,7 +23410,7 @@ end_gegu = {
 	text = { localization_key = MUG_RU_end_gegu_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_gegu_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_gegu_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_gegu_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_gegu_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_gegu_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_gegu_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_gegu_CL trigger = { tag = MEDICI } }
@@ -25908,7 +25908,7 @@ end_gegu = {
 end_enna = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_enna_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_enna_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_enna_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_enna_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_enna_CL trigger = { tag = GLH } }
@@ -25969,7 +25969,7 @@ end_enna = {
 	text = { localization_key = MUG_RU_end_enna_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_enna_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_enna_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_enna_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_enna_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_enna_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_enna_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_enna_CL trigger = { tag = MEDICI } }
@@ -28467,7 +28467,7 @@ end_enna = {
 end_itat = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_itat_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_itat_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_itat_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_itat_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_itat_CL trigger = { tag = GLH } }
@@ -28528,7 +28528,7 @@ end_itat = {
 	text = { localization_key = MUG_RU_end_itat_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_itat_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_itat_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_itat_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_itat_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_itat_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_itat_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_itat_CL trigger = { tag = MEDICI } }
@@ -31026,7 +31026,7 @@ end_itat = {
 end_ityat = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_ityat_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_ityat_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_ityat_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_ityat_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_ityat_CL trigger = { tag = GLH } }
@@ -31087,7 +31087,7 @@ end_ityat = {
 	text = { localization_key = MUG_RU_end_ityat_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_ityat_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_ityat_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_ityat_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_ityat_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_ityat_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_ityat_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_ityat_CL trigger = { tag = MEDICI } }
@@ -33585,7 +33585,7 @@ end_ityat = {
 end_assya = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_end_assya_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_end_assya_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_end_assya_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_end_assya_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_end_assya_CL trigger = { tag = GLH } }
@@ -33646,7 +33646,7 @@ end_assya = {
 	text = { localization_key = MUG_RU_end_assya_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_end_assya_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_end_assya_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_end_assya_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_end_assya_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_end_assya_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_end_assya_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_end_assya_CL trigger = { tag = MEDICI } }
@@ -36144,7 +36144,7 @@ end_assya = {
 predlog_kko = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_predlog_kko_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_predlog_kko_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_predlog_kko_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_predlog_kko_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_predlog_kko_CL trigger = { tag = GLH } }
@@ -36205,7 +36205,7 @@ predlog_kko = {
 	text = { localization_key = MUG_RU_predlog_kko_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_predlog_kko_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_predlog_kko_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_predlog_kko_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_predlog_kko_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_predlog_kko_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_predlog_kko_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_predlog_kko_CL trigger = { tag = MEDICI } }
@@ -38703,7 +38703,7 @@ predlog_kko = {
 predlog_sso = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_predlog_sso_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_predlog_sso_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_predlog_sso_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_predlog_sso_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_predlog_sso_CL trigger = { tag = GLH } }
@@ -38764,7 +38764,7 @@ predlog_sso = {
 	text = { localization_key = MUG_RU_predlog_sso_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_predlog_sso_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_predlog_sso_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_predlog_sso_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_predlog_sso_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_predlog_sso_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_predlog_sso_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_predlog_sso_CL trigger = { tag = MEDICI } }
@@ -41262,7 +41262,7 @@ predlog_sso = {
 predlog_obo = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_predlog_obo_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_predlog_obo_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_predlog_obo_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_predlog_obo_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_predlog_obo_CL trigger = { tag = GLH } }
@@ -41323,7 +41323,7 @@ predlog_obo = {
 	text = { localization_key = MUG_RU_predlog_obo_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_predlog_obo_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_predlog_obo_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_predlog_obo_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_predlog_obo_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_predlog_obo_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_predlog_obo_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_predlog_obo_CL trigger = { tag = MEDICI } }
@@ -43821,7 +43821,7 @@ predlog_obo = {
 predlog_vvo = {
 	type = country
 	log_loc_errors = no
-	text = { localization_key = PIR_RU_predlog_vvo_CL trigger = { tag = PIR } }
+	text = { localization_key = PIR_RU_predlog_vvo_CL trigger = { tag = PIR1 } }
 	text = { localization_key = SLK_RU_predlog_vvo_CL trigger = { tag = SLK } }
 	text = { localization_key = BSH_RU_predlog_vvo_CL trigger = { tag = BSH } }
 	text = { localization_key = GLH_RU_predlog_vvo_CL trigger = { tag = GLH } }
@@ -43882,7 +43882,7 @@ predlog_vvo = {
 	text = { localization_key = MUG_RU_predlog_vvo_CL trigger = { tag = MUG } }
 	text = { localization_key = BAH_RU_predlog_vvo_CL trigger = { tag = BAH } }
 	text = { localization_key = NOG_RU_predlog_vvo_CL trigger = { tag = NOG } }
-	text = { localization_key = MER_RU_predlog_vvo_CL trigger = { tag = MER } }
+	text = { localization_key = MER_RU_predlog_vvo_CL trigger = { tag = MER1 } }
 	text = { localization_key = MEDICI_RU_predlog_vvo_CL trigger = { tag = MEDICI } }
 	text = { localization_key = SMI_RU_predlog_vvo_CL trigger = { tag = SMI } }
 	text = { localization_key = MEDICI_RU_predlog_vvo_CL trigger = { tag = MEDICI } }

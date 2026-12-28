@@ -220,7 +220,7 @@ privateers.5 = {
 	option = {
 		name = privateers.5.a
 		random_privateer_from_country = {
-			change_privateer_owner = c:PIR
+			change_privateer_owner = c:PIR1
 		}
 	}
 }
@@ -308,7 +308,7 @@ privateers.8 = {
 		any_privateer_from_country = {
 			area = {
 				any_privateer_in_area = {
-					owner = c:PIR
+					owner = c:PIR1
 				}
 			}
 		}
@@ -325,7 +325,7 @@ privateers.8 = {
 			limit = {
 				area = {
 					any_privateer_in_area = {
-						owner = c:PIR
+						owner = c:PIR1
 					}
 				}
 			}
@@ -334,7 +334,7 @@ privateers.8 = {
 			area = {
 				random_privateer_in_area = {
 					limit = {
-						owner = c:PIR
+						owner = c:PIR1
 					}
 					save_scope_as = pirate
 				}
