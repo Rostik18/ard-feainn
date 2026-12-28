@@ -65,6 +65,6 @@ Ownership is by province; the only location-level split is Skellige.
 
 ## Lore notes from the owner (28 Dec 2026)
 
-- **Mahakam (MAH):** the capital is `brouver_hoog_castle_loc` (Mount Carbon). Brouver Hoog is the canonical Elder, but the sources make him about 130 years old in 1000 and Elder only from about 1068 (doc 04, section 2.7). The owner must pick: unnamed earlier Elder in 1000 plus an event in 1068 (recommended), or Hoog already Elder.
+- **Mahakam (MAH):** the capital is `brouver_hoog_castle_loc` (Mount Carbon). Decided: in 1000 the Elder is Brouver Hoog's unnamed father (born 670, dies 1068.6.1 via `death_date`); Brouver (born 870) is his heir and succeeds then (doc 04, section 2.7). Dynasty name: Hoog.
 - **Redania (RDN):** the founder **Sambuk** is a legendary ancestor, not the ruler in 1000. The dynasty can carry his name. Desmond and Kerbin are the other two legendary first human rulers; their realms are not yet identified.
 - Both notes are also in doc 04, sections 2.4 and 4.

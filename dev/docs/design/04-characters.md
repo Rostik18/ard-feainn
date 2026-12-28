@@ -329,6 +329,13 @@ at about 130 years of age then and Elder only from about 1060 to 1070. Options f
 2. Brouver Hoog is already Elder in 1000 (an owner liberty, 70 years too early). Simpler, but breaks the "two centuries" statement.
 3. He is Elder and the dwarves are simply longer lived (nothing in canon supports it).
 
+**DECIDED (28 Dec 2026, owner): option 1 with a father.** At 1000 Mahakam is ruled by Brouver's **father**, an unnamed Elder
+(placeholder `af_mah_ruler`, name key `name_charles`, to be replaced; born 670, **`death_date = 1068.6.1`**, i.e. about 398 years old,
+no event needed: `character_db` supports `death_date`). **Brouver Hoog** (`af_brouver_hoog`, born 870.9.1, dwarf, Dwarven faith, dynasty
+Hoog, `father = af_mah_ruler`) is his son and heir and becomes Elder in 1068, which matches "two centuries" of rule by the 1260s.
+Implemented in `apply_countries.py`, files `05_characters.txt`, `04_dynasties.txt`. Open risk: ordinary EU5 mortality may kill a 330-year-old
+character before 1068 (unverified; a dwarf lifespan rule is still needed, see below).
+
 Design requirements for the mod (whichever option is chosen):
 - Dwarf lifespan: rulers must be able to live 350 to 400 years. Needs a check in EU5 (character death age is probably global, so a dwarf-culture or trait rule may be needed: unverified).
 - Ruler traits for Mahakam: traditionalist, paranoid, xenophobic (policy: no immigration, tradition over innovation: set `traditionalist_vs_innovative`, `outward_vs_inward` strongly inward, closed borders).

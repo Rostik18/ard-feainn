@@ -156,7 +156,23 @@ for i, (t, c) in enumerate(countries.items()):
 \t\tdynasty = af_{t.lower()}_dynasty
 \t\ttag = {t}
 \t}}""")
-    loc += [f' {t}: "{c["name"]}"', f' {t}_ADJ: "{c["adj"]}"', f' af_{t.lower()}_dynasty: "House of {c["name"]}"']
+    if t == 'MAH':
+        # Doc 04 section 2.7: the ruler in 1000 is Hoog's father (placeholder name), who dies in 1068; the
+        # canonical Elder Brouver Hoog (born about 870) then succeeds him. The son is written AFTER the parent.
+        chs[-1] = chs[-1].replace('birth_date = ' + chs[-1].split('birth_date = ')[1].split('\n')[0], 'birth_date = 670.3.1\n\t\tdeath_date = 1068.6.1')
+        chs.append(f"""\taf_brouver_hoog = {{
+\t\tfirst_name = {{ name = name_brouver }}
+\t\tculture = dwarf
+\t\treligion = dwarven_religion
+\t\tadm = 75 dip = 50 mil = 40
+\t\tbirth_date = 870.9.1
+\t\tbirth = {c['capital']}
+\t\tdynasty = af_mah_dynasty
+\t\tfather = af_mah_ruler
+\t\ttag = MAH
+\t}}""")
+    loc += [f' {t}: "{c["name"]}"', f' {t}_ADJ: "{c["adj"]}"', f' af_{t.lower()}_dynasty: "{"Hoog" if t == "MAH" else "House of " + c["name"]}"']
+    if t == 'MAH': loc.append(' name_brouver: "Brouver"')
 cs.append('\t}\n}')
 ds.append('}'); chs.append('}')
 with open('dev/data/country_plan.csv', 'w', newline='') as f:

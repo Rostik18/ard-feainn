@@ -174,9 +174,21 @@ character_db = {
 		culture = dwarf
 		religion = dwarven_religion
 		adm = 74 dip = 52 mil = 56
-		birth_date = 957.6.1
+		birth_date = 670.3.1
+		death_date = 1068.6.1
 		birth = brouver_hoog_castle_loc
 		dynasty = af_mah_dynasty
+		tag = MAH
+	}
+	af_brouver_hoog = {
+		first_name = { name = name_brouver }
+		culture = dwarf
+		religion = dwarven_religion
+		adm = 75 dip = 50 mil = 40
+		birth_date = 870.9.1
+		birth = brouver_hoog_castle_loc
+		dynasty = af_mah_dynasty
+		father = af_mah_ruler
 		tag = MAH
 	}
 	af_rdn_ruler = {
