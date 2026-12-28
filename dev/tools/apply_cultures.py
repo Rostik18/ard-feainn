@@ -199,8 +199,6 @@ def pops():
         n += 1; return m.group(0).replace('religion = catholic culture = custom_culture', f'religion = {dom[name][1]} culture = {dom[name][0]}')
     s = re.sub(r'^(\S+) = \{[^\n]*religion = catholic culture = custom_culture[^\n]*\}', rep, s, flags=re.M)
     rw(p, s); print('templates updated', n, 'pops locations', len(rows))
-    # custom_culture stays defined; allow it to have no pops
-    p = C + 'cultures/pmg_cultures.txt'; s = open(p, encoding='utf-8-sig').read()
-    if 'suppress_no_pops_error' not in s: s = s.replace('\topinions = {', '\tsuppress_no_pops_error = yes\n\topinions = {', 1); rw(p, BOM + s)
+
 build_cultures(); build_languages(); build_religions(); build_loc(); pops()
 print('write' if W else 'dry run')
