@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make rivers wider and let them widen downstream.
 
-River width is the palette index of each river pixel (4 narrow, 5, 8, 11, 15 widest; 0/1/2 are markers).
+River width is the palette index of each river pixel (vanilla: 4 narrow, 5, 11, 15 widest; 0/1/2 are markers).
 The river is traced from its source marker; the width grows with the distance travelled from the source
 (a proxy for water volume), side branches of a delta are one tier narrower than the main channel, and the
 systems of the trunk rivers (Pontar, Yaruga) widen earlier and reach the widest tier.
@@ -14,11 +14,14 @@ from scipy import ndimage
 Image.MAX_IMAGE_PIXELS = None
 src, dst = sys.argv[1], sys.argv[2]
 MD = 'ard-feainn/in_game/map_data'
-TIER_IDX = [5, 8, 11, 15]       # palette indices narrow to wide (4, the old default, is no longer used)
-NORMAL = [0.0, 0.35, 0.7, 9.9]  # fraction of the river's length from the source at which the next tier starts (15 is never reached)
-TRUNK = [0.0, 0.10, 0.30, 0.55]  # the trunk rivers widen earlier and reach the widest tier
+# Vanilla palette (taken from the vanilla rivers.png, dev/data/vanilla_rivers_palette.json): the vanilla map only uses
+# 4 = (0,200,255) narrow, 5 = (0,150,255), 11 = (0,0,100) and 15 = (24,206,0) widest (Danube mouth). We use the same four.
+TIER_IDX = [4, 5, 11, 15]
+NORMAL = [-1, 0.0, 0.30, 9.9]   # fraction of the river's length from the source at which the next tier starts (15 never reached)
+TRUNK = [-1, 0.0, 0.08, 0.25]    # the trunk rivers widen earlier and reach the widest tier
 TRUNKS = ['pontar_delta', 'yaruga_delta_sea_loc']   # a river system containing one of these delta locations is a trunk
-im = Image.open(src); pal = im.getpalette(); r = np.array(im); H, W = r.shape
+im = Image.open(src); r = np.array(im); H, W = r.shape
+import json; pal = json.load(open('dev/data/vanilla_rivers_palette.json'))
 m = r < 250
 names = {mm.group(1): mm.group(2) for mm in re.finditer(r'^\s*(\S+)\s*=\s*([0-9a-fA-F]{6})', open(f'{MD}/named_locations/00_default.txt').read(), re.M)}
 loc = np.array(Image.open(f'{MD}/locations.png').convert('RGB'))
