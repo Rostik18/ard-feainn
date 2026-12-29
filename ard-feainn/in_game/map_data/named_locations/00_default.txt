@@ -1,4 +1,4 @@
-greate_sea_wastland_01 = 080080
+﻿greate_sea_wastland_01 = 080080
 sea_0001 = 35295d
 sea_0003 = 69295d
 sea_0002 = 646ec0
@@ -47,7 +47,7 @@ aedd_neck = cbbb54
 kaedwen_dragon_foothills_barrens_loc_04 = b0cf80
 Creyden_town = 551339
 targo_cost = 05db1c
-valdrest = 0ad413
+valdrest = 287bfa
 shaerrawedd_blue_mountains_loc = 9c95da
 lan_exeter = 647a4a
 proviss_flat = 4d58f8

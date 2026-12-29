@@ -1,218 +1,1226 @@
-﻿ocean_the_continent = {
+ocean_the_continent = {
 	ocean_north_sub_continent = {
 		ocean_north_sub_continent_region = {
 			ocean_north_sub_continent_region_sea_01 = {
-				ocean_north_sub_continent_region_sea_01_01 = { great_sea_south_waters_loc_0110 greate_sea_wastland_04 sea_0252 sea_0255 sea_0256 sea_0274 sea_0280 greate_sea_wastland_06 }
-				ocean_north_sub_continent_region_sea_01_02 = { greate_sea_wastland_03 sea_0159 sea_0167 sea_0178 sea_0184 sea_0193 sea_0153 sea_0164 }
-				ocean_north_sub_continent_region_sea_01_03 = { sea_0154 sea_0156 sea_0163 sea_0161 sea_0172 sea_0170 sea_0181 sea_0176 }
-				ocean_north_sub_continent_region_sea_01_04 = { sea_0190 sea_0198 sea_0200 sea_0206 sea_0204 sea_0209 sea_0215 sea_0222 }
-				ocean_north_sub_continent_region_sea_01_05 = { sea_0229 sea_0234 sea_0240 sea_0238 sea_0243 }
-				ocean_north_sub_continent_region_sea_01_06 = { sea_0287 sea_0295 sea_0300 }
+				ocean_north_sub_continent_region_sea_01_01 = {
+					great_sea_south_waters_loc_0110
+					greate_sea_wastland_04
+					sea_0252
+					sea_0255
+					sea_0256
+					sea_0274
+					sea_0280
+					greate_sea_wastland_06
+				}
+				ocean_north_sub_continent_region_sea_01_02 = {
+					greate_sea_wastland_03
+					sea_0159
+					sea_0167
+					sea_0178
+					sea_0184
+					sea_0193
+					sea_0153
+					sea_0164
+				}
+				ocean_north_sub_continent_region_sea_01_03 = {
+					sea_0154
+					sea_0156
+					sea_0163
+					sea_0161
+					sea_0172
+					sea_0170
+					sea_0181
+					sea_0176
+				}
+				ocean_north_sub_continent_region_sea_01_04 = {
+					sea_0190
+					sea_0198
+					sea_0200
+					sea_0206
+					sea_0204
+					sea_0209
+					sea_0215
+					sea_0222
+				}
+				ocean_north_sub_continent_region_sea_01_05 = {
+					sea_0229
+					sea_0234
+					sea_0240
+					sea_0238
+					sea_0243
+				}
+				ocean_north_sub_continent_region_sea_01_06 = {
+					sea_0287
+					sea_0295
+					sea_0300
+				}
 			}
 			ocean_north_sub_continent_region_sea_02 = {
-				ocean_north_sub_continent_region_sea_02_01 = { sea_0067 sea_0068 sea_0076 }
+				ocean_north_sub_continent_region_sea_02_01 = {
+					sea_0067
+					sea_0068
+					sea_0076
+				}
 			}
 			ocean_north_sub_continent_region_sea_03 = {
-				ocean_north_sub_continent_region_sea_03_01 = { sea_0072 sea_0077 }
+				ocean_north_sub_continent_region_sea_03_01 = {
+					sea_0072
+					sea_0077
+				}
 			}
 		}
 	}
 	ocean_south_sub_continent = {
 		ocean_south_sub_continent_region = {
 			ocean_south_sub_continent_region_sea_01 = {
-				ocean_south_sub_continent_region_sea_01_01 = { sea_0157 sea_0169 sea_0174 sea_0179 sea_0183 sea_0188 sea_0189 sea_0191 }
-				ocean_south_sub_continent_region_sea_01_02 = { sea_0194 sea_0196 sea_0202 sea_0203 sea_0205 sea_0210 sea_0214 sea_0218 }
-				ocean_south_sub_continent_region_sea_01_03 = { sea_0217 sea_0224 sea_0226 sea_0237 sea_0223 sea_0235 sea_0246 sea_0248 }
-				ocean_south_sub_continent_region_sea_01_04 = { sea_0225 sea_0231 sea_0233 sea_0241 sea_0247 sea_0249 sea_0254 sea_0253 }
-				ocean_south_sub_continent_region_sea_01_05 = { sea_0257 sea_0265 sea_0268 sea_0260 sea_0269 sea_0270 sea_0261 sea_0278 }
+				ocean_south_sub_continent_region_sea_01_01 = {
+					sea_0157
+					sea_0169
+					sea_0174
+					sea_0179
+					sea_0183
+					sea_0188
+					sea_0189
+					sea_0191
+				}
+				ocean_south_sub_continent_region_sea_01_02 = {
+					sea_0194
+					sea_0196
+					sea_0202
+					sea_0203
+					sea_0205
+					sea_0210
+					sea_0214
+					sea_0218
+				}
+				ocean_south_sub_continent_region_sea_01_03 = {
+					sea_0217
+					sea_0224
+					sea_0226
+					sea_0237
+					sea_0223
+					sea_0235
+					sea_0246
+					sea_0248
+				}
+				ocean_south_sub_continent_region_sea_01_04 = {
+					sea_0225
+					sea_0231
+					sea_0233
+					sea_0241
+					sea_0247
+					sea_0249
+					sea_0254
+					sea_0253
+				}
+				ocean_south_sub_continent_region_sea_01_05 = {
+					sea_0257
+					sea_0265
+					sea_0268
+					sea_0260
+					sea_0269
+					sea_0270
+					sea_0261
+					sea_0278
+				}
 			}
 			ocean_south_sub_continent_region_sea_02 = {
-				ocean_south_sub_continent_region_sea_02_01 = { sea_0275 sea_0276 sea_0286 sea_0289 sea_0277 sea_0291 sea_0292 sea_0303 }
-				ocean_south_sub_continent_region_sea_02_02 = { sea_0283 sea_0284 sea_0290 sea_0297 sea_0298 sea_0296 sea_0301 }
+				ocean_south_sub_continent_region_sea_02_01 = {
+					sea_0275
+					sea_0276
+					sea_0286
+					sea_0289
+					sea_0277
+					sea_0291
+					sea_0292
+					sea_0303
+				}
+				ocean_south_sub_continent_region_sea_02_02 = {
+					sea_0283
+					sea_0284
+					sea_0290
+					sea_0297
+					sea_0298
+					sea_0296
+					sea_0301
+				}
 			}
 		}
 	}
 }
+
 the_continent = {
 	north_sub_continent = {
 		the_north_region = {
 			hengfors_league_area = {
-				barefield_province = { Chiava_flat Braa_flat Barefield_Town Barefield_corridor barefield_dragon_mountains_loc barefield_mountains_shield kestrel_three_peaks }
-				caingorn_province = { caingorn_plateau_loc crinfrid hengfors }
-				creyden_province = { creyden_flat Creyden_forest Tancarville Creyden_town Creyden_Brea_Bank Kovir_Mountain_Range North_Kovir_dragon_mountains }
-				malleore_province = { Creigiau Malleore_forest Malleore_town Malleore_Corridor malleore_mountains malleore_north_dragon_mountains_loc }
-				yamurlak_province = { yspaden yamurlak_barrens_loc jamurlak luton blaviken }
+				barefield_province = {
+					Chiava_flat
+					Braa_flat
+					Barefield_Town
+					Barefield_corridor
+					barefield_dragon_mountains_loc
+					barefield_mountains_shield
+					kestrel_three_peaks
+				}
+				caingorn_province = {
+					caingorn_plateau_loc
+					crinfrid
+					hengfors
+				}
+				creyden_province = {
+					creyden_flat
+					Creyden_forest
+					Tancarville
+					Creyden_town
+					Creyden_Brea_Bank
+					Kovir_Mountain_Range
+					North_Kovir_dragon_mountains
+				}
+				malleore_province = {
+					Creigiau
+					Malleore_forest
+					Malleore_town
+					Malleore_Corridor
+					malleore_mountains
+					malleore_north_dragon_mountains_loc
+				}
+				yamurlak_province = {
+					yspaden
+					yamurlak_barrens_loc
+					jamurlak
+					luton
+					blaviken
+				}
 			}
 			kaedwen_area = {
-				ard_carraigh_province = { kaer_morhen ard_carraigh_barrens_loc ard_carraigh daevon }
-				ban_glean_province = { ban_ard est_haemlet ban_glean_steppe_loc loc_muinne ban_glean ban_glean_blue_mountains_loc upper_aedirn_blue_mountains_loc }
-				beaches_fields_province = { beaches_fields_hills_loc beeches beaches_fields_steppe_loc_02 beaches_fields_steppe_loc_01 ravine_of_the_hydra beaches_fields_steppe_loc_03 east_kestrel_mountains wasteland_0009 wasteland_0011 }
-				gwenllech_lixela_province = { gwenllech_lixela_barrens_loc_01 gwenllech_lixela_barrens_loc_02 gwenllech_lixela_steppe_loc_01 gwenllech_lixela_steppe_loc_02 shaerrawedd_blue_mountains_loc }
-				kaedwen_dragon_foothills_province = { kaedwen_dragon_foothills_mountains_loc_02 kaedwen_dragon_foothills_mountains_loc_01 kaedwen_dragon_foothills_barrens_loc_03 kaedwen_dragon_foothills_plateau_loc kaedwen_dragon_foothills_barrens_loc_02 kaedwen_dragon_foothills_barrens_loc_04 kaedwen_dragon_foothills_barrens_loc_01 wattweir kaedwen_dragon_foothills_barrens_loc_05 Greate_kestrel kaedwen_north_east_dragon_mountains_loc kaedwen_west_dragon_mountains_loc kaer_morhem_blue_mountains_loc wasteland_0007 }
-				shaerrawedd_province = { leyda shaerrawedd shaerrawedd_mountains_loc shaerrawedd_steppe_loc_01 shaerrawedd_steppe_loc_02 shaerrawedd_forest_loc }
+				ard_carraigh_province = {
+					kaer_morhen
+					ard_carraigh_barrens_loc
+					ard_carraigh
+					daevon
+				}
+				ban_glean_province = {
+					ban_ard
+					est_haemlet
+					ban_glean_steppe_loc
+					loc_muinne
+					ban_glean
+					ban_glean_blue_mountains_loc
+					upper_aedirn_blue_mountains_loc
+				}
+				beaches_fields_province = {
+					beaches_fields_hills_loc
+					beeches
+					beaches_fields_steppe_loc_02
+					beaches_fields_steppe_loc_01
+					ravine_of_the_hydra
+					beaches_fields_steppe_loc_03
+					east_kestrel_mountains
+					wasteland_0009
+					wasteland_0011
+				}
+				gwenllech_lixela_province = {
+					gwenllech_lixela_barrens_loc_01
+					gwenllech_lixela_barrens_loc_02
+					gwenllech_lixela_steppe_loc_01
+					gwenllech_lixela_steppe_loc_02
+					shaerrawedd_blue_mountains_loc
+				}
+				kaedwen_dragon_foothills_province = {
+					kaedwen_dragon_foothills_mountains_loc_02
+					kaedwen_dragon_foothills_mountains_loc_01
+					kaedwen_dragon_foothills_barrens_loc_03
+					kaedwen_dragon_foothills_plateau_loc
+					kaedwen_dragon_foothills_barrens_loc_02
+					kaedwen_dragon_foothills_barrens_loc_04
+					kaedwen_dragon_foothills_barrens_loc_01
+					wattweir
+					kaedwen_dragon_foothills_barrens_loc_05
+					Greate_kestrel
+					kaedwen_north_east_dragon_mountains_loc
+					kaedwen_west_dragon_mountains_loc
+					kaer_morhem_blue_mountains_loc
+					wasteland_0007
+				}
+				shaerrawedd_province = {
+					leyda
+					shaerrawedd
+					shaerrawedd_mountains_loc
+					shaerrawedd_steppe_loc_01
+					shaerrawedd_steppe_loc_02
+					shaerrawedd_forest_loc
+				}
 			}
 			kovir_area = {
-				lan_exeter_province = { velhad_valley lan_exeter_mines_loc_03 Exeter_field lan_exeter lan_exeter_east_field_loc kovir_greate_dragon_mountains_loc }
-				narok_province = { toina_source Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet Western_Mountain_Range poviss_dragon_mountains_loc }
-				pont_vanis_province = { talgar Talgar_flat Pont_Vanis }
-				poviss_province = { aedd_gynvael aedd_neck proviss_flat tridam }
-				velhad_province = { velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost valdrest proviss_dm }
+				lan_exeter_province = {
+					velhad_valley
+					lan_exeter_mines_loc_03
+					Exeter_field
+					lan_exeter
+					lan_exeter_east_field_loc
+					kovir_greate_dragon_mountains_loc
+				}
+				narok_province = {
+					toina_source
+					Rakverelin
+					narok_mines_loc_01
+					narok_flat
+					narok_west_coast
+					inis_porhoet
+					Western_Mountain_Range
+					poviss_dragon_mountains_loc
+				}
+				pont_vanis_province = {
+					talgar
+					Talgar_flat
+					Pont_Vanis
+				}
+				poviss_province = {
+					aedd_gynvael
+					aedd_neck
+					proviss_flat
+					tridam
+				}
+				velhad_province = {
+					velhad_source
+					Velhad_north
+					lan_exeter_mines_loc_02
+					lan_exeter_mines_loc_01
+					targo_cost
+					valdrest
+					proviss_dm
+				}
 			}
 			redania_area = {
-				drakenborg_province = { drakenborg_steppe_loc drakenborg_hills_loc drakenborg }
-				gelibol_province = { buina_valley mirt esteken_manor montecalvo gelibol }
-				knotgrass_province = { pindal knotgrass_mountains_loc baldhorn knotgrass_meadow_loc coppertown knotgrass_plateau_loc }
-				murivel_province = { egremont murivel rinde murivel_hills_loc }
-				novigrad_province = { novigrad_steppe_loc novigrad_island_loc novigrad_loc }
-				oxenfurt_province = { devils_ford zgraggen oxenfurt_steppe_loc foam oxenfurt_loc }
-				tretogor_province = { tretogor guamez_loc roggeven denesle }
+				drakenborg_province = {
+					drakenborg_steppe_loc
+					drakenborg_hills_loc
+					drakenborg
+				}
+				gelibol_province = {
+					buina_valley
+					mirt
+					esteken_manor
+					montecalvo
+					gelibol
+				}
+				knotgrass_province = {
+					pindal
+					knotgrass_mountains_loc
+					baldhorn
+					knotgrass_meadow_loc
+					coppertown
+					knotgrass_plateau_loc
+				}
+				murivel_province = {
+					egremont
+					murivel
+					rinde
+					murivel_hills_loc
+				}
+				novigrad_province = {
+					novigrad_steppe_loc
+					novigrad_island_loc
+					novigrad_loc
+				}
+				oxenfurt_province = {
+					devils_ford
+					zgraggen
+					oxenfurt_steppe_loc
+					foam
+					oxenfurt_loc
+				}
+				tretogor_province = {
+					tretogor
+					guamez_loc
+					roggeven
+					denesle
+				}
 			}
 			the_north_region_sea_01 = {
-				the_north_region_sea_01_01 = { blue_sea_1 greate_sea_wastland_01 sea_0008 sea_0021 sea_0035 sea_0047 sea_0001 sea_0003 }
-				the_north_region_sea_01_02 = { pont_vanis_sea_1 sea_0016 sea_0041 sea_0050 sea_0019 sea_0037 sea_0046 sea_0051 sea_0062 }
-				the_north_region_sea_01_03 = { sea_0002 sea_0004 sea_0005 sea_0006 sea_0007 sea_0013 sea_0024 sea_0028 }
-				the_north_region_sea_01_04 = { sea_0022 sea_0031 sea_0043 sea_0039 sea_0048 sea_0027 sea_0042 sea_0049 }
-				the_north_region_sea_01_05 = { sea_0030 sea_0036 sea_0045 sea_0056 sea_0060 sea_0063 sea_0064 sea_0066 }
+				the_north_region_sea_01_01 = {
+					blue_sea_1
+					greate_sea_wastland_01
+					sea_0008
+					sea_0021
+					sea_0035
+					sea_0047
+					sea_0001
+					sea_0003
+				}
+				the_north_region_sea_01_02 = {
+					pont_vanis_sea_1
+					sea_0016
+					sea_0041
+					sea_0050
+					sea_0019
+					sea_0037
+					sea_0046
+					sea_0051
+					sea_0062
+				}
+				the_north_region_sea_01_03 = {
+					sea_0002
+					sea_0004
+					sea_0005
+					sea_0006
+					sea_0007
+					sea_0013
+					sea_0024
+					sea_0028
+				}
+				the_north_region_sea_01_04 = {
+					sea_0022
+					sea_0031
+					sea_0043
+					sea_0039
+					sea_0048
+					sea_0027
+					sea_0042
+					sea_0049
+				}
+				the_north_region_sea_01_05 = {
+					sea_0030
+					sea_0036
+					sea_0045
+					sea_0056
+					sea_0060
+					sea_0063
+					sea_0064
+					sea_0066
+				}
 			}
 			the_north_region_sea_02 = {
-				the_north_region_sea_02_01 = { buina_bay hengfors_sea sea_0034 yspaden_bay kovir_coast_3_bay_loc pont_vanis_sea_loc_01 sea_0025 sea_0040 }
-				the_north_region_sea_02_02 = { roggeven_sea_01 sea_0055 sea_0057 sea_0061 sea_0065 sea_0069 sea_0071 }
-				the_north_region_sea_02_03 = { sea_0009 sea_0010 sea_0011 sea_0023 sea_0015 sea_0032 sea_0017 sea_0033 }
+				the_north_region_sea_02_01 = {
+					buina_bay
+					hengfors_sea
+					sea_0034
+					yspaden_bay
+					kovir_coast_3_bay_loc
+					pont_vanis_sea_loc_01
+					sea_0025
+					sea_0040
+				}
+				the_north_region_sea_02_02 = {
+					roggeven_sea_01
+					sea_0055
+					sea_0057
+					sea_0061
+					sea_0065
+					sea_0069
+					sea_0071
+				}
+				the_north_region_sea_02_03 = {
+					sea_0009
+					sea_0010
+					sea_0011
+					sea_0023
+					sea_0015
+					sea_0032
+					sea_0017
+					sea_0033
+				}
 			}
 		}
 		the_northern_kingdoms_region = {
 			aedirn_area = {
-				asheberg_province = { asheberg asheberg_gulet_fields gulet asheberg_mountains_loc asheberg_plateau_loc_02 asheberg_plateau_loc_01 }
-				dol_blathanna_province = { lower_posada upper_posada dol_blathanna_mountains_loc dan_blathanna dol_blathanna_blue_mounth_range_loc dol_blathanna_east_blue_mountains_loc }
-				hushberg_province = { gwendeith hoshberg hushberg_steppe_loc wasteland_0013 }
-				lyria_province = { lyria lyria_steppe_loc spalla scala }
-				rivia_province = { rivia_steppe_loc ratsburg otok_loc rivia dillmoor }
-				upper_aedirn_province = { kaikar berg_aen_dal tiel vergen_tiel_fields hagge vergen upper_aedirn_steppe_loc }
-				vengerberg_province = { eysenlaan eysenlaan_vengerberg_fields vengerberg_loc vengerberg_hills_loc aldersberg }
+				asheberg_province = {
+					asheberg
+					asheberg_gulet_fields
+					gulet
+					asheberg_mountains_loc
+					asheberg_plateau_loc_02
+					asheberg_plateau_loc_01
+				}
+				dol_blathanna_province = {
+					lower_posada
+					upper_posada
+					dol_blathanna_mountains_loc
+					dan_blathanna
+					dol_blathanna_blue_mounth_range_loc
+					dol_blathanna_east_blue_mountains_loc
+				}
+				hushberg_province = {
+					gwendeith
+					hoshberg
+					hushberg_steppe_loc
+					wasteland_0013
+				}
+				lyria_province = {
+					lyria
+					lyria_steppe_loc
+					spalla
+					scala
+				}
+				rivia_province = {
+					rivia_steppe_loc
+					ratsburg
+					otok_loc
+					rivia
+					dillmoor
+				}
+				upper_aedirn_province = {
+					kaikar
+					berg_aen_dal
+					tiel
+					vergen_tiel_fields
+					hagge
+					vergen
+					upper_aedirn_steppe_loc
+				}
+				vengerberg_province = {
+					eysenlaan
+					eysenlaan_vengerberg_fields
+					vengerberg_loc
+					vengerberg_hills_loc
+					aldersberg
+				}
 			}
 			coast_kingdoms_area = {
-				bremervoord_province = { roggeveen ravelin bremervood_loc vole }
-				brokilon_province = { craag_an brokilon_mid_forest_loc col_serrai brokilon_west_forest_corridor_loc duen_canell brokilon_forest_north_loc brokilon_forest_south_loc }
-				cidaris_province = { cidaris caelf little_marsh cidaris_plateau_loc vartburg kerack }
-				east_skellige_province = { an_skellig blandate_loc kaer_trolde gedyneith_loc hindersfiall faroe wasteland_0070 wasteland_0085 }
-				kerack_province = { cizmar kerack_steppe_loc ansegis tiberghien kerack_mountains_loc }
-				verden_province = { verden_steppe_loc_01 verden_steppe_loc_02 verden_steppe_loc_03 hamm bodrog rozrog nastrog }
-				west_skellige_province = { spikeroog aringbjorn fayrlund_loc undvik fyresdal_loc holmsteins_loc isle_of_mists_loc wasteland_0055 wasteland_0082 wasteland_0115 wasteland_0117 wasteland_0121 wasteland_0143 }
+				bremervoord_province = {
+					roggeveen
+					ravelin
+					bremervood_loc
+					vole
+				}
+				brokilon_province = {
+					craag_an
+					brokilon_mid_forest_loc
+					col_serrai
+					brokilon_west_forest_corridor_loc
+					duen_canell
+					brokilon_forest_north_loc
+					brokilon_forest_south_loc
+				}
+				cidaris_province = {
+					cidaris
+					caelf
+					little_marsh
+					cidaris_plateau_loc
+					vartburg
+					kerack
+				}
+				east_skellige_province = {
+					an_skellig
+					blandate_loc
+					kaer_trolde
+					gedyneith_loc
+					hindersfiall
+					faroe
+					wasteland_0070
+					wasteland_0085
+				}
+				kerack_province = {
+					cizmar
+					kerack_steppe_loc
+					ansegis
+					tiberghien
+					kerack_mountains_loc
+				}
+				verden_province = {
+					verden_steppe_loc_01
+					verden_steppe_loc_02
+					verden_steppe_loc_03
+					hamm
+					bodrog
+					rozrog
+					nastrog
+				}
+				west_skellige_province = {
+					spikeroog
+					aringbjorn
+					fayrlund_loc
+					undvik
+					fyresdal_loc
+					holmsteins_loc
+					isle_of_mists_loc
+					wasteland_0055
+					wasteland_0082
+					wasteland_0115
+					wasteland_0117
+					wasteland_0121
+					wasteland_0143
+				}
 			}
 			temeria_area = {
-				angren_province = { angren_plateau_loc angren_steppe_loc groundcherry_forest dregsdon dregsdon_east_fields caed_dhu }
-				armeria_province = { old_bottoms_loc brenna armeria_steppe_loc mayena armeria }
-				brugge_province = { brugge_steppe_loc_01 brugge burnt_stump brugge_steppe_loc_02 vidort dillinger kernow }
-				carcano_province = { pass_of_klamat razwan sodden_hill carcano red_port wasteland_0050 }
-				ellander_province = { flotsam white_bridge bondar temple_of_melitele ellander moen houtborg wasteland_0012 }
-				mahakam_province = { carreras_eysenlaan_pass_loc carbon_mines_loc brouver_hoog_castle_loc golden_flow mahacam_silver_mines_loc mahacam_lead_mines_loc davors_depths black_brook_vale_loc carbon_mt_loc carbon_south_east_loc carbon_south_west_loc mahakam_mountains_loc_02 }
-				maribor_province = { maribor_hills_loc dorndal burdorff carreras maribor_steppe_loc zavada cleves maribor mortara_loc mahakam_mountains_01 }
-				napeys_province = { napeys_steppe_loc napeys petrelsteyn rissberg vorune tukaj_hills }
-				pontaria_province = { windley findetann chippira crows_perch acorn_bay tegmond }
-				velen_province = { dorian anchor gors_velen thanedd_island velen_hills_loc }
-				vizima_province = { la_valette vizima_hills_loc vizima_loc white_orchard morky_waters }
+				angren_province = {
+					angren_plateau_loc
+					angren_steppe_loc
+					groundcherry_forest
+					dregsdon
+					dregsdon_east_fields
+					caed_dhu
+				}
+				armeria_province = {
+					old_bottoms_loc
+					brenna
+					armeria_steppe_loc
+					mayena
+					armeria
+				}
+				brugge_province = {
+					brugge_steppe_loc_01
+					brugge
+					burnt_stump
+					brugge_steppe_loc_02
+					vidort
+					dillinger
+					kernow
+				}
+				carcano_province = {
+					pass_of_klamat
+					razwan
+					sodden_hill
+					carcano
+					red_port
+					wasteland_0050
+				}
+				ellander_province = {
+					flotsam
+					white_bridge
+					bondar
+					temple_of_melitele
+					ellander
+					moen
+					houtborg
+					wasteland_0012
+				}
+				mahakam_province = {
+					carreras_eysenlaan_pass_loc
+					carbon_mines_loc
+					brouver_hoog_castle_loc
+					golden_flow
+					mahacam_silver_mines_loc
+					mahacam_lead_mines_loc
+					davors_depths
+					black_brook_vale_loc
+					carbon_mt_loc
+					carbon_south_east_loc
+					carbon_south_west_loc
+					mahakam_mountains_loc_02
+				}
+				maribor_province = {
+					maribor_hills_loc
+					dorndal
+					burdorff
+					carreras
+					maribor_steppe_loc
+					zavada
+					cleves
+					maribor
+					mortara_loc
+					mahakam_mountains_01
+				}
+				napeys_province = {
+					napeys_steppe_loc
+					napeys
+					petrelsteyn
+					rissberg
+					vorune
+					tukaj_hills
+				}
+				pontaria_province = {
+					windley
+					findetann
+					chippira
+					crows_perch
+					acorn_bay
+					tegmond
+				}
+				velen_province = {
+					dorian
+					anchor
+					gors_velen
+					thanedd_island
+					velen_hills_loc
+				}
+				vizima_province = {
+					la_valette
+					vizima_hills_loc
+					vizima_loc
+					white_orchard
+					morky_waters
+				}
 			}
 			the_northern_kingdoms_region_sea_01 = {
-				the_northern_kingdoms_region_sea_01_01 = { an_skellig_sea_loc_01 an_skellig_sea_loc_02 an_skellig_sea_rocks_loc_01 an_skellig_sea_rocks_loc_02 kaer_trolde_way_sea_loc north_skellige_sea_rock_loc_01 sea_0082 hindarfsjall_sea_loc_04 sea_0078 sea_0088 }
-				the_northern_kingdoms_region_sea_01_02 = { faroe_sea_5 kaer_trolde_harbor_sea_loc spikeroog_sea_loc_01 spikeroog_sea_loc_02 spikeroog_sea_loc_03 north_skellige_sea_rock_loc_02 sea_0083 sea_0087 sea_0089 }
-				the_northern_kingdoms_region_sea_01_03 = { fyresdal_harbor_sea_loc redgrill_sea_loc_01 undvik_sea_loc_01 undvik_sea_loc_04 hindarfsjall_sea_loc_03 undvik_sea_loc_02 hindarfsjall_sea_loc_02 hindarfsjall_sea_loc_01 }
-				the_northern_kingdoms_region_sea_01_04 = { north_sea_waters_sea_0013 sea_0058 sea_0059 sea_0073 roggeveen_sea_loc sea_0053 sea_0080 sea_0086 }
-				the_northern_kingdoms_region_sea_01_05 = { sea_0075 sea_0079 sea_0081 }
-				the_northern_kingdoms_region_sea_01_06 = { sea_0101 sea_0102 sea_0104 skellige_free_sea_loc_01 }
-				the_northern_kingdoms_region_sea_01_07 = { east_skellige_rock_island_01 }
-				the_northern_kingdoms_region_sea_01_08 = { wasteland_0020 }
-				the_northern_kingdoms_region_sea_01_09 = { wasteland_0031 }
-				the_northern_kingdoms_region_sea_01_10 = { wasteland_0083 }
+				the_northern_kingdoms_region_sea_01_01 = {
+					an_skellig_sea_loc_01
+					an_skellig_sea_loc_02
+					an_skellig_sea_rocks_loc_01
+					an_skellig_sea_rocks_loc_02
+					kaer_trolde_way_sea_loc
+					north_skellige_sea_rock_loc_01
+					sea_0082
+					hindarfsjall_sea_loc_04
+					sea_0078
+					sea_0088
+				}
+				the_northern_kingdoms_region_sea_01_02 = {
+					faroe_sea_5
+					kaer_trolde_harbor_sea_loc
+					spikeroog_sea_loc_01
+					spikeroog_sea_loc_02
+					spikeroog_sea_loc_03
+					north_skellige_sea_rock_loc_02
+					sea_0083
+					sea_0087
+					sea_0089
+				}
+				the_northern_kingdoms_region_sea_01_03 = {
+					fyresdal_harbor_sea_loc
+					redgrill_sea_loc_01
+					undvik_sea_loc_01
+					undvik_sea_loc_04
+					hindarfsjall_sea_loc_03
+					undvik_sea_loc_02
+					hindarfsjall_sea_loc_02
+					hindarfsjall_sea_loc_01
+				}
+				the_northern_kingdoms_region_sea_01_04 = {
+					north_sea_waters_sea_0013
+					sea_0058
+					sea_0059
+					sea_0073
+					roggeveen_sea_loc
+					sea_0053
+					sea_0080
+					sea_0086
+				}
+				the_northern_kingdoms_region_sea_01_05 = {
+					sea_0075
+					sea_0079
+					sea_0081
+				}
+				the_northern_kingdoms_region_sea_01_06 = {
+					sea_0101
+					sea_0102
+					sea_0104
+					skellige_free_sea_loc_01
+				}
+				the_northern_kingdoms_region_sea_01_07 = {
+					east_skellige_rock_island_01
+				}
+				the_northern_kingdoms_region_sea_01_08 = {
+					wasteland_0020
+				}
+				the_northern_kingdoms_region_sea_01_09 = {
+					wasteland_0031
+				}
+				the_northern_kingdoms_region_sea_01_10 = {
+					wasteland_0083
+				}
 			}
 			the_northern_kingdoms_region_sea_02 = {
-				the_northern_kingdoms_region_sea_02_01 = { coast_kingdoms_coast_sea_02 coast_kingdoms_coast_sea_1 coast_kingdoms_coast_sea_3 sea_0119 sea_0103 sea_0118 verden_sea_corridor_loc_02 sea_0131 }
-				the_northern_kingdoms_region_sea_02_02 = { d_sea_0012 d_sea_01488 faroe_sea_2 faroe_sea_3 mists_sea_3 mists_sea_brg sea_0136 sea_0138 sea_0140 sea_0148 sea_0145 }
-				the_northern_kingdoms_region_sea_02_03 = { elverum_sea_loc_01 faroe_sea_4 great_sea_north_waters_sea_loc_002 sea_0135 sea_0146 great_sea_north_waters_sea_001 sea_0142 undvik_sea_loc_03 }
-				the_northern_kingdoms_region_sea_02_04 = { far_sea_1 greate_sea_wastland_07 mists_sea_1 mists_sea_2 sea_0108 greate_sea_wastland_02 greate_sea_wastland_05 mists_sea_4 nsea_0001 }
-				the_northern_kingdoms_region_sea_02_05 = { faroe_sea_1 sea_0085 west_skellige_sea_bay_loc sea_0084 }
+				the_northern_kingdoms_region_sea_02_01 = {
+					coast_kingdoms_coast_sea_02
+					coast_kingdoms_coast_sea_1
+					coast_kingdoms_coast_sea_3
+					sea_0119
+					sea_0103
+					sea_0118
+					verden_sea_corridor_loc_02
+					sea_0131
+				}
+				the_northern_kingdoms_region_sea_02_02 = {
+					d_sea_0012
+					d_sea_01488
+					faroe_sea_2
+					faroe_sea_3
+					mists_sea_3
+					mists_sea_brg
+					sea_0136
+					sea_0138
+					sea_0140
+					sea_0148
+					sea_0145
+				}
+				the_northern_kingdoms_region_sea_02_03 = {
+					elverum_sea_loc_01
+					faroe_sea_4
+					great_sea_north_waters_sea_loc_002
+					sea_0135
+					sea_0146
+					great_sea_north_waters_sea_001
+					sea_0142
+					undvik_sea_loc_03
+				}
+				the_northern_kingdoms_region_sea_02_04 = {
+					far_sea_1
+					greate_sea_wastland_07
+					mists_sea_1
+					mists_sea_2
+					sea_0108
+					greate_sea_wastland_02
+					greate_sea_wastland_05
+					mists_sea_4
+					nsea_0001
+				}
+				the_northern_kingdoms_region_sea_02_05 = {
+					faroe_sea_1
+					sea_0085
+					west_skellige_sea_bay_loc
+					sea_0084
+				}
 			}
 			the_northern_kingdoms_region_sea_03 = {
-				the_northern_kingdoms_region_sea_03_01 = { pontar_delta }
+				the_northern_kingdoms_region_sea_03_01 = {
+					pontar_delta
+				}
 			}
 			the_northern_kingdoms_region_sea_04 = {
-				the_northern_kingdoms_region_sea_04_01 = { yaruga_delta_sea_loc }
+				the_northern_kingdoms_region_sea_04_01 = {
+					yaruga_delta_sea_loc
+				}
 			}
 		}
 	}
 	south_sub_continent = {
 		the_alba_region = {
 			etolian_plain_area = {
-				baccala_province = { karkhiv baccala_fields_loc eiddon baccala_loc }
-				etolia_province = { etolia_fields_loc daerlan etolia_east_steppe etolia_west_steppe tower_of_the_winds }
-				gemmera_province = { gemmera_fields_loc_01 gemmera_hills_loc gemmera gemmera_fields_loc gemmera_fields_loc_02 eiddon_steppe wasteland_0158 }
-				vicovaro_province = { vicovaro_fields_loc vicovaro_mountains_loc darn_dyffra vicovaro_east_loc vicovaro vicovaro_hills_loc vicovaro_tir_torchain_mounth_loc }
+				baccala_province = {
+					karkhiv
+					baccala_fields_loc
+					eiddon
+					baccala_loc
+				}
+				etolia_province = {
+					etolia_fields_loc
+					daerlan
+					etolia_east_steppe
+					etolia_west_steppe
+					tower_of_the_winds
+				}
+				gemmera_province = {
+					gemmera_fields_loc_01
+					gemmera_hills_loc
+					gemmera
+					gemmera_fields_loc
+					gemmera_fields_loc_02
+					eiddon_steppe
+					wasteland_0158
+				}
+				vicovaro_province = {
+					vicovaro_fields_loc
+					vicovaro_mountains_loc
+					darn_dyffra
+					vicovaro_east_loc
+					vicovaro
+					vicovaro_hills_loc
+					vicovaro_tir_torchain_mounth_loc
+				}
 			}
 			geso_area = {
-				amarillo_province = { amarillo_north_hills amarillo_forest_loc amarillo druigh tyffi }
-				glyswen_province = { glyswen_plateau_loc glyswen_forest_loc glyswen fen_aspra glyswen_north_tir_tochair_mounth_loc glyswen_south_tir_tochair_mounth_loc mt_anur_loc sarda_tir_tochair_mountain_loc }
-				magne_pass_province = { magne_pass_mountains_loc magne magne_pass_fields_loc magne_tir_tochair_moutain_range_loc }
-				sarda_province = { sarda_hills_loc new_forge sarda_plateau_loc sarda sarda_forest_loc }
+				amarillo_province = {
+					amarillo_north_hills
+					amarillo_forest_loc
+					amarillo
+					druigh
+					tyffi
+				}
+				glyswen_province = {
+					glyswen_plateau_loc
+					glyswen_forest_loc
+					glyswen
+					fen_aspra
+					glyswen_north_tir_tochair_mounth_loc
+					glyswen_south_tir_tochair_mounth_loc
+					mt_anur_loc
+					sarda_tir_tochair_mountain_loc
+				}
+				magne_pass_province = {
+					magne_pass_mountains_loc
+					magne
+					magne_pass_fields_loc
+					magne_tir_tochair_moutain_range_loc
+				}
+				sarda_province = {
+					sarda_hills_loc
+					new_forge
+					sarda_plateau_loc
+					sarda
+					sarda_forest_loc
+				}
 			}
 			maecht_area = {
-				jealousy_province = { jealousy_hills_loc jealousy }
-				maecht_province = { maecht_hills_loc dudno maecht }
-				south_metinna_province = { south_metinna_plateau_loc south_metinna_forest_loc_01 south_metinna_forest_loc_02 forgeham south_metinna_forest_loc_03 tegamo loredo south_metinna_forest_loc_04 }
-				thurn_province = { thurn_fields_loc thurn rocayne thurn_hills_loc_01 thurn_hills_loc_02 }
+				jealousy_province = {
+					jealousy_hills_loc
+					jealousy
+				}
+				maecht_province = {
+					maecht_hills_loc
+					dudno
+					maecht
+				}
+				south_metinna_province = {
+					south_metinna_plateau_loc
+					south_metinna_forest_loc_01
+					south_metinna_forest_loc_02
+					forgeham
+					south_metinna_forest_loc_03
+					tegamo
+					loredo
+					south_metinna_forest_loc_04
+				}
+				thurn_province = {
+					thurn_fields_loc
+					thurn
+					rocayne
+					thurn_hills_loc_01
+					thurn_hills_loc_02
+				}
 			}
 			nilfgaard_area = {
-				lower_alba_province = { lower_alba_mountains_loc lower_alba_fields_loc_01 viroleda lower_alba_fields_loc_02 }
-				nilfgaard_province = { nilfgaard_mountains_loc nilfgaard tarnhann castel_graupain }
-				rowan_province = { rowan_hills_loc rowan_fields_loc darn_rowan_loc north_rowan_tir_tochair_mountain_loc south_rowan_tir_tochair_mountain_loc }
-				winneburg_province = { winneburg_mountains_loc_02 winneburg_fields_loc winnerburg winneburg_hills_loc winneburg_mountains_loc_01 }
-				ymlac_province = { ymlac_steppe darn_ruach loc_grim darn_ymlac ymlac_fields_loc liddertal }
+				lower_alba_province = {
+					lower_alba_mountains_loc
+					lower_alba_fields_loc_01
+					viroleda
+					lower_alba_fields_loc_02
+				}
+				nilfgaard_province = {
+					nilfgaard_mountains_loc
+					nilfgaard
+					tarnhann
+					castel_graupain
+				}
+				rowan_province = {
+					rowan_hills_loc
+					rowan_fields_loc
+					darn_rowan_loc
+					north_rowan_tir_tochair_mountain_loc
+					south_rowan_tir_tochair_mountain_loc
+				}
+				winneburg_province = {
+					winneburg_mountains_loc_02
+					winneburg_fields_loc
+					winnerburg
+					winneburg_hills_loc
+					winneburg_mountains_loc_01
+				}
+				ymlac_province = {
+					ymlac_steppe
+					darn_ruach
+					loc_grim
+					darn_ymlac
+					ymlac_fields_loc
+					liddertal
+				}
 			}
 			the_alba_region_sea_01 = {
-				the_alba_region_sea_01_01 = { alba_delta_sea_loc nilfgaard_sea_loc_01 sea_0273 sea_0282 sea_0293 sea_0271 sea_0272 sea_0288 }
-				the_alba_region_sea_01_02 = { etolian_wind_sea_loc sea_0245 sea_0258 sea_0259 sea_0263 sea_0230 sea_0242 sea_0244 sea_0251 }
-				the_alba_region_sea_01_03 = { sea_0186 sea_0192 sea_0195 sea_0197 sea_0201 sea_0199 sea_0207 sea_0208 }
-				the_alba_region_sea_01_04 = { sea_0211 sea_0221 sea_0216 sea_0228 sea_0236 sea_0212 sea_0213 sea_0219 }
-				the_alba_region_sea_01_05 = { sea_0220 sea_0227 sea_0232 sea_0239 }
-				the_alba_region_sea_01_06 = { sea_0250 sea_0262 sea_0267 sea_0279 sea_0266 }
-				the_alba_region_sea_01_07 = { sea_0294 sea_0299 sea_0302 }
+				the_alba_region_sea_01_01 = {
+					alba_delta_sea_loc
+					nilfgaard_sea_loc_01
+					sea_0273
+					sea_0282
+					sea_0293
+					sea_0271
+					sea_0272
+					sea_0288
+				}
+				the_alba_region_sea_01_02 = {
+					etolian_wind_sea_loc
+					sea_0245
+					sea_0258
+					sea_0259
+					sea_0263
+					sea_0230
+					sea_0242
+					sea_0244
+					sea_0251
+				}
+				the_alba_region_sea_01_03 = {
+					sea_0186
+					sea_0192
+					sea_0195
+					sea_0197
+					sea_0201
+					sea_0199
+					sea_0207
+					sea_0208
+				}
+				the_alba_region_sea_01_04 = {
+					sea_0211
+					sea_0221
+					sea_0216
+					sea_0228
+					sea_0236
+					sea_0212
+					sea_0213
+					sea_0219
+				}
+				the_alba_region_sea_01_05 = {
+					sea_0220
+					sea_0227
+					sea_0232
+					sea_0239
+				}
+				the_alba_region_sea_01_06 = {
+					sea_0250
+					sea_0262
+					sea_0267
+					sea_0279
+					sea_0266
+				}
+				the_alba_region_sea_01_07 = {
+					sea_0294
+					sea_0299
+					sea_0302
+				}
 			}
 			velda_valley_area = {
-				claremont_province = { claremont_highlands_loc claremont_hills_loc_01 fano unicorn claremont claremont_hills_loc_02 claremont_mountains_loc }
-				ebbing_province = { malhoun ebbing_valley_west ebbing_valley_east ebbing_hills_loc stugga_mountains_loc }
-				lete_province = { lete_hills_loc lete_forest_loc_01 late_highlands_loc lete_mountains_loc lete_forest_loc_02 lete_fields_loc dun_dare lete_plateau_loc }
-				salm_province = { pereplut tonnerre salm_fields_loc_01 stygga_castle salm_fields_loc_02 salm wasteland_0159 }
+				claremont_province = {
+					claremont_highlands_loc
+					claremont_hills_loc_01
+					fano
+					unicorn
+					claremont
+					claremont_hills_loc_02
+					claremont_mountains_loc
+				}
+				ebbing_province = {
+					malhoun
+					ebbing_valley_west
+					ebbing_valley_east
+					ebbing_hills_loc
+					stugga_mountains_loc
+				}
+				lete_province = {
+					lete_hills_loc
+					lete_forest_loc_01
+					late_highlands_loc
+					lete_mountains_loc
+					lete_forest_loc_02
+					lete_fields_loc
+					dun_dare
+					lete_plateau_loc
+				}
+				salm_province = {
+					pereplut
+					tonnerre
+					salm_fields_loc_01
+					stygga_castle
+					salm_fields_loc_02
+					salm
+					wasteland_0159
+				}
 			}
 		}
 		the_amell_marches_region = {
 			cintra_area = {
-				armush_province = { armush_steppe_loc_01 smallton_loc armush_steppe_loc_04 armush_steppe_loc_03 armush_steppe_loc_02 armush_plateau_loc wasteland_0138 wasteland_0149 wasteland_0150 }
-				attre_province = { attre attre_steppe_loc attre_hills_loc wasteland_0153 }
-				cintra_province = { cintra_steppe_loc coldwater cintra_loc cintra_islands_loc cintra_plateau_loc_01 hochebuz cintra_plateau_loc_02 }
-				riverdell_province = { kagen_east_forest kagen dankwood_wild riverdell_hills_loc_01 riverdell_steppe_loc kiedbrune riverdell_hills_loc_02 slopes_amell_mountains_loc }
-				sodden_province = { sodden_steppe sodden_steppe_loc sodden_mountains_loc }
-				strept_province = { ortagor tigg strept_valley strept_steppe_loc north_west_amell_mountains_loc stept_south_amell_mountains_loc }
+				armush_province = {
+					armush_steppe_loc_01
+					smallton_loc
+					armush_steppe_loc_04
+					armush_steppe_loc_03
+					armush_steppe_loc_02
+					armush_plateau_loc
+					wasteland_0138
+					wasteland_0149
+					wasteland_0150
+				}
+				attre_province = {
+					attre
+					attre_steppe_loc
+					attre_hills_loc
+					wasteland_0153
+				}
+				cintra_province = {
+					cintra_steppe_loc
+					coldwater
+					cintra_loc
+					cintra_islands_loc
+					cintra_plateau_loc_01
+					hochebuz
+					cintra_plateau_loc_02
+				}
+				riverdell_province = {
+					kagen_east_forest
+					kagen
+					dankwood_wild
+					riverdell_hills_loc_01
+					riverdell_steppe_loc
+					kiedbrune
+					riverdell_hills_loc_02
+					slopes_amell_mountains_loc
+				}
+				sodden_province = {
+					sodden_steppe
+					sodden_steppe_loc
+					sodden_mountains_loc
+				}
+				strept_province = {
+					ortagor
+					tigg
+					strept_valley
+					strept_steppe_loc
+					north_west_amell_mountains_loc
+					stept_south_amell_mountains_loc
+				}
 			}
 			gorgon_area = {
-				beauclair_province = { pomerol beauclair corvo toussaint_vineyards }
-				elskerderg_province = { elskerderg_loc_01 elskerderg_steppe_loc elskerderg_plateau_loc_01 elskerderg_forest_loc zerrikania_desert_pass_loc elskerderg_plateau_loc_02 big_unimplemented_loc elskerderg_mountains_loc mid_korath_desert_loc north_korath_desert_loc pomerol_tir_tochair_mountains_loc south_korath_desert_loc wasteland_0101 }
-				fiery_mountains_foothills_province = { fiery_mountains_foothills_hills_loc solveriga_gate_south_loc fiery_mountains_foothills_plateau_loc fiery_mountains_foothills_steppe_loc_01 fiery_mountains_foothills_loc_02 fiery_mountains_foothills_steppe_loc_02 fiery_mountains_foothills_mountains_loc fiery_mountains_foothills_loc_01 vedette_tir_tochair_mountains_loc }
-				glevitzingen_province = { glevitzingen glevitzingen_steppe_loc_01 glevitzingen_hills_loc_01 glevitzingen_steppe_loc_02 glevitzingen_steppe_loc_03 glevitzingen_steppe_loc_04 glevitzingen_hills_loc_02 north_tir_tochair_mountains_loc }
-				mount_gorgon_province = { gervanted_pass belhaven vedette caed_myrkvid_loc mount_gorgon_hills_loc dun_tynne wasteland_0151 }
-				ravello_province = { fox_hollow_loc castel_ravello malheur_pass }
-				solveiga_gate_province = { solveiga_gate_steppe_loc_01 solveiga_gate_plateau_loc solveiga_gate_steppe_loc_02 solveiga_gate_hills_loc solveiga_gate_steppe_loc_03 solveriga_gate_north_loc liria_blue_mountains_loc solveiga_north_blue_mountains_loc solveiga_south_blue_mountains_loc }
-				tir_tochair_mountains_province = { tir_tochair_mountains_forest_loc_02 tir_tochair_mountains_hills_loc_02 tir_tochair_mountains_hills_loc_01 tir_tochair_mountains_forest_loc_01 tir_tochair_mountains_forest_loc_03 corvo_tir_tochair_mountains_loc tir_tochair_south_mountains_loc_01 tir_tochair_sylte_source_loc }
+				beauclair_province = {
+					pomerol
+					beauclair
+					corvo
+					toussaint_vineyards
+				}
+				elskerderg_province = {
+					elskerderg_loc_01
+					elskerderg_steppe_loc
+					elskerderg_plateau_loc_01
+					elskerderg_forest_loc
+					zerrikania_desert_pass_loc
+					elskerderg_plateau_loc_02
+					big_unimplemented_loc
+					elskerderg_mountains_loc
+					mid_korath_desert_loc
+					north_korath_desert_loc
+					pomerol_tir_tochair_mountains_loc
+					south_korath_desert_loc
+					wasteland_0101
+				}
+				fiery_mountains_foothills_province = {
+					fiery_mountains_foothills_hills_loc
+					solveriga_gate_south_loc
+					fiery_mountains_foothills_plateau_loc
+					fiery_mountains_foothills_steppe_loc_01
+					fiery_mountains_foothills_loc_02
+					fiery_mountains_foothills_steppe_loc_02
+					fiery_mountains_foothills_mountains_loc
+					fiery_mountains_foothills_loc_01
+					vedette_tir_tochair_mountains_loc
+				}
+				glevitzingen_province = {
+					glevitzingen
+					glevitzingen_steppe_loc_01
+					glevitzingen_hills_loc_01
+					glevitzingen_steppe_loc_02
+					glevitzingen_steppe_loc_03
+					glevitzingen_steppe_loc_04
+					glevitzingen_hills_loc_02
+					north_tir_tochair_mountains_loc
+				}
+				mount_gorgon_province = {
+					gervanted_pass
+					belhaven
+					vedette
+					caed_myrkvid_loc
+					mount_gorgon_hills_loc
+					dun_tynne
+					wasteland_0151
+				}
+				ravello_province = {
+					fox_hollow_loc
+					castel_ravello
+					malheur_pass
+				}
+				solveiga_gate_province = {
+					solveiga_gate_steppe_loc_01
+					solveiga_gate_plateau_loc
+					solveiga_gate_steppe_loc_02
+					solveiga_gate_hills_loc
+					solveiga_gate_steppe_loc_03
+					solveriga_gate_north_loc
+					liria_blue_mountains_loc
+					solveiga_north_blue_mountains_loc
+					solveiga_south_blue_mountains_loc
+				}
+				tir_tochair_mountains_province = {
+					tir_tochair_mountains_forest_loc_02
+					tir_tochair_mountains_hills_loc_02
+					tir_tochair_mountains_hills_loc_01
+					tir_tochair_mountains_forest_loc_01
+					tir_tochair_mountains_forest_loc_03
+					corvo_tir_tochair_mountains_loc
+					tir_tochair_south_mountains_loc_01
+					tir_tochair_sylte_source_loc
+				}
 			}
 			the_amell_marches_region_sea_01 = {
-				the_amell_marches_region_sea_01_01 = { cintra_sea_loc_01 cintra_sea_loc_02 cintra_sea_loc_03 new_sea_loc_1 sea_0132 verden_sea_corridor_loc_01 cintra_sea_loc_04 cintra_sea_loc_05 }
-				the_amell_marches_region_sea_01_02 = { great_sea_middle_waters_sea_loc_01 sea_0185 sea_0187 sea_0177 sea_0182 sea_0180 sea_0166 sea_0171 }
-				the_amell_marches_region_sea_01_03 = { great_sea_north_waters_sea_loc_1122 sea_0137 sea_0144 sea_0155 sea_0162 sea_0143 sea_0151 sea_0158 sea_0165 }
-				the_amell_marches_region_sea_01_04 = { sea_0150 sea_0152 sea_0160 sea_0168 sea_0173 sea_0175 }
+				the_amell_marches_region_sea_01_01 = {
+					cintra_sea_loc_01
+					cintra_sea_loc_02
+					cintra_sea_loc_03
+					new_sea_loc_1
+					sea_0132
+					verden_sea_corridor_loc_01
+					cintra_sea_loc_04
+					cintra_sea_loc_05
+				}
+				the_amell_marches_region_sea_01_02 = {
+					great_sea_middle_waters_sea_loc_01
+					sea_0185
+					sea_0187
+					sea_0177
+					sea_0182
+					sea_0180
+					sea_0166
+					sea_0171
+				}
+				the_amell_marches_region_sea_01_03 = {
+					great_sea_north_waters_sea_loc_1122
+					sea_0137
+					sea_0144
+					sea_0155
+					sea_0162
+					sea_0143
+					sea_0151
+					sea_0158
+					sea_0165
+				}
+				the_amell_marches_region_sea_01_04 = {
+					sea_0150
+					sea_0152
+					sea_0160
+					sea_0168
+					sea_0173
+					sea_0175
+				}
 			}
 			yelena_area = {
-				mag_turga_province = { yelena_source_loc mag_turga_steppe_loc_02 assengard neunreuth tor_zirael_loc mag_deira central_amell_mountains_range_loc south_amell_mountains_loc }
-				nazair_province = { rhys_rhun nazair_plateau_loc_01 nazair_hills_loc_02 nazair_steppe_loc nazair_plateau_loc_02 nazair_hills_loc_01 nazair_plateau_loc_03 nazair_forest_loc }
-				north_metinna_province = { north_metinna_mountains_loc_01 north_metinna_hills_loc_01 north_metinna_mountains_loc_02 north_metinna_hills_loc_02 metinna_north_hills north_metinna_hills_loc_03 metinna }
-				sudduth_province = { martblanc_and_sansmerci_pass sudduth_hills_loc sudduth_steppe_loc curavista_loc sudduth_fields_east sudduth_fields wasteland_0154 }
-				tergano_province = { theodula_pass tergano tergano_forest_loc wasteland_0152 }
+				mag_turga_province = {
+					yelena_source_loc
+					mag_turga_steppe_loc_02
+					assengard
+					neunreuth
+					tor_zirael_loc
+					mag_deira
+					central_amell_mountains_range_loc
+					south_amell_mountains_loc
+				}
+				nazair_province = {
+					rhys_rhun
+					nazair_plateau_loc_01
+					nazair_hills_loc_02
+					nazair_steppe_loc
+					nazair_plateau_loc_02
+					nazair_hills_loc_01
+					nazair_plateau_loc_03
+					nazair_forest_loc
+				}
+				north_metinna_province = {
+					north_metinna_mountains_loc_01
+					north_metinna_hills_loc_01
+					north_metinna_mountains_loc_02
+					north_metinna_hills_loc_02
+					metinna_north_hills
+					north_metinna_hills_loc_03
+					metinna
+				}
+				sudduth_province = {
+					martblanc_and_sansmerci_pass
+					sudduth_hills_loc
+					sudduth_steppe_loc
+					curavista_loc
+					sudduth_fields_east
+					sudduth_fields
+					wasteland_0154
+				}
+				tergano_province = {
+					theodula_pass
+					tergano
+					tergano_forest_loc
+					wasteland_0152
+				}
 			}
 		}
 	}

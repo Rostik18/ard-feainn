@@ -1,4 +1,4 @@
-﻿greate_sea_wastland_01 = { topography = ocean climate = continental }
+greate_sea_wastland_01 = { topography = ocean climate = continental }
 sea_0001 = { topography = ocean climate = arctic }
 sea_0003 = { topography = ocean climate = arctic }
 sea_0002 = { topography = coastal_ocean climate = arctic }
@@ -15,7 +15,7 @@ big_unimplemented_loc = { topography = flatland_wasteland vegetation = sparse cl
 Western_Mountain_Range = { topography = mountain_wasteland vegetation = sparse climate = arctic }
 sea_0004 = { topography = coastal_ocean climate = arctic }
 kaedwen_dragon_foothills_mountains_loc_02 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = fur }
-velhad_source = { topography = hills vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = goods_gold }
+velhad_source = { topography = hills vegetation = woods climate = arctic religion = kreve_religion culture = kovirian raw_material = goods_gold }
 kaedwen_dragon_foothills_mountains_loc_01 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = copper }
 aedd_gynvael = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = wheat }
 creyden_flat = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = fur }
@@ -29,7 +29,7 @@ kaedwen_dragon_foothills_plateau_loc = { topography = flatland vegetation = spar
 velhad_valley = { topography = flatland vegetation = grasslands climate = subpolar religion = kreve_religion culture = kovirian raw_material = goods_gold }
 Velhad_north = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = goods_gold }
 wasteland_0007 = { topography = mountain_wasteland vegetation = sparse climate = arctic }
-lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = silver }
+lan_exeter_mines_loc_02 = { topography = hills vegetation = woods climate = arctic religion = kreve_religion culture = kovirian raw_material = silver }
 Kovir_Mountain_Range = { topography = mountain_wasteland vegetation = grasslands climate = tropical }
 sea_0005 = { topography = coastal_ocean climate = arctic }
 lan_exeter_mines_loc_01 = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = tin }
@@ -46,10 +46,10 @@ Malleore_town = { topography = flatland vegetation = woods climate = subpolar re
 aedd_neck = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = dimeritium }
 kaedwen_dragon_foothills_barrens_loc_04 = { topography = flatland vegetation = sparse climate = subpolar religion = dwarven_religion culture = kaedweni raw_material = stone }
 Creyden_town = { topography = flatland vegetation = woods climate = continental religion = folk_gods_religion culture = caingornese raw_material = stone }
-targo_cost = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = iron }
-valdrest = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = fish }
+targo_cost = { topography = hills vegetation = woods climate = arctic religion = kreve_religion culture = kovirian raw_material = iron }
+valdrest = { topography = hills vegetation = woods climate = arctic religion = kreve_religion culture = kovirian raw_material = fish }
 shaerrawedd_blue_mountains_loc = { topography = mountain_wasteland vegetation = sparse climate = tropical }
-lan_exeter = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = sand natural_harbor_suitability = 0.85 }
+lan_exeter = { topography = flatland vegetation = woods climate = arctic religion = kreve_religion culture = kovirian raw_material = sand natural_harbor_suitability = 0.85 }
 proviss_flat = { topography = flatland vegetation = woods climate = subpolar religion = kreve_religion culture = kovirian raw_material = salt }
 Braa_flat = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = wool }
 Barefield_Town = { topography = flatland vegetation = woods climate = subpolar religion = folk_gods_religion culture = caingornese raw_material = wool }
@@ -229,7 +229,7 @@ vizima_hills_loc = { topography = flatland vegetation = grasslands climate = con
 sea_0069 = { topography = coastal_ocean climate = continental }
 north_sea_waters_sea_0013 = { topography = ocean climate = continental }
 windley = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = temerian raw_material = legumes }
-novigrad_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish natural_harbor_suitability = 1.0 }
+novigrad_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = fish natural_harbor_suitability = 1 }
 gwendeith = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = silver }
 oxenfurt_loc = { topography = flatland vegetation = farmland climate = oceanic religion = melitele_religion culture = redanian raw_material = medicaments }
 asheberg_plateau_loc_02 = { topography = flatland vegetation = grasslands climate = continental religion = melitele_religion culture = aedirnian raw_material = legumes }
