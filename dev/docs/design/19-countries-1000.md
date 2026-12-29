@@ -68,3 +68,16 @@ Ownership is by province; the only location-level split is Skellige.
 - **Mahakam (MAH):** the capital is `brouver_hoog_castle_loc` (Mount Carbon). Decided: in 1000 the Elder is Brouver Hoog's unnamed father (born 670, dies 1068.6.1 via `death_date`); Brouver (born 870) is his heir and succeeds then (doc 04, section 2.7). Dynasty name: Hoog.
 - **Redania (RDN):** the founder **Sambuk** is a legendary ancestor, not the ruler in 1000. The dynasty can carry his name. Desmond and Kerbin are the other two legendary first human rulers; their realms are not yet identified.
 - Both notes are also in doc 04, sections 2.4 and 4.
+
+## 4. Dynasty and ruler lore from the owner (2026-12-29)
+
+The owner pasted dynasty summaries (an AI-written text, so every line is `[fan]`, Low–Medium until checked against the books or the wiki). Detailed rows are in doc 04, sections 2.3, 2.4, 2.5 and 2.8.
+
+**Implemented** (`apply_countries.py`, `DYN_NAME`): dynasty names **House of Sambuk** (RDN), **House of Desmond** (TMX), **House of the Unicorn** (KAE).
+
+**Not implemented, deliberately.** The text gives no ruler for the year 1000: it dates only Radovid I (959–977, so his son Dambor the Black may be on the throne in 1000, but that is an inference), Foltest (1231–1271) and Radovid V (born 1255). Rulers of RDN, TMX and KAE stay placeholders. To set Redania, the owner picks: Dambor the Black as ruler with Radovid I as a dead father (`death_date = 977`), written parent first.
+
+**Conflicts to settle**
+- Kovir: the text says Radovid I gave Kovir to his brother **Troyden**, who became its first prince (so about 959–977, before the start), and independence came through the *First Exeter Treaty* in **1060**. Doc 04 says Radovid III taxed Kovir in the 1140s, which caused independence. Both cannot hold. Doc 19 keeps Kovir inside Redania in 1000, which fits the 1060 date but not a prince Troyden already ruling it; a separate Kovir tag (a Redanian appanage under Troyden's line) would fit the new text better.
+- Radovid V: born 1255 (text) or about 1254 (doc 04).
+- Kovir's later dynasty is written *Tyssen* / *Thyssen* / *Tissen* in different sources; Tankred and Esterad belong to the book period.

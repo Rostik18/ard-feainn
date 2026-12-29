@@ -345,3 +345,17 @@ Design requirements for the mod (whichever option is chosen):
 - Events: Elder succession around 1068 (Hoog); later Zoltan Chivay's generation and the Scoia'tael (1260s) outside the 1000 to 1272 window's start.
 - Character data: `af_mah_ruler` stays a placeholder until the owner picks an option; a separate `af_brouver_hoog` character (birth 870, culture dwarf, faith dwarven) is added once decided.
 
+
+### 2.8 Dynasty summaries pasted by the owner (2026-12-29)
+
+All `[fan]`, Low–Medium; the source text was not verified against books or wiki.
+
+**Redania.** Begins with the First Landing: Sambuk founds the state north of the Yaruga; the court sits first in Novigrad, later in Tretogor. Radovid I the Great unified the Redanian lands (about **959–977**), brother of **Troyden** (first prince of Kovir) and father of **Dambor the Black**. Later Radoviths: II the Seafarer, III the Bold, IV the Bald (before Heribert the Quarrelsome and Vizimir II), V the Stern (born **1255**; regency, Dijkstra; Philippa Eilhart; anti-mage, anti-Nilfgaard).
+
+**Kovir.** Starts inside Redania; Radovid I gives it to Troyden to keep him from the throne. Independence through the **First Exeter Treaty of 1060**; later union with Poviss and neutrality, mercenaries and money in the Northern Wars. Tyssen dynasty: Esterad Tyssen (books), young Tankred Tyssen. See the conflict list in doc 19, section 4.
+
+**Kaedwen (House of the Unicorn).** Veduka, founder and first king (a unicorn leads him to the future capital Ard Carraigh), Dagrid, Benda I, Eoin, Radovit II the Brave, Benda II, Miodrag, Henselt (last of the line). The order of the early kings is uncertain; Radovit I is mentioned in some fan lists. After Henselt, Redania absorbs Kaedwen (Radovid V).
+
+**Temeria.** Desmond (founder, one of the first human rulers), Abdank (also Raffard the White; doc 04 gives Raffard 830–836), Adalbert of Maribor, Geddes, Gardik, Goidemar, Cedric, Griffin, Medell, Foltest (about 1231–1271; moves the seat to Vizima). Queens and consorts: Winifrida, Vulpia of Brugge, Riannon, Adda of Cidaris, Berengaria Tissen, Clarissa of Toussaint, Ragbard of Ellander, Hugo of Rivia, Sancia of Sodden, Bienvenue La Louve (Biënvenue). Succession questions after Foltest: Anais La Valette, Adda.
+
+For the year 1000 none of these is placed on a throne; see doc 19, section 4.

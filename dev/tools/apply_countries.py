@@ -54,6 +54,8 @@ CLANS = {
  'TOR': ('Clan Tordarroch', 'Tordarroch', ['undvik', 'isle_of_mists_loc'], 'undvik', 245),
  'DIM': ('Clan Dimun', 'Dimun', ['spikeroog'], 'spikeroog', 255),
 }
+# Dynasty display names (owner lore notes 2026-12-29, doc 19 section 4); everywhere else 'House of <country>'.
+DYN_NAME = {'RDN': 'House of Sambuk', 'TMX': 'House of Desmond', 'KAE': 'House of the Unicorn', 'MAH': 'Hoog'}
 NAMES_M = ['name_birger', 'name_eric', 'name_magnus', 'name_albert', 'name_arnold', 'name_charles']
 NAMES_F = ['name_catherine', 'name_christine']
 MD = 'ard-feainn/in_game/map_data/'
@@ -171,7 +173,7 @@ for i, (t, c) in enumerate(countries.items()):
 \t\tfather = af_mah_ruler
 \t\ttag = MAH
 \t}}""")
-    loc += [f' {t}: "{c["name"]}"', f' {t}_ADJ: "{c["adj"]}"', f' af_{t.lower()}_dynasty: "{"Hoog" if t == "MAH" else "House of " + c["name"]}"']
+    loc += [f' {t}: "{c["name"]}"', f' {t}_ADJ: "{c["adj"]}"', f' af_{t.lower()}_dynasty: "{DYN_NAME.get(t, "House of " + c["name"])}"']
     if t == 'MAH': loc.append(' name_brouver: "Brouver"')
 cs.append('\t}\n}')
 ds.append('}'); chs.append('}')
