@@ -17,7 +17,8 @@ VDA,Velda,kingdom,claremont,veldan,melitele_religion,21,82
 TMX,Temeria,kingdom,vizima_loc,temerian,melitele_religion,52,305
 BRU,Brugge,duchy,brugge,temerian,melitele_religion,7,36
 MAH,Mahakam,kingdom,brouver_hoog_castle_loc,dwarf,dwarven_religion,8,3
-RDN,Redania,kingdom,tretogor,redanian,melitele_religion,54,291
+RDN,Redania,kingdom,tretogor,redanian,melitele_religion,30,243
+KOV,Kovir,duchy,lan_exeter,kovirian,kreve_religion,24,48
 AED,Aedirn,kingdom,vengerberg_loc,aedirnian,melitele_religion,20,131
 LYR,Lyria,duchy,lyria,lyrian,melitele_religion,4,22
 RIV,Rivia,duchy,rivia,lyrian,melitele_religion,5,21

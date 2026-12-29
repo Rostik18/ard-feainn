@@ -133,6 +133,13 @@ dynasty_manager = {
 		male_names = { name_birger name_eric name_magnus }
 		female_names = { name_catherine name_christine }
 	}
+	af_kov_dynasty = {
+		name = { name = af_kov_dynasty }
+		dynasty_name_type = location
+		home = lan_exeter
+		male_names = { name_birger name_eric name_magnus }
+		female_names = { name_catherine name_christine }
+	}
 	af_aed_dynasty = {
 		name = { name = af_aed_dynasty }
 		dynasty_name_type = location

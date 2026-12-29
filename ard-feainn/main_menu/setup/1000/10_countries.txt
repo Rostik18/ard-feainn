@@ -335,10 +335,6 @@ countries = {
 			coppertown knotgrass_plateau_loc egremont murivel rinde murivel_hills_loc
 			novigrad_steppe_loc novigrad_island_loc novigrad_loc devils_ford zgraggen oxenfurt_steppe_loc
 			foam oxenfurt_loc tretogor guamez_loc roggeven denesle
-			velhad_valley lan_exeter_mines_loc_03 Exeter_field lan_exeter lan_exeter_east_field_loc toina_source
-			Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet talgar
-			Talgar_flat Pont_Vanis aedd_gynvael aedd_neck proviss_flat tridam
-			velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost valdrest
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -350,6 +346,25 @@ countries = {
 		}
 		capital = tretogor
 		dynasty = af_rdn_dynasty
+	}
+
+	KOV = {
+		own_control_core = {
+			velhad_valley lan_exeter_mines_loc_03 Exeter_field lan_exeter lan_exeter_east_field_loc toina_source
+			Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet talgar
+			Talgar_flat Pont_Vanis aedd_gynvael aedd_neck proviss_flat tridam
+			velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost valdrest
+		}
+		include = "expl_eastern_europe"
+		country_rank = rank_duchy
+		starting_technology_level = 3
+		government = {
+			type = monarchy
+			heir_selection = cognatic_primogeniture
+			ruler = af_kov_ruler
+		}
+		capital = lan_exeter
+		dynasty = af_kov_dynasty
 	}
 
 	AED = {

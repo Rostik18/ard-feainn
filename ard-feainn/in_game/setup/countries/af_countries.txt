@@ -227,6 +227,18 @@ RDN = {
 	difficulty = 2
 }
 
+KOV = {
+	color = hsv360 { 285 70 70 }
+	color2 = rgb { 20 20 20 }
+	unit_color0 = hsv360 { 285 70 70 }
+	unit_color1 = hsv360 { 0 0 10 }
+	unit_color2 = hsv360 { 0 0 60 }
+	male_regnal_names = { name_birger name_eric name_magnus name_albert name_arnold name_charles }
+	female_regnal_names = { name_catherine name_christine }
+	description_category = administrative
+	difficulty = 3
+}
+
 AED = {
 	color = hsv360 { 45 70 70 }
 	color2 = rgb { 20 20 20 }

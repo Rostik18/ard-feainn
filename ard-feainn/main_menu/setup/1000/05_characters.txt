@@ -201,192 +201,213 @@ character_db = {
 		dynasty = af_rdn_dynasty
 		tag = RDN
 	}
-	af_aed_ruler = {
-		first_name = { name = name_eric }
-		culture = aedirnian
+	af_troyden = {
+		first_name = { name = name_troyden }
+		culture = redanian
 		religion = melitele_religion
+		adm = 60 dip = 65 mil = 50
+		birth_date = 925.1.1
+		death_date = 990.1.1
+		birth = novigrad_loc
+		dynasty = af_kov_dynasty
+	}
+	af_kov_ruler = {
+		first_name = { name = name_eric }
+		culture = kovirian
+		religion = kreve_religion
 		adm = 58 dip = 74 mil = 52
 		birth_date = 959.8.1
+		birth = lan_exeter
+		dynasty = af_kov_dynasty
+		father = af_troyden
+		tag = KOV
+	}
+	af_aed_ruler = {
+		first_name = { name = name_magnus }
+		culture = aedirnian
+		religion = melitele_religion
+		adm = 65 dip = 55 mil = 65
+		birth_date = 960.9.1
 		birth = vengerberg_loc
 		dynasty = af_aed_dynasty
 		tag = AED
 	}
 	af_lyr_ruler = {
-		first_name = { name = name_magnus }
-		culture = lyrian
-		religion = melitele_religion
-		adm = 65 dip = 55 mil = 65
-		birth_date = 960.9.1
-		birth = lyria
-		dynasty = af_lyr_dynasty
-		tag = LYR
-	}
-	af_riv_ruler = {
 		first_name = { name = name_albert }
 		culture = lyrian
 		religion = melitele_religion
 		adm = 72 dip = 66 mil = 48
 		birth_date = 961.10.1
+		birth = lyria
+		dynasty = af_lyr_dynasty
+		tag = LYR
+	}
+	af_riv_ruler = {
+		first_name = { name = name_arnold }
+		culture = lyrian
+		religion = melitele_religion
+		adm = 49 dip = 47 mil = 61
+		birth_date = 962.11.1
 		birth = rivia
 		dynasty = af_riv_dynasty
 		tag = RIV
 	}
 	af_dol_ruler = {
-		first_name = { name = name_arnold }
+		first_name = { name = name_charles }
 		culture = aen_seidhe
 		religion = elder_religion
-		adm = 49 dip = 47 mil = 61
-		birth_date = 962.11.1
+		adm = 56 dip = 58 mil = 74
+		birth_date = 963.12.1
 		birth = lower_posada
 		dynasty = af_dol_dynasty
 		tag = DOL
 	}
 	af_kae_ruler = {
-		first_name = { name = name_charles }
+		first_name = { name = name_birger }
 		culture = kaedweni
 		religion = kreve_religion
-		adm = 56 dip = 58 mil = 74
-		birth_date = 963.12.1
+		adm = 63 dip = 69 mil = 57
+		birth_date = 964.1.1
 		birth = ard_carraigh
 		dynasty = af_kae_dynasty
 		tag = KAE
 	}
 	af_hen_ruler = {
-		first_name = { name = name_birger }
+		first_name = { name = name_eric }
 		culture = caingornese
 		religion = freya_religion
-		adm = 63 dip = 69 mil = 57
-		birth_date = 964.1.1
+		adm = 70 dip = 50 mil = 70
+		birth_date = 965.2.1
 		birth = hengfors
 		dynasty = af_hen_dynasty
 		tag = HEN
 	}
 	af_cin_ruler = {
-		first_name = { name = name_eric }
-		culture = cintran
-		religion = melitele_religion
-		adm = 70 dip = 50 mil = 70
-		birth_date = 965.2.1
-		birth = cintra_loc
-		dynasty = af_cin_dynasty
-		tag = CIN
-	}
-	af_sod_ruler = {
 		first_name = { name = name_magnus }
 		culture = cintran
 		religion = melitele_religion
 		adm = 47 dip = 61 mil = 53
 		birth_date = 966.3.1
+		birth = cintra_loc
+		dynasty = af_cin_dynasty
+		tag = CIN
+	}
+	af_sod_ruler = {
+		first_name = { name = name_albert }
+		culture = cintran
+		religion = melitele_religion
+		adm = 54 dip = 72 mil = 66
+		birth_date = 967.4.1
 		birth = sodden_mountains_loc
 		dynasty = af_sod_dynasty
 		tag = SOD
 	}
 	af_vrd_ruler = {
-		first_name = { name = name_albert }
+		first_name = { name = name_arnold }
 		culture = verdenese
 		religion = melitele_religion
-		adm = 54 dip = 72 mil = 66
-		birth_date = 967.4.1
+		adm = 61 dip = 53 mil = 49
+		birth_date = 968.5.1
 		birth = hamm
 		dynasty = af_vrd_dynasty
 		tag = VRD
 	}
 	af_brk_ruler = {
-		first_name = { name = name_arnold }
+		first_name = { name = name_charles }
 		culture = dryad
 		religion = brokilon_religion
-		adm = 61 dip = 53 mil = 49
-		birth_date = 968.5.1
+		adm = 68 dip = 64 mil = 62
+		birth_date = 969.6.1
 		birth = duen_canell
 		dynasty = af_brk_dynasty
 		tag = BRK
 	}
 	af_cdr_ruler = {
-		first_name = { name = name_charles }
+		first_name = { name = name_birger }
 		culture = cidarian
 		religion = freya_religion
-		adm = 68 dip = 64 mil = 62
-		birth_date = 969.6.1
+		adm = 45 dip = 45 mil = 45
+		birth_date = 955.7.1
 		birth = cidaris
 		dynasty = af_cdr_dynasty
 		tag = CDR
 	}
 	af_krk_ruler = {
-		first_name = { name = name_birger }
+		first_name = { name = name_eric }
 		culture = verdenese
 		religion = melitele_religion
-		adm = 45 dip = 45 mil = 45
-		birth_date = 955.7.1
+		adm = 52 dip = 56 mil = 58
+		birth_date = 956.8.1
 		birth = ansegis
 		dynasty = af_krk_dynasty
 		tag = KRK
 	}
 	af_acr_ruler = {
-		first_name = { name = name_eric }
-		culture = skelliger
-		religion = freya_religion
-		adm = 52 dip = 56 mil = 58
-		birth_date = 956.8.1
-		birth = kaer_trolde
-		dynasty = af_acr_dynasty
-		tag = ACR
-	}
-	af_tui_ruler = {
 		first_name = { name = name_magnus }
 		culture = skelliger
 		religion = freya_religion
 		adm = 59 dip = 67 mil = 71
 		birth_date = 957.9.1
-		birth = an_skellig
-		dynasty = af_tui_dynasty
-		tag = TUI
+		birth = kaer_trolde
+		dynasty = af_acr_dynasty
+		tag = ACR
 	}
-	af_hey_ruler = {
+	af_tui_ruler = {
 		first_name = { name = name_albert }
 		culture = skelliger
 		religion = freya_religion
 		adm = 66 dip = 48 mil = 54
 		birth_date = 958.10.1
-		birth = hindersfiall
-		dynasty = af_hey_dynasty
-		tag = HEY
+		birth = an_skellig
+		dynasty = af_tui_dynasty
+		tag = TUI
 	}
-	af_brv_ruler = {
+	af_hey_ruler = {
 		first_name = { name = name_arnold }
 		culture = skelliger
 		religion = freya_religion
 		adm = 73 dip = 59 mil = 67
 		birth_date = 959.11.1
-		birth = aringbjorn
-		dynasty = af_brv_dynasty
-		tag = BRV
+		birth = hindersfiall
+		dynasty = af_hey_dynasty
+		tag = HEY
 	}
-	af_dru_ruler = {
+	af_brv_ruler = {
 		first_name = { name = name_charles }
 		culture = skelliger
 		religion = freya_religion
 		adm = 50 dip = 70 mil = 50
 		birth_date = 960.12.1
-		birth = fyresdal_loc
-		dynasty = af_dru_dynasty
-		tag = DRU
+		birth = aringbjorn
+		dynasty = af_brv_dynasty
+		tag = BRV
 	}
-	af_tor_ruler = {
+	af_dru_ruler = {
 		first_name = { name = name_birger }
 		culture = skelliger
 		religion = freya_religion
 		adm = 57 dip = 51 mil = 63
 		birth_date = 961.1.1
-		birth = undvik
-		dynasty = af_tor_dynasty
-		tag = TOR
+		birth = fyresdal_loc
+		dynasty = af_dru_dynasty
+		tag = DRU
 	}
-	af_dim_ruler = {
+	af_tor_ruler = {
 		first_name = { name = name_eric }
 		culture = skelliger
 		religion = freya_religion
 		adm = 64 dip = 62 mil = 46
 		birth_date = 962.2.1
+		birth = undvik
+		dynasty = af_tor_dynasty
+		tag = TOR
+	}
+	af_dim_ruler = {
+		first_name = { name = name_magnus }
+		culture = skelliger
+		religion = freya_religion
+		adm = 71 dip = 73 mil = 59
+		birth_date = 963.3.1
 		birth = spikeroog
 		dynasty = af_dim_dynasty
 		tag = DIM
