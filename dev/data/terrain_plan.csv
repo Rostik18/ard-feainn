@@ -453,3 +453,4 @@ carbon_mines_loc,temeria_area,mahakam,,,,,mountains,sparse,continental,owner tem
 mahacam_silver_mines_loc,temeria_area,mahakam,,,,,mountains,sparse,continental,owner template (new location),
 mahacam_lead_mines_loc,temeria_area,mahakam,,,,,mountains,sparse,continental,owner template (new location),
 lan_exeter_east_field_loc,kovir_area,lan_exeter,x,,,,flatland,farmland,cold_arid,owner template (new location),
+valdrest,kovir_area,lan_exeter,,flatland,grasslands,tropical,flatland,woods,subpolar,split of targo_cost,

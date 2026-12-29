@@ -56,7 +56,7 @@ the_continent = {
 				narok_province = { toina_source Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet Western_Mountain_Range poviss_dragon_mountains_loc }
 				pont_vanis_province = { talgar Talgar_flat Pont_Vanis }
 				poviss_province = { aedd_gynvael aedd_neck proviss_flat tridam }
-				velhad_province = { velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost proviss_dm }
+				velhad_province = { velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost valdrest proviss_dm }
 			}
 			redania_area = {
 				drakenborg_province = { drakenborg_steppe_loc drakenborg_hills_loc drakenborg }

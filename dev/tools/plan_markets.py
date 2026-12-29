@@ -19,16 +19,18 @@ cols = {}
 for l in open(MD + 'named_locations/00_default.txt'):
     m = re.match(r'\s*(\S+)\s*=\s*"?([0-9a-fA-F]{6})', l)
     if m: cols[m.group(1)] = int(m.group(2), 16)
-a = np.array(Image.open(MD + 'locations.png').convert('RGB')).astype(np.int64)
-k = (a[..., 0] << 16) | (a[..., 1] << 8) | a[..., 2]
+a = np.array(Image.open(MD + 'locations.png').convert('RGB'))   # uint8; processed in row chunks (16384x8192 does not fit int64)
 inv = {v: n for n, v in cols.items()}
-ys, xs = np.indices(k.shape)
-order = np.argsort(k.ravel(), kind='stable'); ks = k.ravel()[order]
-u, st = np.unique(ks, return_index=True); en = list(st[1:]) + [len(ks)]
-cen = {}
-for c, s, e in zip(u.tolist(), st, en):
-    n = inv.get(c)
-    if n: idx = order[s:e]; cen[n] = (xs.ravel()[idx].mean(), ys.ravel()[idx].mean())
+acc = {}
+for y0 in range(0, a.shape[0], 256):
+    ch = a[y0:y0 + 256].astype(np.int64); k = (ch[..., 0] << 16) | (ch[..., 1] << 8) | ch[..., 2]
+    yy, xx = np.indices(k.shape); yy += y0
+    u, ix = np.unique(k, return_inverse=True); ix = ix.ravel()
+    cnt = np.bincount(ix); sx = np.bincount(ix, xx.ravel()); sy = np.bincount(ix, yy.ravel())
+    for c, n_, x_, y_ in zip(u.tolist(), cnt, sx, sy):
+        if c in inv:
+            t = acc.setdefault(inv[c], [0, 0.0, 0.0]); t[0] += n_; t[1] += x_; t[2] += y_
+cen = {n: (t[1] / t[0], t[2] / t[0]) for n, t in acc.items()}
 plan = list(csv.DictReader(open('dev/data/terrain_plan.csv')))
 assert all(c in cen for c in CENTRES)
 out = []

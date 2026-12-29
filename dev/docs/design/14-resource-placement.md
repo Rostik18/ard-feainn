@@ -372,3 +372,7 @@ Open point: the earlier quota was 6 silver; the owner's new Mahakam silver mine 
 ### 7.4 Silver back to 6 (owner decision, 2026-12-27)
 
 `targo_cost` is **iron** again, so silver is 6: Kovir `Exeter_field`, `lan_exeter_mines_loc_02`; Mahakam `mahacam_silver_mines_loc`; `est_haemlet`, `gwendeith`, `yelena_source_loc`. Kovir has iron at `targo_cost` and `lan_exeter_east_field_loc`. Section 7.3 is superseded for silver.
+
+## Valdrest (owner request, 2026-12-29)
+
+`valdrest` was split off the west half of `targo_cost` (Kovir, province `velhad`) with `dev/tools/split_locations.py`: new colour `0ad413` in `locations.png` (next to the parent's `05db1c`, so the two are hard to tell apart in an editor), new entry in `named_locations`, `definitions.txt`, `location_templates.txt`, `gen_locations_l_english.yml`, the four generated locator files, the plans and `06_pops.txt` / `10_countries.txt`. Both halves are flatland / woods / subpolar Kovirian. `valdrest` is **fish** (inland river fishery; the river runs along the south edge of both halves) and `targo_cost` stays **iron** (owner decision of 2026-12-27). Fish is now 44 locations. Display name "Valdrest" is the owner's; the lore source for it is not recorded.

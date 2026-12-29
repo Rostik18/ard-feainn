@@ -48,18 +48,20 @@ cols = {}
 for l in open(MD + 'named_locations/00_default.txt'):
     m = re.match(r'\s*(\S+)\s*=\s*"?([0-9a-fA-F]{6})', l)
     if m: cols[m.group(1)] = int(m.group(2), 16)
-img = np.array(Image.open(MD + 'locations.png').convert('RGB')).astype(np.int64)
-key = (img[..., 0] << 16) | (img[..., 1] << 8) | img[..., 2]
+img = np.array(Image.open(MD + 'locations.png').convert('RGB'))   # uint8; row chunks keep memory low on the 16384x8192 map
 sea_keys = np.array([c for n, c in cols.items() if 'ocean' in tpl.get(n, {}).get('topography', '')], dtype=np.int64)
-is_sea = np.isin(key, sea_keys)
 coastal = set()
 inv = {c: n for n, c in cols.items()}
-for a, b, sa, sb in ((key[:, :-1], key[:, 1:], is_sea[:, :-1], is_sea[:, 1:]),
-                     (key[:-1], key[1:], is_sea[:-1], is_sea[1:])):
-    m = sb & ~sa
-    for c in np.unique(a[m]): coastal.add(inv.get(int(c)))
-    m = sa & ~sb
-    for c in np.unique(b[m]): coastal.add(inv.get(int(c)))
+def keys(rows):
+    ch = rows.astype(np.int64); return (ch[..., 0] << 16) | (ch[..., 1] << 8) | ch[..., 2]
+for y0 in range(0, img.shape[0], 512):
+    key = keys(img[y0:y0 + 513]); is_sea = np.isin(key, sea_keys)
+    for a, b, sa, sb in ((key[:, :-1], key[:, 1:], is_sea[:, :-1], is_sea[:, 1:]),
+                         (key[:-1], key[1:], is_sea[:-1], is_sea[1:])):
+        m = sb & ~sa
+        for c in np.unique(a[m]): coastal.add(inv.get(int(c)))
+        m = sa & ~sb
+        for c in np.unique(b[m]): coastal.add(inv.get(int(c)))
 coastal.discard(None)
 
 # --- rules -----------------------------------------------------------------

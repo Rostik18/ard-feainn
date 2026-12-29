@@ -80,7 +80,7 @@ vartburg,coast_kingdoms_area,cidaris,flatland,grasslands,,livestock,livestock,ru
 an_skellig,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 blandate_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,wool,wool,rule:hill+coast
 faroe,coast_kingdoms_area,east_skellige,hills,sparse,y,pearls,pearls,override:Skellige pearl fishing
-gedyneith_loc,coast_kingdoms_area,east_skellige,flatland,sparse,y,fish,fish,override:Skellige fishing
+gedyneith_loc,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 hindersfiall,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 kaer_trolde,coast_kingdoms_area,east_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 ansegis,coast_kingdoms_area,kerack,flatland,grasslands,,wheat,wheat,rule:flat
@@ -97,7 +97,7 @@ verden_steppe_loc_02,coast_kingdoms_area,verden,flatland,grasslands,y,fish,fish,
 verden_steppe_loc_03,coast_kingdoms_area,verden,flatland,grasslands,,livestock,livestock,rule:flat
 aringbjorn,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 fayrlund_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,pearls,pearls,override:Skellige pearl fishing
-fyresdal_loc,coast_kingdoms_area,west_skellige,flatland,sparse,y,wool,wool,override:Skellige sheep (Witcher 3)
+fyresdal_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,wool,wool,override:Skellige sheep (Witcher 3)
 holmsteins_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 isle_of_mists_loc,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
 spikeroog,coast_kingdoms_area,west_skellige,hills,sparse,y,fish,fish,override:Skellige fishing
@@ -260,7 +260,8 @@ tridam,kovir_area,poviss,flatland,woods,y,goods_gold,goods_gold,override:owner e
 Velhad_north,kovir_area,velhad,flatland,woods,,goods_gold,goods_gold,override:Kovir gold (2/4)
 lan_exeter_mines_loc_01,kovir_area,velhad,flatland,woods,,tin,tin,override:Kovir tin (split of Velhad_north)
 lan_exeter_mines_loc_02,kovir_area,velhad,hills,woods,,silver,silver,override:owner edit of the template
-targo_cost,kovir_area,velhad,flatland,woods,,silver,iron,override:Kovir iron (owner 2026-12-27; silver quota is 6)
+targo_cost,kovir_area,velhad,flatland,woods,,iron,iron,override:Kovir iron (owner 2026-12-27; silver quota is 6)
+valdrest,kovir_area,velhad,flatland,woods,,fish,fish,override:owner edit of the template
 velhad_source,kovir_area,velhad,hills,woods,,goods_gold,goods_gold,override:Kovir gold (3/4)
 jealousy,maecht_area,jealousy,flatland,grasslands,,wheat,wheat,rule:flat
 jealousy_hills_loc,maecht_area,jealousy,flatland,grasslands,,wheat,wheat,rule:flat
@@ -310,7 +311,7 @@ gelibol,redania_area,gelibol,flatland,farmland,,livestock,livestock,rule:flat
 mirt,redania_area,gelibol,flatland,farmland,,fiber_crops,fiber_crops,rule:flat
 montecalvo,redania_area,gelibol,flatland,farmland,,beeswax,beeswax,rule:flat
 baldhorn,redania_area,knotgrass,flatland,farmland,y,fish,fish,rule:flat+coast
-coppertown,redania_area,knotgrass,flatland,farmland,,copper,copper,override:Redania: Coppertown is named for its copper
+coppertown,redania_area,knotgrass,hills,farmland,,copper,copper,override:Redania: Coppertown is named for its copper
 knotgrass_meadow_loc,redania_area,knotgrass,flatland,farmland,,copper,copper,rule:ore
 knotgrass_mountains_loc,redania_area,knotgrass,flatland,farmland,y,wheat,wheat,rule:flat+coast
 knotgrass_plateau_loc,redania_area,knotgrass,flatland,farmland,y,salt,salt,rule:flat+coast
@@ -342,18 +343,18 @@ armeria_steppe_loc,temeria_area,armeria,flatland,grasslands,,livestock,livestock
 brenna,temeria_area,armeria,flatland,grasslands,,legumes,legumes,rule:flat
 mayena,temeria_area,armeria,flatland,grasslands,,fruit,fruit,rule:flat
 old_bottoms_loc,temeria_area,armeria,flatland,grasslands,,wheat,wheat,rule:flat
-brugge,temeria_area,brugge,flatland,grasslands,,wheat,wheat,rule:flat
-brugge_steppe_loc_01,temeria_area,brugge,flatland,grasslands,,livestock,livestock,rule:flat
-brugge_steppe_loc_02,temeria_area,brugge,flatland,grasslands,,legumes,legumes,rule:flat
-burnt_stump,temeria_area,brugge,flatland,grasslands,,fruit,fruit,rule:flat
-dillinger,temeria_area,brugge,flatland,grasslands,,wheat,wheat,rule:flat
+brugge,temeria_area,brugge,hills,grasslands,,wool,wool,override:owner edit of the template
+brugge_steppe_loc_01,temeria_area,brugge,flatland,grasslands,,livestock,wheat,rule:flat
+brugge_steppe_loc_02,temeria_area,brugge,flatland,grasslands,,legumes,livestock,rule:flat
+burnt_stump,temeria_area,brugge,flatland,grasslands,,fruit,legumes,rule:flat
+dillinger,temeria_area,brugge,flatland,grasslands,,wheat,fruit,rule:flat
 kernow,temeria_area,brugge,flatland,grasslands,y,fish,fish,rule:flat+coast
-vidort,temeria_area,brugge,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
+vidort,temeria_area,brugge,flatland,grasslands,,fiber_crops,wheat,rule:flat
 carcano,temeria_area,carcano,flatland,grasslands,,wheat,wheat,rule:flat
 pass_of_klamat,temeria_area,carcano,flatland,grasslands,,livestock,livestock,rule:flat
 razwan,temeria_area,carcano,flatland,grasslands,,iron,iron,rule:ore
 red_port,temeria_area,carcano,flatland,grasslands,,fruit,fruit,rule:flat
-sodden_hill,temeria_area,carcano,flatland,grasslands,,wheat,wheat,rule:flat
+sodden_hill,temeria_area,carcano,hills,grasslands,,wool,wool,override:owner edit of the template
 bondar,temeria_area,ellander,flatland,grasslands,,wheat,wheat,rule:flat
 ellander,temeria_area,ellander,flatland,grasslands,,livestock,livestock,rule:flat
 flotsam,temeria_area,ellander,flatland,grasslands,,legumes,legumes,rule:flat
@@ -386,9 +387,9 @@ vorune,temeria_area,napeys,flatland,grasslands,,wheat,wheat,rule:flat
 acorn_bay,temeria_area,pontaria,flatland,grasslands,y,fish,fish,rule:flat+coast
 chippira,temeria_area,pontaria,flatland,grasslands,,wheat,wheat,rule:flat
 crows_perch,temeria_area,pontaria,flatland,grasslands,y,wheat,wheat,rule:flat+coast
-findetann,temeria_area,pontaria,hills,sparse,,wool,wool,rule:hill
-tegmond,temeria_area,pontaria,flatland,grasslands,,livestock,livestock,rule:flat
-windley,temeria_area,pontaria,flatland,grasslands,,legumes,legumes,rule:flat
+findetann,temeria_area,pontaria,flatland,sparse,,wool,livestock,rule:flat
+tegmond,temeria_area,pontaria,flatland,grasslands,,livestock,legumes,rule:flat
+windley,temeria_area,pontaria,flatland,grasslands,,legumes,fruit,rule:flat
 anchor,temeria_area,velen,flatland,woods,y,fish,fish,rule:wood+coast
 dorian,temeria_area,velen,flatland,woods,,lumber,lumber,rule:wood
 gors_velen,temeria_area,velen,flatland,woods,y,wheat,wheat,rule:wood+coast
@@ -415,8 +416,8 @@ lete_fields_loc,velda_valley_area,lete,flatland,grasslands,y,iron,iron,rule:ore
 lete_forest_loc_01,velda_valley_area,lete,flatland,grasslands,y,wheat,wheat,rule:flat+coast
 lete_forest_loc_02,velda_valley_area,lete,flatland,grasslands,,horses,horses,rule:flat
 lete_hills_loc,velda_valley_area,lete,flatland,grasslands,,marble,marble,rule:ore
-lete_mountains_loc,velda_valley_area,lete,flatland,grasslands,y,marble,marble,override:Velda Valley mountain stone (gold moved to Kovir)
-lete_plateau_loc,velda_valley_area,lete,flatland,grasslands,y,fish,fish,rule:flat+coast
+lete_mountains_loc,velda_valley_area,lete,hills,grasslands,y,marble,marble,override:Velda Valley mountain stone (gold moved to Kovir)
+lete_plateau_loc,velda_valley_area,lete,hills,grasslands,y,fish,fish,rule:hill+coast
 pereplut,velda_valley_area,salm,flatland,grasslands,y,fish,fish,rule:flat+coast
 salm,velda_valley_area,salm,flatland,grasslands,y,wheat,wheat,rule:flat+coast
 salm_fields_loc_01,velda_valley_area,salm,flatland,grasslands,,wheat,wheat,rule:flat
@@ -435,7 +436,7 @@ nazair_hills_loc_02,yelena_area,nazair,flatland,grasslands,,livestock,livestock,
 nazair_plateau_loc_01,yelena_area,nazair,flatland,grasslands,,iron,iron,rule:ore
 nazair_plateau_loc_02,yelena_area,nazair,flatland,grasslands,,fiber_crops,fiber_crops,rule:flat
 nazair_plateau_loc_03,yelena_area,nazair,flatland,grasslands,,fruit,fruit,rule:flat
-nazair_steppe_loc,yelena_area,nazair,flatland,grasslands,,wheat,wheat,rule:flat
+nazair_steppe_loc,yelena_area,nazair,hills,grasslands,,wool,wool,override:owner edit of the template
 rhys_rhun,yelena_area,nazair,flatland,grasslands,,stone,stone,rule:ore
 metinna,yelena_area,north_metinna,flatland,grasslands,,wine,wine,rule:flat
 metinna_north_hills,yelena_area,north_metinna,hills,grasslands,,wine,wine,rule:hill

@@ -47,6 +47,7 @@ aedd_neck = cbbb54
 kaedwen_dragon_foothills_barrens_loc_04 = b0cf80
 Creyden_town = 551339
 targo_cost = 05db1c
+valdrest = 0ad413
 shaerrawedd_blue_mountains_loc = 9c95da
 lan_exeter = 647a4a
 proviss_flat = 4d58f8

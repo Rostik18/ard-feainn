@@ -6,8 +6,8 @@ countries = {
 
 	NIL = {
 		own_control_core = {
-			nilfgaard castel_graupain tarnhann nilfgaard_mountains_loc lower_alba_mountains_loc lower_alba_fields_loc_01
-			viroleda lower_alba_fields_loc_02 winnerburg winneburg_fields_loc winneburg_mountains_loc_02 winneburg_hills_loc
+			nilfgaard_mountains_loc nilfgaard tarnhann castel_graupain lower_alba_mountains_loc lower_alba_fields_loc_01
+			viroleda lower_alba_fields_loc_02 winneburg_mountains_loc_02 winneburg_fields_loc winnerburg winneburg_hills_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -30,7 +30,7 @@ countries = {
 
 	RWN = {
 		own_control_core = {
-			rowan_fields_loc rowan_hills_loc darn_rowan_loc
+			rowan_hills_loc rowan_fields_loc darn_rowan_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -46,7 +46,7 @@ countries = {
 
 	YML = {
 		own_control_core = {
-			loc_grim darn_ruach ymlac_fields_loc ymlac_steppe darn_ymlac liddertal
+			ymlac_steppe darn_ruach loc_grim darn_ymlac ymlac_fields_loc liddertal
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -62,8 +62,8 @@ countries = {
 
 	ETL = {
 		own_control_core = {
-			tower_of_the_winds etolia_west_steppe etolia_fields_loc daerlan etolia_east_steppe baccala_loc
-			eiddon baccala_fields_loc karkhiv
+			etolia_fields_loc daerlan etolia_east_steppe etolia_west_steppe tower_of_the_winds karkhiv
+			baccala_fields_loc eiddon baccala_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -79,7 +79,7 @@ countries = {
 
 	GEM = {
 		own_control_core = {
-			gemmera gemmera_hills_loc gemmera_fields_loc eiddon_steppe gemmera_fields_loc_02 gemmera_fields_loc_01
+			gemmera_fields_loc_01 gemmera_hills_loc gemmera gemmera_fields_loc gemmera_fields_loc_02 eiddon_steppe
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -95,7 +95,7 @@ countries = {
 
 	VIC = {
 		own_control_core = {
-			vicovaro vicovaro_hills_loc darn_dyffra vicovaro_mountains_loc vicovaro_fields_loc vicovaro_east_loc
+			vicovaro_fields_loc vicovaro_mountains_loc darn_dyffra vicovaro_east_loc vicovaro vicovaro_hills_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -111,13 +111,13 @@ countries = {
 
 	TOU = {
 		own_control_core = {
-			beauclair corvo toussaint_vineyards pomerol castel_ravello fox_hollow_loc
-			malheur_pass glevitzingen glevitzingen_steppe_loc_01 glevitzingen_steppe_loc_03 glevitzingen_hills_loc_01 glevitzingen_steppe_loc_02
-			glevitzingen_hills_loc_02 glevitzingen_steppe_loc_04 elskerderg_steppe_loc elskerderg_plateau_loc_01 elskerderg_forest_loc elskerderg_plateau_loc_02
-			elskerderg_loc_01 zerrikania_desert_pass_loc solveiga_gate_steppe_loc_01 solveiga_gate_plateau_loc solveiga_gate_steppe_loc_02 solveiga_gate_hills_loc
-			solveiga_gate_steppe_loc_03 solveriga_gate_north_loc belhaven gervanted_pass vedette dun_tynne
-			mount_gorgon_hills_loc caed_myrkvid_loc solveriga_gate_south_loc fiery_mountains_foothills_hills_loc fiery_mountains_foothills_steppe_loc_01 fiery_mountains_foothills_plateau_loc
-			fiery_mountains_foothills_steppe_loc_02 fiery_mountains_foothills_mountains_loc fiery_mountains_foothills_loc_01 fiery_mountains_foothills_loc_02
+			pomerol beauclair corvo toussaint_vineyards fox_hollow_loc castel_ravello
+			malheur_pass glevitzingen glevitzingen_steppe_loc_01 glevitzingen_hills_loc_01 glevitzingen_steppe_loc_02 glevitzingen_steppe_loc_03
+			glevitzingen_steppe_loc_04 glevitzingen_hills_loc_02 elskerderg_loc_01 elskerderg_steppe_loc elskerderg_plateau_loc_01 elskerderg_forest_loc
+			zerrikania_desert_pass_loc elskerderg_plateau_loc_02 solveiga_gate_steppe_loc_01 solveiga_gate_plateau_loc solveiga_gate_steppe_loc_02 solveiga_gate_hills_loc
+			solveiga_gate_steppe_loc_03 solveriga_gate_north_loc gervanted_pass belhaven vedette caed_myrkvid_loc
+			mount_gorgon_hills_loc dun_tynne fiery_mountains_foothills_hills_loc solveriga_gate_south_loc fiery_mountains_foothills_plateau_loc fiery_mountains_foothills_steppe_loc_01
+			fiery_mountains_foothills_loc_02 fiery_mountains_foothills_steppe_loc_02 fiery_mountains_foothills_mountains_loc fiery_mountains_foothills_loc_01
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -133,7 +133,7 @@ countries = {
 
 	TIR = {
 		own_control_core = {
-			tir_tochair_mountains_hills_loc_02 tir_tochair_mountains_forest_loc_01 tir_tochair_mountains_forest_loc_03 tir_tochair_mountains_hills_loc_01 tir_tochair_mountains_forest_loc_02
+			tir_tochair_mountains_forest_loc_02 tir_tochair_mountains_hills_loc_02 tir_tochair_mountains_hills_loc_01 tir_tochair_mountains_forest_loc_01 tir_tochair_mountains_forest_loc_03
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_county
@@ -149,9 +149,9 @@ countries = {
 
 	GES = {
 		own_control_core = {
-			amarillo druigh tyffi amarillo_forest_loc amarillo_north_hills glyswen
-			glyswen_forest_loc glyswen_plateau_loc fen_aspra sarda sarda_plateau_loc sarda_forest_loc
-			new_forge sarda_hills_loc magne_pass_fields_loc magne_pass_mountains_loc magne
+			amarillo_north_hills amarillo_forest_loc amarillo druigh tyffi glyswen_plateau_loc
+			glyswen_forest_loc glyswen fen_aspra sarda_hills_loc new_forge sarda_plateau_loc
+			sarda sarda_forest_loc magne_pass_mountains_loc magne magne_pass_fields_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -167,8 +167,8 @@ countries = {
 
 	MAE = {
 		own_control_core = {
-			maecht maecht_hills_loc dudno jealousy jealousy_hills_loc thurn
-			thurn_fields_loc thurn_hills_loc_01 rocayne thurn_hills_loc_02
+			maecht_hills_loc dudno maecht jealousy_hills_loc jealousy thurn_fields_loc
+			thurn rocayne thurn_hills_loc_01 thurn_hills_loc_02
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -184,9 +184,9 @@ countries = {
 
 	MET = {
 		own_control_core = {
-			metinna metinna_north_hills north_metinna_mountains_loc_01 north_metinna_hills_loc_03 north_metinna_hills_loc_02 north_metinna_hills_loc_01
-			north_metinna_mountains_loc_02 forgeham tegamo south_metinna_plateau_loc south_metinna_forest_loc_02 south_metinna_forest_loc_04
-			loredo south_metinna_forest_loc_03 south_metinna_forest_loc_01
+			north_metinna_mountains_loc_01 north_metinna_hills_loc_01 north_metinna_mountains_loc_02 north_metinna_hills_loc_02 metinna_north_hills north_metinna_hills_loc_03
+			metinna south_metinna_plateau_loc south_metinna_forest_loc_01 south_metinna_forest_loc_02 forgeham south_metinna_forest_loc_03
+			tegamo loredo south_metinna_forest_loc_04
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -202,8 +202,8 @@ countries = {
 
 	NAZ = {
 		own_control_core = {
-			nazair_hills_loc_01 nazair_hills_loc_02 nazair_plateau_loc_03 nazair_plateau_loc_02 nazair_forest_loc nazair_steppe_loc
-			rhys_rhun nazair_plateau_loc_01
+			rhys_rhun nazair_plateau_loc_01 nazair_hills_loc_02 nazair_steppe_loc nazair_plateau_loc_02 nazair_hills_loc_01
+			nazair_plateau_loc_03 nazair_forest_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -219,9 +219,9 @@ countries = {
 
 	MGT = {
 		own_control_core = {
-			tor_zirael_loc mag_deira assengard mag_turga_steppe_loc_02 yelena_source_loc neunreuth
-			curavista_loc sudduth_fields sudduth_fields_east sudduth_steppe_loc martblanc_and_sansmerci_pass sudduth_hills_loc
-			tergano tergano_forest_loc theodula_pass
+			yelena_source_loc mag_turga_steppe_loc_02 assengard neunreuth tor_zirael_loc mag_deira
+			martblanc_and_sansmerci_pass sudduth_hills_loc sudduth_steppe_loc curavista_loc sudduth_fields_east sudduth_fields
+			theodula_pass tergano tergano_forest_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -253,9 +253,9 @@ countries = {
 
 	VDA = {
 		own_control_core = {
-			claremont_hills_loc_01 fano claremont unicorn claremont_mountains_loc claremont_hills_loc_02
-			claremont_highlands_loc lete_hills_loc lete_forest_loc_01 lete_forest_loc_02 lete_mountains_loc lete_fields_loc
-			lete_plateau_loc dun_dare late_highlands_loc pereplut tonnerre salm_fields_loc_01
+			claremont_highlands_loc claremont_hills_loc_01 fano unicorn claremont claremont_hills_loc_02
+			claremont_mountains_loc lete_hills_loc lete_forest_loc_01 late_highlands_loc lete_mountains_loc lete_forest_loc_02
+			lete_fields_loc dun_dare lete_plateau_loc pereplut tonnerre salm_fields_loc_01
 			stygga_castle salm_fields_loc_02 salm
 		}
 		include = "expl_eastern_europe"
@@ -272,15 +272,15 @@ countries = {
 
 	TMX = {
 		own_control_core = {
-			caed_dhu angren_steppe_loc dregsdon_east_fields angren_plateau_loc dregsdon groundcherry_forest
-			armeria mayena brenna armeria_steppe_loc old_bottoms_loc carcano
-			sodden_hill red_port razwan pass_of_klamat ellander houtborg
-			moen bondar white_bridge flotsam temple_of_melitele maribor
-			cleves maribor_steppe_loc mortara_loc burdorff carreras zavada
-			maribor_hills_loc dorndal napeys petrelsteyn rissberg napeys_steppe_loc
-			vorune crows_perch acorn_bay tegmond findetann chippira
-			windley vizima_loc white_orchard morky_waters la_valette vizima_hills_loc
-			gors_velen anchor dorian thanedd_island
+			angren_plateau_loc angren_steppe_loc groundcherry_forest dregsdon dregsdon_east_fields caed_dhu
+			old_bottoms_loc brenna armeria_steppe_loc mayena armeria pass_of_klamat
+			razwan sodden_hill carcano red_port flotsam white_bridge
+			bondar temple_of_melitele ellander moen houtborg maribor_hills_loc
+			dorndal burdorff carreras maribor_steppe_loc zavada cleves
+			maribor mortara_loc napeys_steppe_loc napeys petrelsteyn rissberg
+			vorune windley findetann chippira crows_perch acorn_bay
+			tegmond la_valette vizima_hills_loc vizima_loc white_orchard morky_waters
+			dorian anchor gors_velen thanedd_island
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -296,8 +296,8 @@ countries = {
 
 	BRU = {
 		own_control_core = {
-			brugge vidort dillinger kernow burnt_stump brugge_steppe_loc_02
-			brugge_steppe_loc_01
+			brugge_steppe_loc_01 brugge burnt_stump brugge_steppe_loc_02 vidort dillinger
+			kernow
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -313,8 +313,8 @@ countries = {
 
 	MAH = {
 		own_control_core = {
-			carreras_eysenlaan_pass_loc davors_depths golden_flow black_brook_vale_loc brouver_hoog_castle_loc carbon_mines_loc
-			mahacam_silver_mines_loc mahacam_lead_mines_loc
+			carreras_eysenlaan_pass_loc carbon_mines_loc brouver_hoog_castle_loc golden_flow mahacam_silver_mines_loc mahacam_lead_mines_loc
+			davors_depths black_brook_vale_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -330,15 +330,15 @@ countries = {
 
 	RDN = {
 		own_control_core = {
-			drakenborg drakenborg_hills_loc drakenborg_steppe_loc esteken_manor mirt buina_valley
-			gelibol montecalvo knotgrass_mountains_loc baldhorn knotgrass_plateau_loc coppertown
-			pindal knotgrass_meadow_loc rinde murivel_hills_loc murivel egremont
-			novigrad_loc novigrad_steppe_loc novigrad_island_loc oxenfurt_loc oxenfurt_steppe_loc foam
-			zgraggen devils_ford roggeven denesle tretogor guamez_loc
-			lan_exeter Exeter_field velhad_valley lan_exeter_mines_loc_03 lan_exeter_east_field_loc toina_source
-			Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet Pont_Vanis
-			Talgar_flat talgar aedd_gynvael aedd_neck tridam proviss_flat
-			velhad_source lan_exeter_mines_loc_02 Velhad_north targo_cost lan_exeter_mines_loc_01
+			drakenborg_steppe_loc drakenborg_hills_loc drakenborg buina_valley mirt esteken_manor
+			montecalvo gelibol pindal knotgrass_mountains_loc baldhorn knotgrass_meadow_loc
+			coppertown knotgrass_plateau_loc egremont murivel rinde murivel_hills_loc
+			novigrad_steppe_loc novigrad_island_loc novigrad_loc devils_ford zgraggen oxenfurt_steppe_loc
+			foam oxenfurt_loc tretogor guamez_loc roggeven denesle
+			velhad_valley lan_exeter_mines_loc_03 Exeter_field lan_exeter lan_exeter_east_field_loc toina_source
+			Rakverelin narok_mines_loc_01 narok_flat narok_west_coast inis_porhoet talgar
+			Talgar_flat Pont_Vanis aedd_gynvael aedd_neck proviss_flat tridam
+			velhad_source Velhad_north lan_exeter_mines_loc_02 lan_exeter_mines_loc_01 targo_cost valdrest
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -354,10 +354,10 @@ countries = {
 
 	AED = {
 		own_control_core = {
-			asheberg asheberg_gulet_fields asheberg_mountains_loc asheberg_plateau_loc_02 gulet hushberg_steppe_loc
-			gwendeith hoshberg hagge vergen vergen_tiel_fields upper_aedirn_steppe_loc
-			tiel kaikar berg_aen_dal vengerberg_loc aldersberg eysenlaan_vengerberg_fields
-			vengerberg_hills_loc eysenlaan
+			asheberg asheberg_gulet_fields gulet asheberg_mountains_loc asheberg_plateau_loc_02 gwendeith
+			hoshberg hushberg_steppe_loc kaikar berg_aen_dal tiel vergen_tiel_fields
+			hagge vergen upper_aedirn_steppe_loc eysenlaan eysenlaan_vengerberg_fields vengerberg_loc
+			vengerberg_hills_loc aldersberg
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -373,7 +373,7 @@ countries = {
 
 	LYR = {
 		own_control_core = {
-			lyria spalla scala lyria_steppe_loc
+			lyria lyria_steppe_loc spalla scala
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -389,7 +389,7 @@ countries = {
 
 	RIV = {
 		own_control_core = {
-			rivia dillmoor ratsburg rivia_steppe_loc otok_loc
+			rivia_steppe_loc ratsburg otok_loc rivia dillmoor
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -405,7 +405,7 @@ countries = {
 
 	DOL = {
 		own_control_core = {
-			dol_blathanna_mountains_loc dan_blathanna upper_posada lower_posada
+			lower_posada upper_posada dol_blathanna_mountains_loc dan_blathanna
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -421,12 +421,12 @@ countries = {
 
 	KAE = {
 		own_control_core = {
-			daevon ard_carraigh ard_carraigh_barrens_loc kaer_morhen ban_glean ban_glean_steppe_loc
-			loc_muinne est_haemlet ban_ard beaches_fields_hills_loc beeches beaches_fields_steppe_loc_01
-			beaches_fields_steppe_loc_02 beaches_fields_steppe_loc_03 ravine_of_the_hydra gwenllech_lixela_steppe_loc_01 gwenllech_lixela_barrens_loc_01 gwenllech_lixela_steppe_loc_02
-			gwenllech_lixela_barrens_loc_02 kaedwen_dragon_foothills_plateau_loc kaedwen_dragon_foothills_barrens_loc_01 kaedwen_dragon_foothills_barrens_loc_05 wattweir kaedwen_dragon_foothills_barrens_loc_04
-			kaedwen_dragon_foothills_barrens_loc_03 kaedwen_dragon_foothills_mountains_loc_02 kaedwen_dragon_foothills_mountains_loc_01 kaedwen_dragon_foothills_barrens_loc_02 shaerrawedd leyda
-			shaerrawedd_steppe_loc_01 shaerrawedd_steppe_loc_02 shaerrawedd_mountains_loc
+			kaer_morhen ard_carraigh_barrens_loc ard_carraigh daevon ban_ard est_haemlet
+			ban_glean_steppe_loc loc_muinne ban_glean beaches_fields_hills_loc beeches beaches_fields_steppe_loc_02
+			beaches_fields_steppe_loc_01 ravine_of_the_hydra beaches_fields_steppe_loc_03 gwenllech_lixela_barrens_loc_01 gwenllech_lixela_barrens_loc_02 gwenllech_lixela_steppe_loc_01
+			gwenllech_lixela_steppe_loc_02 kaedwen_dragon_foothills_mountains_loc_02 kaedwen_dragon_foothills_mountains_loc_01 kaedwen_dragon_foothills_barrens_loc_03 kaedwen_dragon_foothills_plateau_loc kaedwen_dragon_foothills_barrens_loc_02
+			kaedwen_dragon_foothills_barrens_loc_04 kaedwen_dragon_foothills_barrens_loc_01 wattweir kaedwen_dragon_foothills_barrens_loc_05 leyda shaerrawedd
+			shaerrawedd_mountains_loc shaerrawedd_steppe_loc_01 shaerrawedd_steppe_loc_02
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -442,10 +442,10 @@ countries = {
 
 	HEN = {
 		own_control_core = {
-			Barefield_corridor Braa_flat Barefield_Town Chiava_flat hengfors crinfrid
-			caingorn_plateau_loc Tancarville Creyden_town Creyden_Brea_Bank Creyden_forest creyden_flat
-			Malleore_Corridor Malleore_forest Malleore_town Creigiau yspaden yamurlak_barrens_loc
-			luton blaviken jamurlak
+			Chiava_flat Braa_flat Barefield_Town Barefield_corridor caingorn_plateau_loc crinfrid
+			hengfors creyden_flat Creyden_forest Tancarville Creyden_town Creyden_Brea_Bank
+			Creigiau Malleore_forest Malleore_town Malleore_Corridor yspaden yamurlak_barrens_loc
+			jamurlak luton blaviken
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -461,11 +461,11 @@ countries = {
 
 	CIN = {
 		own_control_core = {
-			armush_steppe_loc_04 armush_steppe_loc_03 armush_plateau_loc armush_steppe_loc_02 armush_steppe_loc_01 smallton_loc
-			attre attre_steppe_loc attre_hills_loc cintra_islands_loc cintra_loc cintra_plateau_loc_02
-			hochebuz cintra_plateau_loc_01 cintra_steppe_loc coldwater kagen kagen_east_forest
-			dankwood_wild riverdell_hills_loc_01 kiedbrune riverdell_steppe_loc riverdell_hills_loc_02 strept_valley
-			ortagor strept_steppe_loc tigg
+			armush_steppe_loc_01 smallton_loc armush_steppe_loc_04 armush_steppe_loc_03 armush_steppe_loc_02 armush_plateau_loc
+			attre attre_steppe_loc attre_hills_loc cintra_steppe_loc coldwater cintra_loc
+			cintra_islands_loc cintra_plateau_loc_01 hochebuz cintra_plateau_loc_02 kagen_east_forest kagen
+			dankwood_wild riverdell_hills_loc_01 riverdell_steppe_loc kiedbrune riverdell_hills_loc_02 ortagor
+			tigg strept_valley strept_steppe_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -481,7 +481,7 @@ countries = {
 
 	SOD = {
 		own_control_core = {
-			sodden_mountains_loc sodden_steppe sodden_steppe_loc
+			sodden_steppe sodden_steppe_loc sodden_mountains_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
@@ -497,8 +497,8 @@ countries = {
 
 	VRD = {
 		own_control_core = {
-			verden_steppe_loc_02 verden_steppe_loc_01 hamm verden_steppe_loc_03 rozrog bodrog
-			nastrog bremervood_loc roggeveen vole ravelin
+			verden_steppe_loc_01 verden_steppe_loc_02 verden_steppe_loc_03 hamm bodrog rozrog
+			nastrog roggeveen ravelin bremervood_loc vole
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_kingdom
@@ -514,7 +514,7 @@ countries = {
 
 	BRK = {
 		own_control_core = {
-			craag_an brokilon_west_forest_corridor_loc col_serrai brokilon_mid_forest_loc duen_canell
+			craag_an brokilon_mid_forest_loc col_serrai brokilon_west_forest_corridor_loc duen_canell
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_county
@@ -546,7 +546,7 @@ countries = {
 
 	KRK = {
 		own_control_core = {
-			cizmar ansegis kerack_steppe_loc kerack_mountains_loc tiberghien
+			cizmar kerack_steppe_loc ansegis tiberghien kerack_mountains_loc
 		}
 		include = "expl_eastern_europe"
 		country_rank = rank_duchy
