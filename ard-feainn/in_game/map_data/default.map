@@ -427,7 +427,9 @@ impassable_mountains = {
 }
 
 lakes = { }
-non_ownable = { }
+non_ownable = {
+	big_unimplemented_loc
+}
 
 # Sea lanes:
 
